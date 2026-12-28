@@ -1,4 +1,11 @@
 main:focus{outline:none}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;margin:24px 0 32px}
+.topic-grid h2{font-size:20px}
+.topic-grid .entry{padding-top:12px;font-size:14px}
+.topic-grid .entry a:last-child{flex:none;color:var(--brand);font-weight:700}
+.topic-grid a:hover{text-decoration:underline}
+.deck #card-lesson{margin-bottom:12px}
+.article .filters a{display:inline-flex;max-width:100%}
 .deck{max-width:760px;margin:auto}
 .deck .filters{margin-top:18px}
 .deck .finder{align-items:center}

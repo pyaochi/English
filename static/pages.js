@@ -7,6 +7,22 @@
     return;
   }
   const {groups, rows, words, questions} = window.EnglishCourse;
+  const topics = [
+    ["The 8 parts of speech (word types)", ["speech","nouns","descriptions"]],
+    ["Verb tenses & moods", ["tenses","moods","voice","conditionals"]],
+    ["Sentence structure (syntax)", ["syntax","speech-report"]],
+    ["Mechanics & word formation", ["mechanics","formation","relationships"]],
+  ];
+  const reviews = window.grammarReviews.map(({checks, ...review})=>{
+    const id="review-"+review.key;
+    const test=checks.map(([prompt,key,alternative,why],index)=>{
+      const qid=id+"-"+index;
+      questions[qid]={prompt,keys:[key],choices:[key,alternative],why};
+      return qid;
+    });
+    return {...review,id,skill:"grammar",kind:"Review",lesson:true,topic:review.deck,test};
+  });
+  rows.push(...reviews);
   const lessons = rows.filter(r => r.lesson);
   const skills = groups[1][1];
   const levels = ["A1","A2","B1","B2","C1","C2"];
@@ -97,7 +113,8 @@
     function update(){
       const q=search.value.trim().toLowerCase();
       const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
-        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill].join(" ").toLowerCase().includes(q));
+        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,
+          ...(r.deck?window.grammarCards[r.deck].map(card=>card[0]):[])].join(" ").toLowerCase().includes(q));
       $("#count").textContent=filtered.length+" results";
       $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
     }
@@ -111,6 +128,13 @@
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
     main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>
       <div class="filters">${link("cards","Grammar flashcards")}${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
+    if(page==="grammar"){
+      main.insertAdjacentHTML("beforeend",`<div class="topic-grid">${topics.map(([name,keys])=>
+        `<section class="panel block"><h2>${esc(name)}</h2>${keys.map(key=>{
+          const r=reviews.find(item=>item.key===key);
+          return `<div class="entry">${link("study/"+r.id,(done(r)?"✓ ":"")+esc(r.title))}${link("cards/"+key,"Cards →")}</div>`;
+        }).join("")}</section>`).join("")}</div><h2>All grammar lessons</h2>`);
+    }
     filterBox(list,items=>`<div class="guide-grid">${items.map(r=>link("study/"+r.id,
       `<small>${r.level} · ${esc(r.kind)} · ${esc(r.skill)}</small><h3>${esc(r.title)}</h3><p>${esc(r.objective||r.topic||r.details?.focus?.slice(0,90))}</p>
       <strong>${done(r)?"✓ Review":state.scores[r.id]?"Try again":"Open"} →</strong>`,`panel guide-card ${r.skill}`)).join("")}</div>`,page==="quests"?state.level:"");
@@ -135,6 +159,7 @@
       <div class="finder"><select aria-label="Choose a deck"><option value="">All ${vocab?"levels":"topics"}</option>
       ${Object.keys(groups).map(g=>`<option>${esc(g)}</option>`).join("")}</select>
       <button id="mix">Shuffle</button><small id="position"></small></div>
+      <div class="actions" id="card-lesson"></div>
       <progress aria-label="Card position"></progress>
       <article class="panel" aria-live="polite"><h2 id="question"></h2>
       <div id="meaning" hidden></div>
@@ -145,6 +170,8 @@
     function show(){
       window.speechSynthesis?.cancel();
       const card=deck[i];
+      const review=!vocab&&reviews.find(r=>groups[r.deck].includes(card));
+      $("#card-lesson").innerHTML=review?link("study/"+review.id,`Lesson: ${esc(review.title)} →`):link("vocabulary","Word bank →");
       jump.value=i;
       $("#position").textContent=`${i+1} of ${deck.length}`;
       $(".deck progress").max=deck.length;
@@ -165,12 +192,18 @@
       flip.setAttribute("aria-expanded",String(!meaning.hidden));
       flip.textContent=meaning.hidden?(vocab?"Reveal meaning":"Show answer"):"Hide answer";
     };
-    topic.onchange=()=>start(groups[topic.value]||all);
+    topic.onchange=()=>{
+      if(vocab)return start(groups[topic.value]||all);
+      const review=reviews.find(r=>r.deck===topic.value);
+      location.hash=review?"cards/"+review.key:"cards";
+    };
     $("#mix").onclick=()=>start(shuffle(deck));
     jump.onchange=()=>{i=Number(jump.value);show();};
     $("#prev").onclick=()=>{i=(i+deck.length-1)%deck.length;show();};
     $("#forward").onclick=()=>{i=(i+1)%deck.length;show();};
-    start(vocab?shuffle(all):all);
+    const selected=reviews.find(r=>r.key===mode);
+    if(selected)topic.value=selected.deck;
+    start(vocab?shuffle(all):groups[topic.value]||all);
   }
   function mark(row,score,passed){
     state.scores[row.id]={mark:score,at:Date.now()};
@@ -237,6 +270,9 @@
     main.innerHTML=`<article class="panel article guide-body">${link(back,"← "+names[back])}
       <small>${row.level} · ${esc(row.topic||row.kind)}</small><h1>${esc(row.title)}</h1></article>`;
     if(row.details)return productive(row);
+    if(row.deck){
+      $("article").insertAdjacentHTML("beforeend",`<div class="actions">${link("cards/"+row.key,`Study ${window.grammarCards[row.deck].length} flashcards →`,"primary")}</div>`);
+    }
     const audio=row.audio?`<audio controls preload="metadata" src="${esc(row.audio)}"></audio>
       <label>Playback speed <select id="speed"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>`:"";
     $("article").insertAdjacentHTML("beforeend",testing&&row.practice?.length?
@@ -246,8 +282,15 @@
       (row.skill==="listening"&&!audio&&row.example?`<button class="textlink" data-say="${esc(row.example)}">Listen to example</button>`:"")+
       text(row.gloss)+note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+fold("Worked solution",row.solution)+note("Remember",row.summary));
     if(audio)$("#speed").onchange=e=>{$("audio").playbackRate=Number(e.target.value);};
+    if(row.deck){
+      const related=[...row.guides.map(key=>"lesson-grammar-"+key),...(row.related||[])];
+      const glossary=window.grammarCards[row.deck].map(([term,meaning,example,explanation])=>
+        `<details><summary>${esc(term)}</summary>${text(meaning)}<blockquote>${esc(example).replace(/\*([^*]+)\*/g,"<strong>$1</strong>")}</blockquote>${text(explanation)}</details>`).join("");
+      $("article").insertAdjacentHTML("beforeend",`<h2>Terms and meanings</h2>${glossary}
+        ${related.length?`<h2>Related lessons</h2><div class="filters">${related.map(id=>link("study/"+id,esc(rows.find(r=>r.id===id).title))).join("")}</div>`:""}`);
+    }
     quiz(row,practice?row.practice:row.test,practice);
-    const list=rows.filter(r=>r.kind===row.kind&&r.level===row.level),next=list[list.indexOf(row)+1];
+    const list=row.deck?topics.flatMap(([,keys])=>keys.map(key=>reviews.find(r=>r.key===key))):rows.filter(r=>r.kind===row.kind&&r.level===row.level),next=list[list.indexOf(row)+1];
     $("article").insertAdjacentHTML("beforeend",`<div class="actions" id="next">${practice?link("study/"+row.id+"/test","Take assessment →","primary"):next?link("study/"+next.id,"Next: "+esc(next.title)+" →"):link(back,"Back to "+names[back])}</div>`);
   }
   function settings(){
