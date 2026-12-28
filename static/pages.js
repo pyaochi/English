@@ -39,6 +39,7 @@
   };
   // Keep the original course navigation, with browser-only alternatives.
   groups[0][1].splice(2,0,["course","In-depth lessons","book-open"]);
+  groups[2][1].unshift(["cards","Flashcards","layers"]);
   groups[3][1] = groups[3][1].filter(([key])=>key!=="tutor");
   const names = Object.fromEntries(groups.flatMap(g=>g[1]));
   $("nav").innerHTML = groups.map(([name,items])=>`<h2>${name}</h2>`+
@@ -109,13 +110,13 @@
     let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
     main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>
-      <div class="filters">${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
+      <div class="filters">${link("cards","Grammar flashcards")}${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
     filterBox(list,items=>`<div class="guide-grid">${items.map(r=>link("study/"+r.id,
       `<small>${r.level} · ${esc(r.kind)} · ${esc(r.skill)}</small><h3>${esc(r.title)}</h3><p>${esc(r.objective||r.topic||r.details?.focus?.slice(0,90))}</p>
       <strong>${done(r)?"✓ Review":state.scores[r.id]?"Try again":"Open"} →</strong>`,`panel guide-card ${r.skill}`)).join("")}</div>`,page==="quests"?state.level:"");
   }
   function dictionary(){
-    main.innerHTML=`<h1>Vocabulary</h1><p class="intro">Open a word to reveal its definition and examples.</p><div class="filters">${link("wordlessons","Vocabulary lessons →")}${link("cards","Study flashcards →")}</div>`;
+    main.innerHTML=`<h1>Vocabulary</h1><p class="intro">Open a word to reveal its definition and examples.</p><div class="filters">${link("wordlessons","Vocabulary lessons →")}${link("cards/vocabulary","Vocabulary flashcards →")}${link("cards","Grammar flashcards →")}</div>`;
     filterBox(words,items=>`<div class="list">${items.map(w=>`<details class="panel reference word"><summary>${esc(w.term)}<small>${w.level_id} · ${esc(w.part_of_speech)}</small></summary>${definition(w)}</details>`).join("")}</div>`);
   }
   function definition(w){
@@ -123,16 +124,53 @@
       text(w.definition)+[w.example,w.second_example,w.usage,w.collocations,w.related_forms,w.mistake].map(text).join("")+
       (w.synonyms?text("Similar: "+w.synonyms):"")+(w.antonyms?text("Contrast: "+w.antonyms):"");
   }
-  function flashcards(){
-    const deck=shuffle(words); let i=0;
+  function flashcards(mode){
+    const vocab=mode==="vocabulary";
+    const groups=vocab?Object.fromEntries(levels.map(l=>[l,words.filter(w=>w.level_id===l)])):window.grammarCards;
+    const all=Object.values(groups).flat();
+    let deck=all,i=0;
+    main.innerHTML=`<section class="deck"><h1>Flashcards</h1>
+      <div class="filters"><a href="#cards" ${!vocab?'aria-current="page"':""}>Grammar</a>
+      <a href="#cards/vocabulary" ${vocab?'aria-current="page"':""}>Vocabulary</a></div>
+      <div class="finder"><select aria-label="Choose a deck"><option value="">All ${vocab?"levels":"topics"}</option>
+      ${Object.keys(groups).map(g=>`<option>${esc(g)}</option>`).join("")}</select>
+      <button id="mix">Shuffle</button><small id="position"></small></div>
+      <progress aria-label="Card position"></progress>
+      <article class="panel" aria-live="polite"><h2 id="question"></h2>
+      <div id="meaning" hidden></div>
+      <button class="primary" id="flip" aria-controls="meaning" aria-expanded="false">Show answer</button></article>
+      <div class="between"><button id="prev">← Previous</button>
+      <select id="jump" aria-label="Jump to a card"></select><button id="forward">Next →</button></div></section>`;
+    const topic=$(".deck .finder select"), jump=$("#jump"), flip=$("#flip"), meaning=$("#meaning");
     function show(){
-      const w=deck[i];
-      main.innerHTML=`<article class="panel article">${link("vocabulary","← Word bank")}<small>${w.level_id} · ${i+1} / ${deck.length}</small>
-      <h1>${esc(w.term)}</h1><details><summary>Reveal meaning</summary>${definition(w)}</details>
-      <button class="primary">Next card →</button></article>`;
-      $(".article button.primary").onclick=()=>{i=(i+1)%deck.length;show();};
+      window.speechSynthesis?.cancel();
+      const card=deck[i];
+      jump.value=i;
+      $("#position").textContent=`${i+1} of ${deck.length}`;
+      $(".deck progress").max=deck.length;
+      $(".deck progress").value=i+1;
+      $("#question").textContent=vocab?card.term:card[0];
+      meaning.hidden=true;
+      flip.textContent=vocab?"Reveal meaning":"Show answer";
+      flip.setAttribute("aria-expanded","false");
+      meaning.innerHTML=vocab?definition(card):`<p>${esc(card[1])}</p><blockquote>${esc(card[2]).replace(/\*([^*]+)\*/g,"<strong>$1</strong>")}</blockquote><p>${esc(card[3])}</p>`;
     }
-    show();
+    function start(list){
+      deck=list;i=0;
+      jump.innerHTML=deck.map((card,index)=>`<option value="${index}">${esc(vocab?card.term:card[0])}</option>`).join("");
+      show();
+    }
+    flip.onclick=()=>{
+      meaning.hidden=!meaning.hidden;
+      flip.setAttribute("aria-expanded",String(!meaning.hidden));
+      flip.textContent=meaning.hidden?(vocab?"Reveal meaning":"Show answer"):"Hide answer";
+    };
+    topic.onchange=()=>start(groups[topic.value]||all);
+    $("#mix").onclick=()=>start(shuffle(deck));
+    jump.onchange=()=>{i=Number(jump.value);show();};
+    $("#prev").onclick=()=>{i=(i+deck.length-1)%deck.length;show();};
+    $("#forward").onclick=()=>{i=(i+1)%deck.length;show();};
+    start(vocab?shuffle(all):all);
   }
   function mark(row,score,passed){
     state.scores[row.id]={mark:score,at:Date.now()};
@@ -245,7 +283,7 @@
     else if(active==="settings")settings();
     else if(active==="progress")main.innerHTML=`<h1>Progress</h1><p class="intro">${lessons.filter(done).length} of ${lessons.length} lessons mastered · ${complete().length} activities completed</p>${cards()}<br>${history(rows.length)}`;
     else if(active==="vocabulary"||active==="words")dictionary();
-    else if(active==="cards")flashcards();
+    else if(active==="cards")flashcards(id);
     else catalog(active);
     window.scrollTo(0,0);
     main.focus({preventScroll:true});

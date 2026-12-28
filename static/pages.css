@@ -1,4 +1,22 @@
 main:focus{outline:none}
+.deck{max-width:760px;margin:auto}
+.deck .filters{margin-top:18px}
+.deck .finder{align-items:center}
+.deck .finder select{max-width:100%}
+.deck .finder small{margin-left:auto}
+.deck progress{width:100%;display:block;background:var(--edge)}
+.deck progress::-webkit-progress-value{background:var(--brand)}
+.deck progress::-moz-progress-bar{background:var(--brand)}
+.deck article{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:310px;gap:24px;text-align:center;margin:18px 0;padding:clamp(20px,5vw,50px);overflow-wrap:anywhere}
+.deck h2{font-size:clamp(26px,4vw,36px)}
+.deck p{line-height:1.7;font-size:17px}
+.deck p+p{margin-top:12px}
+.deck blockquote{font-size:19px}
+.deck strong,.deck button:not(.primary){color:var(--brand);font-weight:750}
+.deck #jump{min-width:0;max-width:50%;font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--edge);padding:10px;border-radius:10px}
+.deck #meaning{max-width:100%}
+.deck #meaning button{margin:12px auto}
+@media(max-width:550px){.deck .between{flex-wrap:wrap}.deck #jump{order:3;width:100%;max-width:100%}.deck .finder select{flex:1 1 100%}.deck p{font-size:16px}}
 main,.guide-card,.article,header b{overflow-wrap:anywhere}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 28px}
 .article p,blockquote,.feedback{white-space:pre-line}
