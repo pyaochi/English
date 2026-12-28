@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<div class="exam-links"><a href="{% url 'examcenter' %}?category={{ category.key }}#papers">{% include 'icon.html' with icon='arrow-left' %} {{ category.title }} papers</a><a href="{% url 'examcenter-paper' paper.slug %}">Paper details</a><a href="{% url 'examcenter-history' %}">History</a><a href="{% url 'examcenter-report' %}">Report</a></div>
+
+<section class="hero exam-cover result-cover {% if passed %}passed{% else %}not-passed{% endif %}">
+  <div class="badge">{% include 'icon.html' with icon=category.icon %} {{ category.title }}{% if paper.level_id %} &middot; {{ paper.level_id }}{% endif %}</div>
+  <h1>{{ paper.title }}</h1>
+  <p>{% if passed %}Passed &#10003;{% else %}Not passed yet{% endif %} &middot; {{ pct }}% &middot; {{ score }} of {{ max_score }} points &middot; {{ paper.pass_percent }}% needed</p>
+  <div class="meter"><span>Time used: {{ minutes }}m {{ seconds }}s of {{ paper.duration_minutes }} minutes</span><span>&middot;</span><span>{% if timed_out %}Time expired: saved answers were graded{% else %}Submitted within the time limit{% endif %}</span></div>
+  <div class="actions exam-cover-links">
+    <a class="primary" href="{% url 'examcenter-paper' paper.slug %}">Retake with new questions {% include 'icon.html' with icon='arrow-right' %}</a>
+    <a class="ghost-light" href="{% url 'examcenter-report' %}">Performance report</a>
+  </div>
+</section>
+
+{% if placement_code %}
+  <div class="notice placement-note"><strong>Suggested starting level: {{ placement_code }}.</strong> This is a diagnostic recommendation from one simulation. It does not replace the official placement test at <a href="/assessment/placement/">/assessment/placement/</a> and awards no CEFR credit.</div>
+{% endif %}
+{% if not passed %}<div class="notice"><strong>Review the explanations below, then retake the paper.</strong> Each retake draws a different random set of unique questions from the same blueprint.</div>{% endif %}
+{% if official %}
+  <div class="notice official-note"><strong>Official assessment:</strong> {% for label, href in official %}<a href="{{ href }}">{{ label }}</a>{% if not forloop.last %} &middot; {% endif %}{% endfor %}<span>This practice result does not unlock units, clear a level or award CEFR credit.</span></div>
+{% endif %}
+
+<section class="exam-section">
+  <div class="section-heading"><h2>Answer review</h2><small>{{ rows|length }} question{{ rows|length|pluralize }} &middot; shown in the order you received them</small></div>
+  <div class="review-list">
+    {% for row in rows %}
+      <article class="panel review-q {% if row.is_writing %}{% if row.is_correct %}right{% elif row.answered %}partial{% else %}wrong{% endif %}{% elif row.is_correct %}right{% else %}wrong{% endif %}" id="r-{{ row.position }}">
+        <header class="q-head">
+          <span class="q-num">{{ row.position }}</span>
+          <span class="tag">{{ row.label }}</span>
+          <small>{{ row.skill }}{% if row.snap.level %} &middot; {{ row.snap.level }}{% endif %}</small>
+          <span class="review-score">{{ row.points }}/{{ row.max_points }} pt{{ row.max_points|pluralize }}</span>
+        </header>
+
+        {% if row.passage %}
+          <details class="exam-passage"><summary>Reading passage</summary><div class="passage-text">{{ row.passage|linebreaks }}</div></details>
+        {% endif %}
+        {% if row.audio_url %}<audio controls preload="none" src="{{ row.audio_url }}" class="exam-audio"></audio>{% endif %}
+        <p class="exam-prompt">{{ row.snap.prompt }}</p>
+
+        {% if row.is_writing %}
+          <div class="review-status"><strong>{% if row.answered %}Local rubric: {{ row.points }} of {{ row.max_points }} criteria met{% else %}No response submitted{% endif %}</strong><small>{{ row.details.label }}</small></div>
+          {% if row.details.criteria %}
+            <ul class="rubric-list">
+              {% for item in row.details.criteria %}<li class="{% if item.met %}met{% else %}missed{% endif %}"><span aria-hidden="true">{% if item.met %}&#10003;{% else %}&#10007;{% endif %}</span> {{ item.name }}</li>{% endfor %}
+            </ul>
+            <p class="muted">Words written: {{ row.details.words }} (target about {{ row.details.target }}) &middot; possible mechanics issues flagged: {{ row.details.errors }}</p>
+          {% endif %}
+          {% if row.details.areas %}
+            <div class="rubric-areas">
+              {% for name, text in row.details.areas.items %}<div><strong>{{ name }}</strong><p>{{ text }}</p></div>{% endfor %}
+            </div>
+          {% endif %}
+          {% if row.details.changes %}
+            <h3>Suggested edits</h3>
+            <div class="writing-changes">
+              {% for change in row.details.changes %}<div class="comparison"><s>{{ change.before }}</s><b>{{ change.after }}</b><p>{{ change.why }}</p></div>{% endfor %}
+            </div>
+          {% endif %}
+          {% if row.answered %}<details class="your-answer"><summary>Show your response</summary><div class="writing-body">{{ row.response|linebreaks }}</div></details>{% endif %}
+        {% else %}
+          <div class="review-status">
+            <strong class="{% if row.is_correct %}ok{% else %}no{% endif %}">{% if row.is_correct %}&#10003; Correct{% else %}&#10007; {% if row.answered %}Incorrect{% else %}No answer{% endif %}{% endif %}</strong>
+          </div>
+          {% if row.details.parts %}
+            <div class="table-wrap match-review">
+              <table class="exam-table">
+                <thead><tr><th scope="col">Part</th><th scope="col">Your match</th><th scope="col">Accepted match</th><th scope="col">Result</th></tr></thead>
+                <tbody>
+                  {% for part in row.details.parts %}
+                    <tr><td>{{ part.label }}</td><td>{% if part.given %}{{ part.given }}{% else %}<em>No match</em>{% endif %}</td><td>{{ part.expected }}</td><td>{% if part.correct %}<span class="part-ok">&#10003; Match</span>{% else %}<span class="part-no">&#10007; Wrong</span>{% endif %}</td></tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+            <p class="muted">Matching questions score only when every part is matched correctly.</p>
+          {% else %}
+            <dl class="answer-compare">
+              <div><dt>Your answer</dt><dd>{% if row.answered %}{{ row.given }}{% else %}<em>No answer submitted</em>{% endif %}</dd></div>
+              <div><dt>Accepted answer</dt><dd>{{ row.expected }}</dd></div>
+              {% if row.details.accepted and row.details.accepted|length > 1 %}<div><dt>Other accepted forms</dt><dd>{{ row.details.accepted|slice:"1:"|join:" &middot; " }}</dd></div>{% endif %}
+            </dl>
+          {% endif %}
+          <div class="explanation"><strong>Why</strong><p>{{ row.snap.explanation }}</p></div>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+  <div class="review-footer actions">
+    <form method="post" action="{% url 'examcenter-start' paper.slug %}">{% csrf_token %}<button class="primary" type="submit">Retake this {{ paper.size }}-question paper with new questions</button></form>
+    <a href="{% url 'examcenter' %}?category={{ category.key }}#papers">Choose another paper</a>
+  </div>
+</section>
+{% endblock %}

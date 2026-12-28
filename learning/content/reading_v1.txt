@@ -1,0 +1,212 @@
+#A1|short|blue-bag|The blue bag|Short sentences|Scanning
+My name is Ada. I have a blue bag. My book is in my bag. My pen is on the desk. It is red.
+?tf|Ada has a red bag.|F|Blue describes the bag. Red describes the pen.
+?gap|The book is in the ___.|bag|Ada says “in my bag”. The desk is the place for the pen.
+?mc|What is on the desk?|A pen:Ada puts the pen on the desk.|A book:The book is inside the bag.|A bag:Ada does not say where the bag is.
+
+#A1|medium|picnic|Lunch by the lake|Short paragraph|Main ideas
+It is Sunday. Dan and his sister Jo go to the lake for lunch. Dan has bread and cheese. Jo has two apples and some water. They sit under a big tree. A small dog comes to the tree. It has a ball. After lunch, Jo plays with the dog. Dan sits and reads.
+?mc|What is this paragraph about?|A day out with lunch:The trip, food and games all fit this idea.|A new pet:The dog comes to the tree. Nobody takes it home.|A school day:It is Sunday and the children go to a lake.
+?tf|Dan and Jo are brother and sister.|T|The first two sentences call Jo Dan’s sister.
+?fact|Jo brings three apples.|F|The text gives an exact number, two.
+?gap|The children sit under a big ___.|tree|The lake is their destination. The tree is directly above them.
+?short|Who plays with the dog?|Jo|Jo plays after lunch. Dan reads.
+?fact|The dog is brown.|NG|“Small” tells us its size. No word tells us its colour.
+
+#A1|long|shop-key|The shop key|Story|Supporting details
+It is Saturday morning. Lina is at home with Dad. Dad has a small shop. He sells fruit. The shop opens at nine. It is eight now. Dad has his coat and his phone. He cannot find the shop key.
+“Is it on the kitchen table?” asks Lina. They look on the table. There is a spoon and a green cup. The key is not there. Dad looks in his black bag. He finds a bus ticket.
+Lina hears a small sound. Her cat is under a chair. There is a little box next to the cat. The cat hits the box with its foot. Lina opens the box. “Here it is!” she says. She gives Dad the key.
+Dad smiles. They walk to the shop together. It is only half past eight. Dad opens the door and Lina puts the oranges on a table. At nine, a woman comes in for some bananas.
+?heading|Choose a heading for paragraph A.|Something is missing:Dad cannot find the key he needs.|The first customer:The woman comes in D.|A cat at play:The cat appears in C.
+?info|Which paragraph describes a search in the kitchen?|B:B mentions the kitchen table and what is on it.|A:A introduces the problem at home.|C:C describes the cat and box.|D:D takes place on the way to the shop and inside it.
+?tf|Dad sells fruit.|T|A says he sells fruit. D gives examples.
+?fact|The shop usually opens at eight.|F|A says nine. Eight is the time at home.
+?fact|The cat has a name beginning with M.|NG|C calls it “her cat” without giving a name.
+?short|What colour is the cup?|green|B calls the cup green. Black describes the bag.
+?gap|Dad finds a bus ___ in his bag.|ticket|B names the ticket. The key is in another place.
+?summary|A sound helps Lina. She sees a cat and finds the key inside a ___.|box|C says she opens the box and gives Dad the key. The chair is above the cat.
+?mc|Why does Dad smile after Lina gives him the key?|He can open the shop:The missing key was his problem, and he now has it.|A woman buys fruit:The woman comes later.|He finds his phone:He already has his phone in A.
+?short|What fruit does the woman want?|bananas|D says she comes for bananas. Lina puts out oranges.
+
+#A2|short|later-bus|A later bus|Conversation|Inference
+Maya: Our bus leaves at ten. Can we meet at the stop at nine fifty?
+Ali: My piano lesson ends at ten. The next bus leaves at half past ten.
+Maya: All right. See you at the stop at ten twenty. Bring your swimming things!
+?mc|Why do they change their plan?|Ali has a lesson:He cannot reach the stop before the first bus leaves.|Maya needs a piano:Ali is the piano student.|The first bus is full:Nobody mentions seats.
+?tf|They plan to meet at half past ten.|F|They meet at ten twenty. The bus leaves ten minutes later.
+?short|What instrument does Ali study?|piano|Ali names his piano lesson. Swimming is a later activity.
+
+#A2|medium|swap-shelf|A shelf for everyone|Informational article|Context clues
+At West Road Library, a bright yellow shelf stands near the front door. People leave books here for other readers. The notice says, “Take a book and keep it. You do not need a library card.”
+You can also donate books. This means you give them to the library for free. Please bring only clean books with all their pages. The library has no space for old magazines.
+Every Friday, Eva checks the shelf. When it is full, she takes some books to a small station nearby. People can read them while they wait for a train.
+?mc|What does “donate” mean here?|Give without payment:The next sentence explains “for free”.|Buy at a low price:No money changes hands.|Borrow for a week:A donation goes to the library and stays there or goes to readers.
+?fact|A card is necessary to take a yellow-shelf book.|F|The notice explicitly says readers do not need a card.
+?info|Where does the writer explain which books people can give?|B:B asks for clean and complete books.|A:A explains taking books.|C:C tells us what happens when the shelf fills up.
+?gap|The shelf stands near the front ___.|door|A gives the location. The station is a second location for extra books.
+?fact|Eva works at the library on Mondays.|NG|C names a Friday task but gives no Monday schedule.
+?summary|Eva checks the shelf each week. Extra books go to a nearby ___ for travellers.|station|C connects the station with people waiting for trains.
+
+#A2|long|last-photo|The last photograph|Story|Conclusions
+On the first day of the summer holidays, Ben’s aunt gave him an old camera. “There are only six photos left on the film,” she said. “Choose carefully. You can’t see your pictures until the shop makes them for you.” Ben usually took lots of pictures on his phone. This felt different.
+On Monday he took a picture of the sea and one of a red boat. On Tuesday he took three more: a dog in the water, a very tall ice cream and his aunt in a funny hat. Now he had one picture left. He wanted a beautiful sunset.
+All week the evening sky was grey. On Friday, Ben and his aunt waited on the beach until it began to rain. They ran to a bus stop. His aunt took two paper bags out of her shopping bag and put one on each of their heads. Ben saw them both in the glass wall of the bus stop. He laughed and lifted his camera.
+Two days later, Ben collected his pictures. The sea looked almost white, and the boat was very small. In the last picture, two wet people with paper hats were laughing together. Ben bought a frame for that picture. At home, he put it next to his bed.
+?heading|Choose a heading for paragraph B.|Five pictures and a plan:Ben uses five pictures and chooses a subject for the last one.|A gift from his aunt:The gift is in A.|Collecting the pictures:He collects them in D.
+?heading|Choose a heading for paragraph C.|A funny moment in the rain:The bags and the reflection make Ben laugh.|A bright sunset:The sky stays grey.|A visit to a shop:They shelter at a bus stop.
+?info|Which paragraph compares the camera with Ben’s usual way of taking photos?|A:A contrasts limited film with many phone pictures.|B:B lists the subjects he chooses.|C:C describes his last opportunity.|D:D describes the printed results.
+?tf|Ben can check each photo on the old camera immediately.|F|His aunt says he must wait for the shop.
+?fact|The boat is red.|T|B gives the colour directly.
+?fact|Ben bought a wooden frame.|NG|D says he bought a frame but does not identify its material.
+?short|What did Ben hope to photograph in the evening? Give one word.|sunset|B names a sunset as his goal. Rain changes his plan.
+?gap|At the bus stop they wear paper ___ on their heads.|bags/hats|C identifies the paper bags. D calls them hats because of how they wore them.
+?summary|Ben collects his photos and puts his favourite in a ___.|frame|He buys a frame for the last picture. The shopping bag held paper bags earlier.
+?mc|What does the ending suggest?|A shared memory matters more to Ben than a perfect view:He displays the funny picture instead of a landscape.|He wants to sell his camera:There is no sale or plan to sell.|He dislikes spending time with his aunt:Their laughter and the picture by his bed suggest affection.
+
+#B1|short|market-move|Market moves for one weekend|News report|Skimming
+The Saturday food market will trade in the school playground this weekend while workers repair a broken pipe under Market Square. The usual stalls will open at eight, an hour earlier than normal, so that families can shop before the school football match.
+Organisers say that visitors should enter through the east gate. The square is expected to reopen on Monday, but traders will receive a message on Sunday if the repairs take longer.
+?mc|Which headline best captures the news?|Temporary home for food stalls:The market moves for repairs and intends to return.|Football match cancelled:The opening time is planned around a match still expected to happen.|School launches a permanent shop:The playground is a short-term market site.
+?fact|The market normally starts at nine.|T|Eight is one hour earlier than normal, so the usual start is nine.
+?gap|Shoppers should use the ___ gate.|east|The organisers specify east. Monday refers to reopening, not the direction.
+
+#B1|medium|borrow-time|Borrowing time|Conversation|Author’s purpose
+Nina: I’ve been asked to write about the time bank. How much does it cost to join?
+Sol: Nothing. When I spend an hour helping someone, I earn an hour of help from any member. Yesterday I fixed a bicycle for Pete. Tomorrow Sara will use one of my hours to help me practise Spanish.
+Nina: So if I teach a difficult subject, do I get more time than someone who walks a dog?
+Sol: An hour is an hour. We want people to see that everyday skills matter too. But we do ask people to register before they offer help. Last winter two people turned up to paint the same fence because neither had checked the list.
+Nina: I’ll put the registration link at the top of my article. Otherwise my readers might make the same mistake.
+?mc|Why does Sol tell the fence story?|To show why registration matters:Two volunteers duplicated work without checking.|To advertise a painting job:The job was last winter.|To criticise the price of paint:Sol gives no prices.
+?fact|Only Pete can return the hour Sol earned.|F|Sol says any member can help and names Sara as an example.
+?short|Which language will Sol practise?|Spanish|Sara will help with Spanish. Bicycle repair was the service Sol provided.
+?view|Sol thinks ordinary skills deserve recognition.|Y|Sol explicitly says everyday skills matter too.
+?view|Sol would prefer to pay members in money.|NG|Sol explains the time system without comparing it with a preferred cash system.
+?summary|Nina wants to prevent repeated work, so she will highlight the registration ___ in her article.|link|The last speaker names the link. The list was what the painters failed to check.
+
+#B1|long|cool-route|The cooler walk to school|Informational article|Supporting details
+When the local council asked pupils at Bridge School to draw their route to school, it expected to receive maps of the shortest streets. Instead, many lines on the maps went around the sports ground, adding five minutes to the walk. On summer afternoons the pupils wanted to stay under the trees beside the ground. A shorter route across the car park offered no shade at all.
+To find out how much difference the trees made, the science club borrowed two thermometers from a garden centre. Students placed one above each path, at the same height, inside identical white covers that kept direct sunlight off the instruments. For ten school days they recorded the air temperature at three in the afternoon. On eight days the path beside the sports ground was cooler. On the other two, there was no difference.
+The club also asked sixty pupils which route they preferred. Forty chose the longer walk. Some mentioned the temperature, but others liked being away from moving cars. A few wanted to walk beside friends who lived near the sports ground. The club realised it could not use the survey alone to say exactly how much the shade mattered.
+The council has now agreed to put benches under the trees. It has also marked a safer crossing at the car park entrance for pupils who need to get home quickly. Next winter the club plans to repeat the survey. Once the trees lose their leaves, the students want to see whether the same route is still popular.
+?heading|Choose a heading for paragraph A.|An unexpected choice of route:The maps surprised officials expecting short routes.|New equipment for the club:Equipment appears in B.|Winter survey results:The survey is still planned in D.
+?heading|Choose a heading for paragraph C.|Several reasons for one preference:Heat, cars and friends all appear.|How to position instruments:B describes thermometer placement.|A vote against walking:Both alternatives involve walking.
+?info|Where are changes made by the council described?|D:D names the benches and crossing.|A:A explains the map request.|B:B describes measurements.|C:C reports pupil preferences.
+?tf|The longer walk adds five minutes.|T|A gives the extra time directly.
+?fact|The path by the sports ground was warmer on two days.|F|B says the paths were equally warm on those days.
+?fact|The garden centre charged the club a fee.|NG|Borrowing is mentioned without any payment terms.
+?gap|Both thermometers were placed at the same ___.|height|B specifies height. White is the colour of the covers.
+?short|How many pupils preferred the longer route?|forty/40|C gives forty preferences from sixty respondents. Sixty is the sample size.
+?summary|The survey could not isolate the effect of shade. Some walkers avoided cars; others wanted to join their ___.|friends|C gives companionship as a separate reason from temperature or traffic.
+?mc|What could the winter survey help the club explore?|Whether preferences change when shade is reduced:The trees lose their leaves, changing the amount of shade.|Whether all children own thermometers:The survey asks about routes.|Whether the benches cost too much:The planned research concerns popularity, not spending.
+
+#B2|short|quiet-hour|An hour without announcements|Opinion column|Tone
+The station’s new quiet hour is a welcome experiment. Between ten and eleven on Tuesdays, the usual stream of reminders about unattended luggage and discounted coffee gives way to the sound of actual trains. For anyone who has struggled to pick out a platform change from a dozen promotional messages, the relief is considerable.
+There is, however, a small flaw in this triumph of restraint. The station marks the beginning, midpoint and end of its quiet hour with a recorded announcement explaining how quiet the station has become.
+?mc|How does the writer’s tone change?|From appreciation to gentle mockery:The praise is followed by an ironic example of unnecessary noise.|From anger to gratitude:The opening welcomes the trial and the ending pokes fun at it.|From uncertainty to alarm:There is no warning of danger or growing fear.
+?view|The writer believes promotional messages can make travel information harder to hear.|Y|The example of a platform change lost among promotions explains the relief.
+?view|The writer wants the quiet hour abolished.|NG|Pointing out an inconsistency does not specify whether the writer wants to cancel or retain the scheme in future.
+
+#B2|medium|ferry|Evening ferry trial extended|News report|Scanning
+Northport’s transport board voted on Thursday to continue its late ferry service until the end of October, two months beyond the original trial. The final weekday crossing, previously at 8 pm, will continue to leave the mainland at 10 pm. Weekend departures are unaffected.
+According to figures released at the meeting, the late boat carried an average of 46 passengers per crossing in July, up from 28 in June. The operator said it needed 50 passengers per trip to cover running costs at current fares. A grant from the island’s tourism association will cover the expected shortfall during the extension.
+Several hotel owners welcomed the decision, saying that staff could now finish evening shifts without arranging private transport. The island’s cycling group was less enthusiastic. Its members had asked for more bicycle spaces on board, a request the board has put off until a review in September.
+The operator cautioned that the July figures included a week-long music festival. It will publish separate estimates for festival and ordinary evenings before the board considers a permanent timetable.
+?info|Which paragraph explains how a funding gap will be filled?|B:B identifies a grant and its source.|A:A gives timetable changes.|C:C reports local reactions.|D:D qualifies the statistics.
+?fact|The trial was originally due to end in August.|T|Two months before the end of October is the end of August.
+?fact|The July average covered operating costs at existing ticket prices.|F|The average of 46 fell below the required 50.
+?gap|Cyclists must wait until ___ for a review of their request.|September|C gives September for the review. October is when the trial ends.
+?short|Which event may have attracted extra passengers? Use two words.|music festival|D singles out the music festival. Increased hotel shifts are not identified as a special event.
+?mc|Why will the operator separate the July estimates?|To see whether unusual demand distorted the average:A festival could temporarily raise passenger numbers.|To change weekend fares:Weekend prices are never discussed.|To count bicycles instead of people:C mentions space for bicycles, a separate concern.
+
+#B2|long|repair|The repair that nobody saw|Feature story|Inference
+When a pair of theatre seats arrived in Mari’s workshop, she recognised the blue velvet before she read the label. As a child she had spent Saturday afternoons in the balcony of the Regent, watching adventures set in countries she could barely locate on a map. Now the cinema was being converted into a community theatre, and the architect wanted a pair of seats for the entrance hall. The rest had already been sold.
+The written instructions sounded simple enough. Make the seats safe to use and keep as much of the original material as possible. The metal frames were sound, but the springs had worn through the fabric in several places. Beneath one seat Mari found a folded programme from a film released in 1968. A name was written on the back, followed by a row of little stars. She slipped it into an envelope for the theatre manager.
+Her assistant, Joel, suggested ordering new velvet in the same shade. It would cost less than the hours required to repair the old material. Mari agreed about the price. Then she pointed to two pale patches where generations of hands had rested on the arms. With new cloth, she said, visitors might reasonably wonder why the theatre had gone to the trouble of saving old seats at all.
+For three evenings they worked fine thread through the damaged areas, using a stronger fabric underneath to take the strain. Joel photographed each stage for the workshop website. In the final photograph the repairs were almost impossible to find, even when he enlarged the image. He put the camera away without uploading anything.
+At the opening, an elderly visitor sat down, ran her fingers along the faded arm and smiled. “They’ve done absolutely nothing to these,” she told her companion. Joel opened his mouth. Before he could speak, Mari handed him a glass of lemonade. “I think,” she whispered, “we can put that on the website.”
+?heading|Choose a heading for paragraph B.|A brief, some damage and a discovery:B covers instructions, worn cloth and a programme.|Childhood at the Regent:Mari remembers childhood in A.|A public reaction:The visitor responds in E.
+?heading|Choose a heading for paragraph C.|The value of visible wear:Mari argues that faded patches preserve evidence of use.|The cheapest supplier:No suppliers are compared.|Hidden support for cloth:The supporting fabric appears in D.
+?info|Where does a character abandon an attempt to publicise the work?|D:Joel takes pictures but uploads none.|A:The seats arrive at the workshop.|B:Mari saves an object for the manager.|C:They discuss replacing velvet.|E:Mari proposes publicity rather than abandoning it.
+?tf|The architect wants the seats displayed in the entrance hall.|T|A specifies the location in the converted building.
+?fact|The handwritten name belongs to the elderly visitor.|NG|The name in B is never linked to the visitor in E.
+?fact|Mari disputes Joel’s claim that new velvet would cost less.|F|C explicitly says she agrees about the price.
+?gap|The metal frames were ___, although the fabric had holes.|sound|In B “sound” contrasts with damage and means in good condition, not noisy.
+?short|What did Mari place in an envelope? Use one or two words.|programme/a programme/folded programme|The object under the seat is a film programme. The label was on the delivery.
+?summary|The team preserved the worn surface. A hidden layer of stronger cloth took the ___ while fine thread repaired the damage.|strain|D uses “take the strain” for bearing force. The thread repairs the upper layer.
+?mc|Why does Mari suggest quoting the visitor?|The apparent lack of intervention shows their success:The repairs protect the seats without erasing their history.|She wants to expose a dishonest contractor:Mari and Joel did the work themselves.|She agrees that the seats remain unsafe:The hidden support addresses safety and she expresses satisfaction.
+
+#C1|short|empty-chair|The empty chair at consultation|Editorial|Author’s purpose
+When the council published the results of its consultation on evening childcare, it took understandable pride in the fact that every person present had been given time to speak. Less prominence was afforded to a detail on the invitation: the meeting had been scheduled for six o’clock on a weekday, and children could not be admitted.
+It is tempting to prescribe another meeting, perhaps at a more civilised hour. Yet almost any fixed hour will systematically inconvenience somebody. An invitation to submit a voice message over the course of a week would cost little and might tell us rather more about the obstacles faced by the people for whom the service is intended. The courtesy extended to those in the room is worth preserving. It is the composition of the room that merits attention.
+?mc|What is the editorial’s main purpose?|To advocate wider access to consultation:The author recommends an additional way to contribute.|To condemn the chair for interrupting speakers:Everyone present was given speaking time.|To argue against evening childcare:The process for gathering views is criticised, not the service.
+?view|The writer believes changing the hour alone would guarantee access for everyone.|N|The second paragraph says almost any fixed hour systematically inconveniences someone.
+?view|The writer thinks voice messages should be limited to two minutes.|NG|A week is proposed for submissions. No recording length is recommended.
+
+#C1|medium|maps|When a map becomes a memory|Academic passage|Critical reading
+In a classroom demonstration, volunteers walked an unfamiliar route containing twelve junctions. Half were randomly assigned to follow spoken directions through headphones. The remainder studied a map for four minutes before setting out and carried it with them. A tutor accompanied each walker, intervening only when a wrong turn would have taken the participant outside the study area.
+On arrival, the headphone group had made fewer wrong turns. Asked the following morning to sketch the route without assistance, however, the map group placed more landmarks in the correct sequence. The apparent reversal is less puzzling once navigation during a journey is distinguished from the construction of a representation that can be retrieved later.
+One interpretation is that spoken instructions relieved walkers of the need to relate individual decisions to the layout of the neighbourhood. Yet the design confounds the medium of instruction with advance preparation. Only the map group had an opportunity to preview the entire route. Random assignment can reduce systematic differences between participants; it cannot disentangle two features of a treatment that always occur together.
+A more informative comparison would allow some listeners to hear a complete account of the route in advance while withholding a preview from some map users. Even then, sequencing landmarks would remain a narrow measure of spatial knowledge. A person who could devise a shortcut between two points might nevertheless recall the shopfronts in the wrong order.
+?heading|Choose a heading for paragraph B.|Success depends on the task:The groups lead on different outcomes.|The recruitment of volunteers:Assignment is in A.|Designing a second experiment:D proposes a revised comparison.
+?fact|Both groups had four minutes to preview the route.|F|A and C reserve advance preparation for the map group.
+?fact|The tutor intervened exactly twice.|NG|A specifies a condition for intervention without reporting its frequency.
+?view|The author regards random allocation as sufficient to isolate the effect of instructional medium.|N|C explains that randomisation cannot separate features consistently bundled together.
+?gap|The design confounds the medium of instruction with advance ___.|preparation|C identifies the second feature as preparation. Participant differences are a separate concern.
+?mc|Why does the writer mention devising a shortcut?|To illustrate a capacity the sketch score might miss:Spatial reasoning may coexist with poor landmark sequencing.|To show participants broke the rules:The shortcut is hypothetical.|To recommend a faster walking speed:The example concerns knowledge rather than pace.
+
+#C1|long|night-count|Counting the city after dark|Investigative feature|Conclusions
+For years the city’s annual portrait of its night-time economy had been assembled at a desk, from licensing applications, restaurant receipts and tickets sold for performances beginning after seven. When the latest edition announced a recovery to pre-closure levels, a group of night workers asked a disarmingly simple question. Where, in this account of the city after dark, was the hospital laundry?
+The question prompted a pilot survey. On four Thursdays in November, pairs of researchers stood outside six transport interchanges between midnight and four in the morning. They approached every fifth person crossing a painted line and asked what had brought them out at that hour. Anyone declining an interview was counted, so that the proportion responding could be calculated. No names were recorded.
+Of the 840 people who agreed to speak, just over half were travelling to or from paid work. Cleaning, warehousing and healthcare featured prominently. A striking minority were making journeys connected with unpaid care, often to relieve a relative who had spent the evening looking after a child. The city’s original indicators would scarcely have registered either the trip or the labour that required it.
+At a press briefing, a councillor described the findings as proof that most people out after midnight were workers. The researchers demurred. Their procedure gave each person crossing the line a predictable chance of being approached. It gave somebody driving straight into an underground staff car park no chance whatever. Nor was a Thursday in November necessarily representative of a Saturday in July. Consistency within the sampling frame could not compensate for its boundaries.
+There was a further complication. At one interchange a bus arrived shortly before the end of each shift. Passengers hurrying to make a connection were particularly likely to decline an interview. The team could calculate how many had refused, but, in the absence of information about their journeys, could only speculate about the direction in which those refusals might have shifted the result.
+The transport committee has nevertheless put the survey to use. Rather than revise the official estimate of the night-time workforce, it has asked three large employers to share anonymised shift schedules so that the last buses can be compared with actual finishing times. A statistic too fragile to bear the weight of a citywide claim has proved quite sturdy enough to suggest where the next enquiry should begin.
+?heading|Choose a heading for paragraph A.|An omission in a familiar measure:The laundry exposes the limits of an entertainment-based portrait.|The mechanics of fieldwork:B gives the sampling procedure.|A collapse in ticket sales:The report actually announces recovery.
+?heading|Choose a heading for paragraph E.|The unknown effect of refusals:The team knows the count but cannot determine the bias.|A timetable already revised:F proposes a comparison, not a completed change.|Seasonal variation:D contrasts months and weekdays.
+?info|Which paragraph gives a concrete follow-up involving employers?|F:F requests shift schedules.|B:B details recruitment.|C:C lists occupations and caring journeys.|D:D challenges a generalisation.|E:E considers nonresponse.|A:A describes the old indicators.
+?fact|Researchers approached every fifth person who crossed their line.|T|B specifies the interval for invitations, not completed interviews.
+?fact|Exactly 840 people were invited to participate.|F|C counts 840 consenting respondents. E confirms others refused, so invitations exceeded 840.
+?fact|Most people declining interviews were healthcare workers.|NG|E explains that the purposes of refused journeys were unknown. C describes respondents only.
+?view|The researchers accept the councillor’s citywide interpretation.|N|They demur and identify people and times excluded by the design.
+?gap|A traveller going directly into a staff car park fell outside the sampling ___.|frame|D uses “sampling frame” for the population accessible to the procedure. A predictable interval cannot widen it.
+?summary|Officials resisted revising workforce estimates. They instead requested anonymised shift ___ to check bus provision.|schedules|F names the requested records. Finishing times are what the records will reveal.
+?mc|Which conclusion best reflects the final paragraph?|Limited evidence can guide a narrower investigation:The committee uses the survey to frame a testable transport question.|The survey proves buses must run later:Schedules have yet to be compared.|Sampling limits make the findings worthless:The committee has already found a use for them.
+
+#C2|short|footnote|In praise of the inconvenient footnote|Literary essay|Tone
+There is a species of editor to whom a footnote is a confession of architectural failure. Had the author built the sentence properly, so the argument runs, the reader would scarcely need to descend a staircase in the middle of it. I have some sympathy with this view whenever the excursion yields only the information that a distinguished colleague concurs.
+Occasionally, though, the staircase leads to the foundations. A date which the sentence, with all the serene confidence of movable type, presents as settled turns out below stairs to depend on a conjectural reading of a damaged postmark. To promote the entire dispute into the sentence might well render it uninhabitable. To demolish the staircase would leave us admiring a structure whose most interesting property is the precariousness of its support.
+?mc|What best describes the essay’s rhetorical stance?|Wry appreciation tempered by discrimination:The writer jokes about empty notes before defending revealing ones.|Unqualified reverence for scholarly convention:The first paragraph dismisses notes that merely cite agreement.|Contempt for readers who check sources:The extended metaphor rewards readers who investigate foundations.
+?view|The writer thinks every dispute over evidence belongs in the main sentence.|N|Rendering the sentence “uninhabitable” suggests that full inclusion may impede comprehension.
+?gap|The apparently secure date rests on a conjectural reading of a damaged ___.|postmark|The postmark is the uncertain evidence. Movable type conveys the appearance of certainty.
+
+#C2|medium|translation|The translator’s second audience|Critical essay|Context clues
+Reviewers sometimes commend a translation on the grounds that its characters sound precisely like people one might encounter on a contemporary commuter train. The compliment is intelligible. Few of us would willingly spend three hundred pages in the company of speakers whose every utterance advertised its passage through a dictionary. But the imagined carriage has a curious admission policy. Whose commute, and in which decade, supplies the norm against which a voice is judged natural?
+Consider a novel in which a clerk addresses his employer with an elaborate courtesy that the employer conspicuously declines to reciprocate. Render both voices in the same companionable idiom and one has removed an obstacle to fluency. One has also, quite possibly, promoted the clerk. An asymmetry which the original reader could hear without being instructed to notice it has disappeared from the transaction.
+The temptation is to reinstate hierarchy by scattering antique titles through the dialogue. That remedy has its own side effects: an exchange that was oppressively ordinary for its first audience may acquire the agreeable remoteness of costume drama for its second. A translator might instead allow the employer to interrupt with impunity while obliging the clerk to negotiate, syntactically, for permission to finish a thought.
+Such liberties are defensible only insofar as they answer to constraints in the work. An interruption invented to restore an audible inequality is a different proposition from one inserted because the translator finds the scene a trifle slow. Fidelity, on this account, requires an ear for what an utterance does to the person who must answer it.
+?mc|In context, what has “promoted the clerk” most nearly accomplished?|Raised his apparent social standing:Equal speech obscures a hierarchy without changing his job.|Secured a better salary:No employment terms are altered.|Made him the narrator:The question concerns conversational status, not viewpoint.
+?view|The author regards anachronistic titles as a risk to the intended effect.|Y|Costume drama may make an ordinary oppression seem pleasantly remote.
+?view|The author considers stage translation easier than prose translation.|NG|The discussion of dialogue and costume drama never ranks translation tasks.
+?info|Where does the author distinguish two motives for inventing an interruption?|D:D contrasts restoring inequality with speeding up a scene.|A:A interrogates the norm of natural speech.|B:B diagnoses a loss of status cues.|C:C proposes interruptions without yet comparing motives.
+?summary|One possible solution uses unequal speaking rights. The employer may interrupt freely; the clerk must negotiate for ___ to finish.|permission|C uses permission to describe constrained syntax. Courtesy is the original social marker in B.
+?mc|What principle unites the examples?|Preserve the social force of speech even when devices change:The conclusion values effects on the listener.|Maximise ease for modern commuters:The opening questions this standard.|Preserve each formal feature regardless of effect:The warning about antique titles rejects mechanical copying.
+
+#C2|long|absent-letters|The evidential life of an unanswered letter|Academic passage|Critical reading
+The catalogue of a provincial merchant’s papers contains, under the year 1842, a disconcertingly confident entry: “Correspondence with the northern houses ceases.” What ceases, strictly speaking, is a run of letters received from three firms whose addresses happen to lie north of the river. The distinction may appear pedantic until one notices that the merchant’s own outgoing letters, preserved for much of the preceding decade in a sequence of copybooks, become unavailable at almost precisely the same point. Two silences, superficially corroborative, may have only one history.
+The temptation to read the catalogue as a chronicle is encouraged by the physical arrangement of the collection. Each year occupies a handsome box of approximately the same dimensions. Within each, documents have been unfolded, flattened and placed in acid-free folders. A visitor turning from 1841 to 1842 encounters no physical discontinuity commensurate with the apparent commercial rupture. Uniformity of housing, an achievement of conservation, has inadvertently lent the surviving record an air of uniform coverage.
+A packing list compiled when the papers changed hands in 1896 complicates matters. Among consignments identified by date, the clerk recorded a parcel labelled simply “River business — damp”. A later hand has struck through the entry. Whether the parcel was discarded, dried and redistributed, or merely transferred to a different cart is beyond determination. To assign the missing letters to it would be to furnish a remarkably obliging container for whatever the historian happens to lack. Yet to ignore the entry would be to assume, equally gratuitously, that survival was indifferent to the subject matter of the papers.
+A more promising line of enquiry begins with an apparently peripheral series: invoices for the carriage of samples. These were kept separately because transport charges were settled quarterly by a partner resident in another town. In the spring of 1843, two invoices identify destinations corresponding to the addresses of the northern firms. Neither names a recipient. Premises could be shared, and samples, unlike letters, might be dispatched in the hope of initiating a relationship rather than in fulfilment of an existing one.
+It is worth specifying just how little, and how much, these invoices accomplish. They do not restore a conversation. They do make it somewhat harder to maintain that the merchant had withdrawn altogether from the district. Their force derives less from the modest information inscribed on them than from the circumstance that the administrative routine responsible for their preservation differed from the one that assembled the correspondence. Had they been tucked inside the missing copybooks, the same accident might have deprived us of both series.
+Suppose, however, that a ledger were discovered tomorrow recording regular payments from all three firms throughout 1843. Would the catalogue then stand refuted? Only if we had allowed “correspondence” to expand, almost imperceptibly, into “commercial relations”. Payments might discharge old obligations; even new orders might have been negotiated through an intermediary. An archive can be made to contradict itself with impressive frequency if the propositions attributed to its constituent parts are permitted to drift between one comparison and the next.
+The most useful amendment to the catalogue would therefore be a surprisingly modest one: “No later incoming letters from these firms have been identified in this collection.” Its qualifications locate the observation in a direction of communication, a body of material and a present state of knowledge. They also make the assertion vulnerable to a perfectly ordinary discovery in a mislabelled folder. That vulnerability, far from betraying a want of scholarly nerve, is the principal advantage of the revision.
+?heading|Choose a heading for paragraph B.|How conservation creates an impression of continuity:Uniform boxes mask uneven survival.|Why the firms ended their relationship:B establishes no commercial cause.|The recovery of damaged parcels:The parcel first appears in C and its fate remains unknown.
+?heading|Choose a heading for paragraph F.|Keeping the proposition under test constant:The hypothetical ledger exposes a shift from letters to trade.|Proof of renewed correspondence:The ledger is hypothetical and payments would not prove letters.|Why quarterly accounting failed:The quarterly arrangement in D preserves a separate source.
+?info|Which paragraph explicitly weighs the hazards of both using and dismissing a crossed-out entry?|C:C rejects both convenient reconstruction and unwarranted indifference.|A:A distinguishes two silences.|B:B examines physical presentation.|D:D explores invoices.|E:E assesses independent preservation.|F:F tests a hypothetical discovery.|G:G revises the catalogue.
+?fact|The invoices specify the names of the people who received the samples.|F|D distinguishes destinations from recipients and says neither invoice names a recipient.
+?fact|The person who crossed out the parcel entry was the original clerk’s supervisor.|NG|C identifies a later hand without identifying its owner or rank.
+?view|The author believes independent routes of preservation strengthen the evidential value of the invoices.|Y|E explicitly attributes their force to a different administrative routine.
+?view|The author treats vulnerability to a later discovery as a weakness in a catalogue claim.|N|G calls precisely that vulnerability the revision’s principal advantage.
+?gap|Even recent orders might have been arranged through an ___.|intermediary|F supplies a channel other than direct correspondence. A partner in D handles transport costs.
+?summary|The revision limits its scope to incoming letters in one collection. A discovery in a mislabelled ___ could overturn it.|folder|G gives a folder as an ordinary place to discover counterevidence. The parcel in C is conjectural.
+?mc|Which methodological conclusion is most defensible?|A claim of absence must specify what was sought and where:The revision bounds the claim by direction, collection and current knowledge.|Two incomplete series necessarily corroborate each other:A warns that both gaps may share a cause.|Indirect evidence settles whether letters were exchanged:E and F separate activity in a district from actual correspondence.

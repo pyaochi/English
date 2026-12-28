@@ -1,0 +1,53 @@
+.speech{overflow-wrap:anywhere}
+.speech-path{margin-top:24px}
+.voice-cover{background:linear-gradient(110deg,#922254,#bc285b 62%,#e3486e)}
+.voice-cover:after{background-image:url(speaking.svg);width:32%}
+.voice-cover h1,.voice-cover p{max-width:66%}
+.speech [hidden]{display:none}
+.speech button:disabled{cursor:not-allowed;opacity:.55}
+.speech .guide-card strong,.speech a:not(.guide-card,.primary),.speech button:not(.primary),.speech summary{color:var(--brand);font-size:14px;font-weight:750}
+.speech .guide-card strong{display:block;margin-top:16px}
+.speech .finder input{flex:1 1 145px}
+.recent-voice,.voice-links,.voice-buttons,.voice-settings{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.recent-voice a{padding:14px}
+.voice-links{justify-content:space-between;margin-bottom:18px}
+.voice-settings{margin:18px 0}
+.voice-settings label{margin:0;font-size:14px}
+.voice-settings select{background:var(--paper);border:1px solid var(--edge);font:inherit;border-radius:10px;color:var(--ink);padding:9px;margin-left:5px}
+.voice-columns{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:start}
+.voice-box{min-width:0;padding:clamp(16px,2.1vw,30px)}
+.voice-box p{margin:12px 0 18px;line-height:1.75}
+.voice-box small{display:block;line-height:1.55;font-size:13px;margin:8px 0}
+.voice-box .icon{width:19px}
+.voice-samples{display:grid;gap:8px;margin:14px 0 18px}
+.voice-samples button,.voice-buttons button{border:1px solid var(--edge);border-radius:12px;padding:11px;text-align:left}
+.voice-samples button:hover,.voice-buttons button:hover{background:var(--tint);border-color:var(--brand)}
+.voice-samples small{font-weight:550;margin:2px 0 0}
+.letters-grid{grid-template-columns:repeat(auto-fit,minmax(82px,1fr))}
+.voice-prompt,.recorder{background:var(--tint);padding:18px;border-radius:16px;margin-bottom:20px}
+.voice-prompt h2{font-size:20px;margin-bottom:12px}
+.voice-prompt .voice-model{font-size:21px;font-weight:700}
+.voice-review{margin:15px 0 22px;border-left:3px solid #db456c;padding-left:16px}
+.voice-review button{text-align:left;margin-bottom:14px}
+.voice-review p{margin:10px 0}
+.voice-box details{padding:16px 0;border-top:1px solid var(--edge);margin-top:14px}
+.voice-box summary:after{content:"+";margin-left:auto}
+.voice-box details[open] summary:after{content:"−"}
+.voice-box audio{width:100%;margin:10px 0}
+.recorder{background:var(--bg);margin:18px 0}
+.recorder #mic-status{font-size:14px;margin:12px 0}
+.recorder #record,.recorder #stop{color:white;background:#bd2354;border-color:#bd2354;padding:12px 18px}
+.recorder #stop{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.recorder #clock{font-weight:750;font-variant-numeric:tabular-nums}
+.voice-buttons button{background:var(--paper)}
+.session-link,.voice-box .primary{margin-top:16px;width:fit-content}
+@media(max-width:850px){
+ .voice-columns{grid-template-columns:100%}
+ .voice-box#practice{grid-row:1}
+ .voice-cover h1{max-width:100%}
+ .voice-cover:after{top:auto;bottom:6%;height:36%;width:28%}
+ .voice-cover .meter{max-width:70%;flex-wrap:wrap}
+ .voice-settings{gap:8px}
+ .voice-settings label{font-size:12px}
+ .voice-settings select{padding:8px 4px}
+}

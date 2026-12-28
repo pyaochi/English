@@ -1,0 +1,71 @@
+fronting|Formal argument|Restrictive openings in speeches
+Control the position of auxiliary verbs after fronted restrictions.
+A speaker can delay a conclusion by beginning with Only after the figures were audited. The restriction changes the shape of the main clause.
+Fronted negative or restrictive adverbials often trigger subject–auxiliary inversion in the main clause. Move the first auxiliary ahead of its subject, or supply do if there is none. A time clause following only retains statement order. When only modifies the subject itself, the subject stays in its usual place and no inversion follows.
+Only then did the board respond.|Only after the chair spoke did we vote.|Only the chair spoke.
+Only when did the report arrive we acted inverts the wrong clause. Keep when the report arrived together and invert did we act.
+Turn a neutral incident report into a short speech. Front a time restriction, a frequency adverb and a negative condition. Mark the main subject in each case.
+Find the whole opening expression first. Invert the main clause only when the opening has restrictive or negative adverbial force.
+Rarely [have we/we have] encountered such precision.|Fronted rarely triggers inversion of the perfect auxiliary.
+Only the treasurer [knew/did knew] the balance.|Only modifies the subject; simple past knew suffices.
+Under no circumstances [should visitors/visitors should] enter.|The initial prohibition requires modal inversion.
+Only when the vote [ended/did end it] did we leave.|The subordinate time clause retains ordinary subject–verb order.
+Never before [had I/I had] heard such silence.|Had moves before its subject after never before.
+No sooner had the doors opened [than/when] the lights failed.|The conventional pairing is no sooner followed by than.
+Hardly had the ink dried [when/than] objections arrived.|Hardly in this temporal pattern pairs with when.
+At no stage [did she admit/did she admitted] liability.|Did carries past tense and requires plain admit.
+Little [did they suspect/they suspected] how close the vote would be.|Initial little means scarcely here and triggers inversion.
+Not until the third reading [was the error/the error was] noticed.|Invert the passive auxiliary after the entire restriction.
+Only by comparing both sets [can one/one can] detect the shift.|The fronted phrase restricts the means of detection.
+Only three samples [survived/did survived] the journey.|The focus is the subject itself. No inversion is triggered.
+Seldom [does a witness/a witness does] recall every detail.|Fronted seldom requires do-support in this simple present clause.
+Not only [did he object/he objected], but he also proposed an alternative.|The first coordinated clause opens with restrictive not only.
+Nowhere else [could the team/the team could] find a suitable site.|The negative location expression requires modal inversion.
+
+attachment|Editing research|Who owns the opening clause?
+Edit non-finite clauses so their implicit subjects are recoverable.
+A report begins “Having analysed the returns, a discrepancy emerged.” The reader briefly pictures a discrepancy analysing the returns.
+A non-finite clause lacks an independently tensed verb. In an ordinary introductory participle clause without its own subject, the main subject normally supplies the missing participant. A past participle often gives a passive reading. Having plus participle marks prior completion. An absolute construction names its own subject and therefore need not share the main subject.
+Having analysed the returns, we noticed a discrepancy.|Stored correctly, the slides remain usable.|The hearing over, the witnesses left.
+To reduce costs, the timetable was revised may obscure the decision-maker. In formal instructions prefer To reduce costs, the committee revised the timetable.
+Edit a methods paragraph. Circle each initial participle and draw an arrow to its understood subject. Rewrite any implausible pairing as a full clause.
+Check participant, voice and timing separately. A clear subject can matter more than a shorter sentence.
+Having interviewed ten residents, [the reporter filed a story/the story appeared].|The reporter can conduct interviews; the story cannot.
+[Exposed/Exposing] to daylight, the dye faded.|The dye receives exposure, so choose a passive participle.
+Having [measured/measure] the width, we cut the frame.|Having requires a past participle to mark prior completion.
+Walking through the gallery, [I noticed a crack/a crack caught my eye].|The opening clause requires a person capable of walking.
+Weather permitting, we will depart. What permits departure? [The weather/We]|Weather supplies the explicit subject of this absolute construction.
+Once [approved/approving] by the panel, the plan becomes binding.|The by phrase identifies the approver. The plan receives approval.
+Having been [warned/warning] about delays, we left early.|Been plus warned forms the passive perfect participle.
+[Using/Used] a microscope, the technician spotted a flaw.|The technician actively uses the instrument.
+To avoid ambiguity, [the editor added a date/the date appeared].|The editor can act with the stated intention.
+The meeting [having ended/having end], delegates dispersed.|The absolute construction takes the participle ended after having.
+Built on clay, [the house shifted/the owners noticed movement].|The house is the entity built on clay.
+Which explicitly marks prior completion? [Having signed the lease/Signing the lease]|Having signed encodes anteriority. Signing alone leaves timing to context.
+While reviewing the file, [we found two receipts/two receipts emerged].|The main subject should identify the people reviewing the file.
+Given enough time, the team could finish. Who receives the time? [The team/The deadline]|The understood passive subject is the team.
+Not [knowing/known] the code, I called reception.|The caller lacks knowledge. An active ing form expresses that state.
+
+source-distance|Editing research|Attribution and tense in reported claims
+Distinguish a current commitment from a report tied to an earlier perspective.
+An interviewer quotes “I am available tomorrow.” A month later the reporter needs a new time anchor.
+Backshift moves a reported verb into a past-oriented frame after a past reporting verb. It does not prove the original situation has ended. Retain a present tense when deliberately presenting a fact as still current. Deictic words such as here and tomorrow depend on the speaker’s position in time and space. Indirect questions use statement order.
+On Monday she said she would return the following day.|He asked whether the figures were final.|The guide explained that ice floats on water.
+Avoid asked where was the file. The embedded question is where the file was. The whole sentence reports a question rather than directly asking it.
+Report a briefing from another city a week later. Change two time references, embed a question and explicitly identify a claim you still accept.
+Set the reporting perspective first. Backshift, time words and word order solve different problems.
+Apply backshift to “I will resign”: Jo said she [would/will have] resign.|Will shifts to would; the main verb remains plain.
+She asked where [the file was/was the file].|An embedded question retains statement order.
+He [told/said] me the figures were final.|Tell takes the listener as its direct object in this construction.
+Reporting a week later, Monday’s tomorrow becomes [the following day/yesterday evening].|The next day relative to Monday was Tuesday, regardless of the later report.
+He wanted to know [whether/that] we agreed.|Whether introduces the unresolved yes-or-no question.
+The chair advised us [to wait/waiting].|Advise takes an object followed by a to-infinitive here.
+She denied [altering/to alter] the record.|Deny selects an ing complement for the disputed action.
+The witness claimed he had [seen/saw] a light.|Backshift to past perfect requires the participle seen.
+They asked who [had signed/had they signed] the form. The missing person is the signer.|Who already supplies the subject. They would introduce a second subject.
+The lawyer warned them [not to speak/to not spoke].|The negative infinitive uses not to plus the plain verb.
+“She said she lived nearby.” Does this prove she moved away? [No/Yes]|Backshift can simply reflect the past reporting perspective.
+He [said/told] that the bridge was safe. No listener is named.|Say permits a direct that-clause without an indirect object.
+She asked me what I [needed/did I need].|The embedded clause already has I as its subject.
+The manager apologised [for/to] missing the deadline.|Apologise for introduces the action being regretted.
+He promised [to reply/replying] before noon.|Promise takes a to-infinitive for the promised action.

@@ -1,0 +1,242 @@
+a1-flavours|Food and drink|Talking about taste|vocabulary
+Describe the taste of food and say when a taste is too strong.
+You try a drink at a friend’s house. Your friend asks “What does it taste like?” You can describe the taste even if you do not know the name.
+Sweet is the taste of sugar. Salty is the taste of salt. A lemon can taste sour. Strong black coffee can taste bitter. Spicy food can make your mouth feel hot. Say tastes before a describing word: “It tastes sweet.” Say tastes like before a food name: “It tastes like honey.”
+The soup tastes salty.|This fruit tastes like a lemon.|The sauce is too spicy for me.
+“It tastes like sweet” mixes two patterns. Use “It tastes sweet” or “It tastes like sugar.”
+Think of three foods you know. Write how each one tastes. Compare one to another food with tastes like.
+Describe the taste after tastes. Name a similar food after tastes like.
+Which taste comes from sugar? [Sweet/Salty]|Sugar gives a sweet taste.
+This soup has a lot of salt. It tastes [salty/sour].|Salt gives food a salty taste.
+A fresh lemon often tastes [sour/salty].|Lemon juice gives a sour taste.
+Black coffee without sugar can taste [bitter/salty like sea water].|Coffee often has a bitter taste.
+A hot chilli makes my mouth burn. It is [spicy/icy].|Spicy can describe the heat of chilli.
+This cake tastes [sweet/like sweet].|Sweet describes the taste directly.
+The drink tastes [like/likes] peach juice.|Use like before a food or drink name.
+“Too salty for me” means I want [less salt/more salt].|Too salty means more salt than I like.
+Which question asks about taste? [What does it taste like?/How much does it weigh?]|Taste asks about the food in your mouth.
+“It tastes like honey.” What is similar to the food? [Honey/A plate]|Like introduces the thing with a similar taste.
+The soup has very little salt. To make it saltier add [salt/sugar].|Salt makes the salty taste stronger.
+“I like sweet drinks.” Which drink fits? [Tea with plenty of sugar/Water with only salt]|Sugar makes the tea sweet.
+Which word describes a taste rather than a colour? [Bitter/Purple]|Bitter tells you about flavour.
+These apples [taste/tastes] sour.|Plural apples take taste without s.
+“The curry is spicy but I like it.” Does the speaker enjoy the curry? [Yes/No]|I like it gives the speaker’s opinion.
+
+a1-texture|Food and drink|Soft bread and crunchy apples|vocabulary
+Describe how food feels when you touch it or eat it.
+Two apples have the same colour. One makes a noise when you bite it. The other is easy to press with your finger.
+Texture means how something feels. Soft food is easy to press or cut. Hard food is difficult to press. Crunchy food makes a noise when you bite it. Smooth soup has no small pieces in it. Thick soup pours slowly. Thin soup moves more like water.
+The bread is soft inside.|I like crunchy carrots.|This soup is thick and smooth.
+Thick and smooth can go together. Thick tells you how easily soup pours. Smooth tells you about pieces in it.
+Choose a fruit and a soup. Give two words for how each feels. Ask a friend which food is easier to bite.
+Think about pressing, biting and pouring. Use a different word for each thing you notice.
+Bread you can press easily is [soft/hard].|Soft things change shape easily.
+An apple makes a loud sound when you bite it. It is [crunchy/silent].|Crunchy food makes a sound.
+Soup without any little pieces is [smooth/full of lumps].|Smooth means there are no lumps.
+Which soup pours more like water? [Thin soup/Very thick soup]|Thin soup flows easily like water.
+An ice cube is difficult to press. It feels [hard/soft].|Hard things resist your finger.
+Which word describes how food feels? [Texture/Price]|Texture is about how something feels.
+“The carrot is too hard to bite.” What is difficult? [Eating it/Seeing it]|Biting is part of eating.
+The sauce moves very slowly when I pour it. It is [thick/thin like water].|A thick sauce flows slowly.
+“There are small pieces in my soup.” Is it completely smooth? [No/Yes]|Pieces stop it being completely smooth.
+Which food makes a noise when you bite it? [A crunchy biscuit/Smooth yoghurt]|A crunchy biscuit breaks with a sound.
+“Soft inside, hard outside.” Which part is easy to press? [The inside/The outside]|Soft describes the inside here.
+The pear is hard now. It gets softer. Is it easier to cut? [Yes/No]|Softer fruit gives way more easily.
+Can a soup be thick and smooth together? [Yes/No]|Slow pouring and no lumps can go together.
+Which word is about taste rather than texture? [Salty/Crunchy]|Salty describes the taste of salt.
+“I like my soup thin.” Which bowl should I take? [The one that pours easily/The one that hardly moves]|Thin soup moves easily when poured.
+
+a1-cafe-sizes|Food and drink|Choosing a drink size|reading
+Read a drink price board and compare sizes, prices and extras.
+The board says “Tea: small £1, large £2. Juice: small £2, large £3. Cold water free. Extra milk 20p. Bring your own cup and pay 10p less for tea.”
+Small and large tell you the size of the drink. Extra means more than usual. Free means you pay nothing. Less means you pay a smaller amount. There are 100 pence in one pound. Write twenty pence as 20p or £0.20. Look for the drink name first and then its size.
+One large juice costs three pounds.|A small tea with extra milk costs £1.20 in a café cup.|Cold water costs nothing.
+The cup offer says tea. Do not take 10p off the price of juice. Read the last words of the offer too.
+Write an order for a small tea with your own cup and a large juice. Write the two prices and add them. Check which drink gets the lower price.
+Find the drink and its size. Add the extras and check who gets the lower price.
+@reference Tea: small £1, large £2. Juice: small £2, large £3. Cold water free. Extra milk 20p. Bring your own cup and pay 10p less for tea.
+Which size of tea costs £1 before extras? [Small/Large]|Small follows tea with a one-pound price.
+The large juice costs [£3/£2].|Read large on the juice line.
+Which drink costs nothing? [Cold water/Small tea]|Free means you pay nothing.
+Extra milk costs [20p/£20].|The p tells us the price is in pence.
+Which drink has a special price with your own cup? [Tea/Juice]|The offer ends with for tea.
+How much is a small juice? [£2/£1]|Small juice is listed at two pounds.
+Which costs the same as a large tea at the usual price? [Small juice/Large juice]|Both cost two pounds before extras.
+How much more is large juice than small juice? [£1/£2]|Three pounds minus two leaves one.
+How many pence are in £1? [100/10]|One hundred pence make a pound.
+You bring your own cup for a small tea. Pay [90p/£1.10].|Take ten pence off one hundred pence.
+Large tea with your own cup and no extras costs [£1.90/£2.10].|Ten pence less than two pounds is £1.90.
+One large tea in a café cup with extra milk costs [£2.20/£2.02].|Add twenty pence to two pounds.
+Does the board give a lower juice price for your own cup? [No/Yes]|The lower price is for tea only.
+You buy a large juice and take free water. Total? [£3/£4]|Water adds nothing to the price.
+You have £1 and no cup. Which can you buy? [Small tea/Small juice]|Small tea costs one pound and juice costs more.
+
+a1-table-requests|Food and drink|Passing food at the table|speaking
+Ask someone to pass an item and offer it to another person.
+You can see the bread but you cannot reach it. The person beside the bread can help you.
+Pass means move something to another person. Reach means get your hand to something. Say “Could you pass me the bread, please?” You can also say “Pass the bread to me, please.” When you give it, say “Here you are.” To offer more, ask “Would you like some more?”
+Can you pass me the salt? — Here you are.|Please pass the water to Kim.|Would you like more bread? — No, thanks. I’m full.
+“Pass me the salt” and “Pass the salt to me” work. Keep to when the person comes after the thing.
+Put three things on a table. Ask a friend for the far one. Pass another thing to your friend and offer more of the third.
+Name the thing and the person. Use pass me something or pass something to me.
+The bread is too far away. I can’t [reach/read] it.|Reach means get your hand to it.
+Could you pass [me/I] the butter?|Me receives the butter after pass.
+Pass the bowl [to/at] Ben, please.|To introduces the person receiving it.
+You give a friend the bread. Say [Here you are./Where are you?]|Here you are goes with giving something.
+“Would you like more rice?” Decline: [No, thanks./Yes, please.]|No thanks politely says you do not want more.
+“Pass Jo the water.” Who gets the water? [Jo/The speaker only]|Jo is named as the receiver.
+Choose the same request as “Pass me the cup.” [Pass the cup to me./Pass me to the cup.]|The cup moves to the speaker.
+“I’m full.” Does the speaker need more food now? [No/Yes]|Full here means having eaten enough.
+Offer another piece of bread: [Would you like some more bread?/Where is the bread?]|Would you like introduces an offer.
+“Yes, please” after an offer of fruit means [I’d like some./I don’t want any.]|Yes accepts the offer of fruit.
+The salt is near your hand. Can you reach it easily? [Yes/No]|Near your hand means within easy reach.
+Ask for the water politely: [Could you pass the water, please?/The water is cold.]|The question asks someone to move the water.
+Please pass [her/she] a spoon.|Her names the person receiving a spoon.
+“Pass the juice to us.” How many people does us include? [More than one/Only one]|Us includes the speaker and someone else.
+“Which bowl?” You want the green one. Say [The green one, please./Green is a colour.]|The green one tells the helper which bowl.
+
+a1-food-label|Food and drink|Finding ingredients on a packet|reading
+Read a short food label and tell ingredients, amount and storage instructions apart.
+A packet says “Oat bites. Ingredients: oats, apple, sugar, butter. Contains milk. May contain nuts. Weight: 120 g. Keep in a cool, dry place.”
+Ingredients are the foods used to make something. Contains means something is in the food. May contain means it is possible that some is there. Weight tells you how heavy the food is. The letter g means grams. Keep tells you how to store the packet. For an allergy, ask for help if you are unsure about a label.
+Apple is on the list of ingredients.|The label says milk is present.|The label does not say the bites are free from nuts.
+“May contain nuts” does not mean “no nuts”. It also does not say that every packet has nuts.
+Copy the packet name. Make four headings: Ingredients, Warnings, Weight and Where to keep it. Put the words from the label under each heading.
+Read each heading separately. Notice the difference between contains and may contain.
+@reference Oat bites. Ingredients: oats, apple, sugar, butter. Contains milk. May contain nuts. Weight: 120 g. Keep in a cool, dry place.
+What is the name of the food? [Oat bites/Weight]|Oat bites comes before the ingredient list.
+Which heading lists foods used to make the bites? [Ingredients/Weight]|Ingredients tells us what the maker used.
+Which fruit appears on the label? [Apple/Pear]|Apple is listed after oats.
+What does g mean in 120 g? [Grams/Glasses]|Grams are a unit of weight.
+What does “Keep in a cool, dry place” tell you? [How to store it/How to make it]|Keep gives instructions for storage.
+Which is first on this ingredient list? [Oats/Butter]|Oats comes directly after Ingredients.
+Which sweet ingredient does the label name? [Sugar/Salt]|Sugar appears between apple and butter.
+Does the label say the bites contain milk? [Yes/No]|Contains milk is a clear statement.
+What does the label say about nuts? [They may be present./There are no nuts.]|May contain means they are possible.
+Does “may contain” mean every packet certainly has nuts? [No/Yes]|May expresses a possibility rather than certainty.
+What is the weight on this packet? [120 grams/12 grams]|The number before g is 120.
+Which place fits the storage words? [A cool, dry cupboard/A hot, wet shelf]|Both cool and dry match the cupboard.
+Is butter named as an ingredient? [Yes/No]|Butter ends the list of ingredients.
+Which detail is missing from this short label? [The price/The weight]|It gives grams but no price.
+Which line gives a warning about a possible ingredient? [May contain nuts./Keep in a cool, dry place.]|May contain names something that could be present.
+
+a1-mealtimes|Daily life|Breakfast, lunch and dinner|vocabulary
+Name daily meals and talk about eating between meals.
+Rosa eats at seven in the morning, at noon and again at seven in the evening. At four she has an apple.
+Breakfast is the first meal of the day, usually in the morning. Lunch is a meal around the middle of the day. Dinner often means the main evening meal, but some people call their main midday meal dinner. A snack is a small amount of food between meals. Use have or eat with a meal name.
+I have breakfast at seven.|We eat lunch at school.|I have a snack before dinner.
+For your usual meal, say “I have breakfast at eight.” You can add a when describing a particular meal: “I had a big breakfast.”
+Write a day of meals with times. Add one snack. Ask a friend what they call the main meal in their home and when they eat it.
+Use breakfast for the first meal and lunch for a midday meal. Ask the time if dinner is unclear.
+What is the first meal after you wake up in the morning? [Breakfast/Dinner at night]|Breakfast usually starts the day.
+Which meal is usually around noon? [Lunch/Breakfast before sunrise]|Lunch is a midday meal.
+An apple between lunch and dinner is a [snack/main meal].|A small bite between meals is a snack.
+“We have dinner at seven in the evening.” Is this before noon? [No/Yes]|Evening comes after the middle of the day.
+I usually [have/has] breakfast at home with my family.|Use have with I for this routine.
+Which phrase describes a small meal at the start of the day? [A light breakfast/A late dinner]|Light means small here and breakfast starts the day.
+“I eat lunch at school.” Where do I eat? [At school/At noon]|At school gives the place.
+Someone invites you to dinner. To check the time, ask [What time is dinner?/How big is the plate?]|Dinner can happen at different times.
+Which sentence describes a regular meal? [I have lunch at one every day./I had lunch at one yesterday.]|Every day tells us the meal is a routine.
+“I had a big breakfast.” Was there a lot of food? [Yes/No]|Big describes the size of the meal.
+“I skipped breakfast.” Did I eat that meal? [No/Yes]|Skip a meal means miss it.
+“A snack after school.” When do you eat it? [When school is over/Before school starts]|After means later than the school day.
+What can dinner mean in some homes? [The main midday meal/Only a drink of water]|Some families call the midday meal dinner.
+“Lunch is ready.” What is ready? [A meal/A bed]|Lunch names food for a meal.
+Which pair names two meals? [Breakfast and lunch/Noon and midnight]|Breakfast and lunch are meals. Noon and midnight are times.
+
+a1-before-after|Daily life|Before and after a daily event
+Put two jobs in the right order with before and after.
+You brush your teeth after breakfast. Can you start the same message with “Before I brush my teeth” and keep the order?
+Before means earlier than. After means later than. In “I eat before school”, eating comes first. In “I eat after school”, school comes first. You can put the time words at the start: “After school, I eat.” Look at before or after to find the real order, even when the sentence begins with the later job.
+Before bed, I read.|I wash my hands before I eat.|After I eat, I wash the plate.
+“I eat after I cook” puts eating first on the page. Cooking still comes first in time. Draw an arrow from cook to eat.
+Write three jobs in time order. Join the first two with before. Join the last two with after. Draw arrows to check both sentences.
+Before points to an earlier action. After points to a later one. The first word on the page may not be the first event.
+“I dress before breakfast.” What happens first? [I dress./I eat breakfast.]|Before puts dressing earlier than breakfast.
+“I read after lunch.” What comes first? [Lunch/Reading]|Reading comes later than lunch.
+Which word means earlier than? [Before/After]|Before gives the earlier time.
+“After school, we play.” When do we play? [Later than school/Before school starts]|After school places play at a later time.
+“I call before I visit.” Do I visit first? [No/Yes]|The call happens before the visit.
+“Before I eat, I wash my hands.” Which job comes second? [Eating/Washing my hands]|Hand washing comes before eating.
+“I sleep after I read.” Which is earlier? [Reading/Sleeping]|Sleeping follows the reading time.
+I cook at six and eat at seven the same evening. I cook [before/after] I eat.|Six is earlier than seven.
+We finish class at three and swim at four. We swim [after/before] class.|Four comes later than three.
+“I run before work.” Choose the same meaning. [Before work, I run./After work, I run.]|Moving before work to the start keeps the order.
+“After I arrive, I call home.” Choose the same order. [I arrive before I call home./I call home before I arrive.]|The arrival happens first in both correct sentences.
+“I buy a ticket before I get on.” Do I already have the ticket when I get on? [Yes/No]|Buying happens earlier than getting on.
+“We eat after the film.” Is the film over when we eat? [Yes/No]|After the film means when it has ended.
+First open the book. Then read. Complete: “Read [after/before] you open the book.”|Reading is the second step.
+“Call me before you leave.” Which order follows the request? [Call, then leave./Leave, then call.]|Before makes the call the first action.
+
+a1-day-parts|Daily life|In the morning and at night
+Use in, at and on with parts of a day and special times.
+You want to tell a friend when you study. You study most mornings and also on Tuesday evening.
+Use in the morning, in the afternoon and in the evening for general parts of the day. Say at night, at noon and at midnight. Noon is twelve in the middle of the day. Midnight is twelve at night. When you add a day name, say on Monday morning or on Friday evening. With this or every, leave out in and on.
+I read in the evening.|We play on Saturday afternoon.|I’m busy this morning. I work every night.
+Use “on Sunday morning” for a named day. Leave out the extra word in “this Sunday morning”.
+Write when you read, eat and relax. Use one general part of the day, one day with a time word and one phrase starting with every.
+Use in the for morning, afternoon and evening. Use at for night, noon and midnight. Choose on when you name a day.
+We have tea [in/at] the afternoon.|Use in the with afternoon.
+The stars come out [at/on] night.|At night is the usual general phrase.
+What time is noon? [Twelve in the day/Twelve at night]|Noon is the middle of the day.
+I study [on/in] Tuesday evening.|The named day takes on.
+Choose the normal phrase for today. [This morning/In this morning]|This morning needs no extra time word.
+We eat breakfast [in/on] the morning.|Use in the morning without a named day.
+The last train leaves [at/in] midnight.|At marks this exact time.
+They play football [on/at] Sunday afternoon.|Sunday names the day, so use on.
+I read [every evening/in every evening] after dinner.|Every evening stands alone here.
+“See you at noon.” Is this a daytime meeting? [Yes/No]|Noon means twelve during the day.
+We watch a film [in/at] the evening.|Evening normally takes in the here.
+I work [at/in] noon on Fridays.|Use at before noon.
+See you [on/at] Monday morning.|On introduces a named day and part of it.
+Choose the time between morning and evening. [Afternoon/Midnight]|Afternoon follows the middle of the day.
+Which sentence means a routine each night? [I read every night./I read this morning.]|Every night repeats across nights.
+
+a1-off-days|Daily life|On duty and off work|reading
+Read a short work rota and find who starts, finishes or has a day off.
+The café rota says “Monday: Ali 8 am–1 pm, Bea 1 pm–6 pm. Tuesday: Bea 8 am–1 pm, Ali off. Wednesday: Ali and Bea 9 am–2 pm.”
+A rota is a list of who works and when. A shift is one period of work. Start is the first time on the line. Finish is the second. Off after a name means that person does not work that day. Together means two people work at the same time.
+Ali starts at eight on Monday.|Bea finishes at one on Tuesday.|Both work together on Wednesday.
+“Ali off” on one day does not mean the café is closed. Look for other names on the same line.
+Copy the rota as two lists, one for Ali and one for Bea. Mark the day they work together. Write one question about a start time.
+Find the day and the name before reading the times. Check whether off is about one person or the whole workplace.
+@reference Monday: Ali 8 am–1 pm, Bea 1 pm–6 pm. Tuesday: Bea 8 am–1 pm, Ali off. Wednesday: Ali and Bea 9 am–2 pm.
+What does a rota tell you? [Who works and when/What drinks cost]|A rota lists people and working times.
+Who starts work at eight on Monday? [Ali/Bea]|Eight am follows Ali on Monday.
+Which word on the rota means no work for Ali that day? [Off/Start]|Off marks a day without work.
+At what time does Bea start on Tuesday? [8 am/1 pm]|The first time gives the start.
+What is one period of work called? [A shift/A price]|Shift names a period of work.
+Who works at 10 am on Monday? [Ali/Bea]|Ali works from eight until one.
+Which person works at 4 pm on Monday? [Bea/Ali]|Bea works from one until six.
+What time does Ali finish on Monday? [1 pm/6 pm]|The second time after Ali is one pm.
+Which day is Ali off? [Tuesday/Wednesday]|The Tuesday line says Ali off.
+Is Bea working at noon on Tuesday? [Yes/No]|Noon is between eight am and one pm.
+When does Bea finish on Tuesday? [1 pm/8 am]|Her shift ends at one in the afternoon.
+Which day has one shared shift for both workers? [Wednesday/Monday]|Wednesday gives both names the same times.
+How many people start at nine on Wednesday? [Two/One]|Both Ali and Bea start then.
+Are the two workers on duty at 3 pm on Wednesday? [No/Yes]|Their shared shift ends at two.
+Does Ali’s day off mean nobody works that morning? [No/Yes]|Bea works on Tuesday morning.
+
+a1-chores|Daily life|Housework with do, make and take
+Use common job phrases to divide everyday housework.
+After breakfast, a family shares the jobs. One person washes plates, one tidies the bed and one carries a bag outside.
+Housework means jobs that keep a home clean and tidy. Do the dishes means wash the plates and cups. Make the bed means put the sheets and blanket neatly in place. Take out the rubbish means carry it out of the home. Do the washing means wash clothes. Learn each action with the words that go with it.
+I do the dishes after lunch.|My brother makes the bed.|We take out the rubbish at night.
+“Make the dishes” can mean create dishes. To ask someone to wash plates, say “Please do the dishes.”
+Write a job list for two people. Give each person two jobs. Change the list into sentences with I and she.
+Use do with dishes and washing, make with the bed and take out with rubbish.
+Please [do/take] the dishes after dinner.|Do the dishes means wash them.
+Every morning I [make/do] the bed.|Make the bed means tidy it.
+We take [out/up] the rubbish to the outside bin.|Take out moves it outside.
+What is housework? [Jobs at home/A journey to school]|Housework keeps the home clean and tidy.
+“Do the washing.” What needs cleaning here? [Clothes/The garden path]|The washing means clothes to wash.
+She [makes/make] her bed before school.|She needs makes in this statement.
+My parents [do/does] the dishes together.|Parents is plural, so use do.
+Ben [takes/take] out the rubbish on Mondays.|Add s to take for one person.
+Does Jo [make/makes] the bed every day?|Use plain make after does.
+Which job leaves plates clean? [Doing the dishes/Making the bed]|The dishes include plates and cups.
+“I do the washing.” Which machine can help? [A washing machine/A coffee machine]|A washing machine cleans clothes.
+What do you tidy when you make the bed? [Sheets and blankets/Plates and cups]|Sheets and blankets belong on the bed.
+“Please take it out.” Here it means the rubbish. Which way does it go? [Outside/Into the bedroom]|Out gives the direction away from inside.
+I don’t [do/does] the dishes on Sundays.|After don’t use the plain form do.
+Who does the dishes in “I cook and Kim does the dishes”? [Kim/The speaker]|Kim is the person doing that job.

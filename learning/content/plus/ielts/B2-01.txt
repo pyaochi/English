@@ -1,0 +1,11 @@
+uniform|General Training Reading|A uniform allowance|True, False, Not Given
+Distinguish an explicit contradiction from missing information in a staff policy.
+Check the scope of each claim. A deadline for submitting a request does not tell you when payment will arrive.
+Uniform reimbursement policy\nAll customer-facing employees, including temporary staff, may claim the cost of one approved jacket per calendar year. The allowance does not cover alterations. Employees must pay the supplier directly and submit an itemised receipt to payroll within 30 days of purchase. A bank statement on its own is insufficient.\nStaff transferring between branches should retain their existing jackets. If the new branch requires a different colour, the branch manager may authorise an additional claim in writing. Employees leaving the company are not required to return jackets bought under this scheme.
+reimburse: pay someone back for an expense\nitemised: showing individual costs\nalterations: changes to the fit of clothing
+Choose True if the policy supports the statement, False if it contradicts it, or Not Given if the information is missing.
+Temporary staff who work with customers can apply for the allowance.|True~False~Not Given|including temporary staff|The policy explicitly includes temporary employees in customer-facing roles.
+The allowance pays for shortening jacket sleeves.|False~True~Not Given|The allowance does not cover alterations.|Shortening sleeves changes the fit and is therefore an excluded alteration.
+Payroll must reimburse staff within thirty days of receiving a receipt.|Not Given~True~False|submit an itemised receipt to payroll within 30 days of purchase|The deadline governs the employee’s submission. The policy gives no payment deadline for payroll.
+A transfer can allow a second claim if a different jacket colour is compulsory.|True~False~Not Given|If the new branch requires a different colour, the branch manager may authorise an additional claim in writing.|Can allow matches a conditional permission. It does not promise automatic payment.
+Employees must hand back reimbursed jackets when they leave.|False~True~Not Given|not required to return jackets|The policy explicitly removes the duty expressed by must.

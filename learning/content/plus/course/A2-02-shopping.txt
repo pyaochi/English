@@ -1,0 +1,242 @@
+a2-return-policy|Shopping problems|Can I return these shoes?|reading
+Use a shop’s return policy to decide what a customer can get back.
+A notice says “Changed your mind? Bring unused shoes and your receipt within 14 days. We can exchange the shoes or give you a refund. Sale shoes: exchange only. For damaged shoes, speak to the manager. Online orders must go back by post.”
+A policy is a set of rules. Exchange means give something back and get another item. A refund gives you your money back. A receipt shows what you bought and when. Unused means you have not worn the shoes. Look for a special rule after you read the general one. This notice describes one shop’s offer.
+I bought the wrong colour. Can I exchange these?|I’d like my money back. Can I have a refund?|These shoes arrived damaged. Could I speak to the manager?
+“I returned the shoes” tells us you gave them back. It does not say whether you got money or a different pair.
+Write a reply to a customer who bought unused sale shoes ten days ago and still has the receipt. Explain the choice available and what to bring.
+Check the reason, condition, date and proof of purchase. Look for a special rule about price or where you bought the item.
+@reference Changed your mind? Bring unused shoes and your receipt within 14 days. We can exchange the shoes or give you a refund. Sale shoes: exchange only. For damaged shoes, speak to the manager. Online orders must go back by post.
+Which word means getting your money back? [Refund/Exchange]|A refund returns the money you paid.
+What do you get in an exchange? [Another item/Only your money]|An exchange replaces the item with another.
+Which paper does the notice ask you to bring? [Your receipt/A travel ticket]|The receipt shows the purchase and date.
+How long is the ordinary return period here? [Two weeks/Four weeks]|Fourteen days make two weeks.
+Who deals with shoes that arrive damaged? [The manager/The post office manager only]|The notice directs damage questions to the shop manager.
+You wore the shoes outdoors for a week. Are they unused? [No/Yes]|Wearing them means you have used them.
+You bought sale shoes and changed your mind. Can you get a refund under this offer? [No/Yes]|The special sale rule offers exchange only.
+Which choice is possible for unused sale shoes with a receipt after three days? [An exchange/Cash back]|The special rule still allows another pair.
+You changed your mind after twenty days. Are you inside the stated time limit? [No/Yes]|Twenty days is longer than fourteen.
+How must online customers send shoes back? [By post/By leaving them in a shop window]|The last sentence specifies the postal route.
+Which customer meets both ordinary return conditions after a week? [One with unused shoes and a receipt/One with unused shoes but no receipt]|The rule requires the receipt as well as unused shoes.
+A customer wants a different size. Which request fits best? [Could I exchange these?/Can I pay for these again?]|An exchange can replace one size with another.
+Does the notice say how quickly money reaches the customer’s bank? [No/Yes]|The fourteen days concern returning shoes, not bank payments.
+Which phrase means you no longer want your original choice? [Changed your mind/Spoke to the manager]|Changing your mind means making a different decision.
+You return an ordinary unused pair with the receipt after five days. How many choices does the notice offer? [Two/One]|The customer can choose a replacement or money back.
+
+a2-fit-suit|Shopping problems|Does it fit or does it suit me?|vocabulary
+Talk about the size and appearance of clothes and ask for a change.
+You try on a jacket. You love the colour, but you cannot move your arms easily. You need to explain two different things to the assistant.
+Fit means be the right size or shape for your body. Suit means look good on someone or be right for them. Tight clothes press against your body. Loose clothes have extra space. A sleeve is the part that covers an arm. Try something on means put it on to check it before buying.
+This colour suits me, but the jacket doesn’t fit.|The sleeves are too short. Can I try a larger size?|I like these trousers. Can I try them on?
+Use “It suits me” to give an opinion about appearance. “It fits me” only tells us about size. Both verbs take me without to.
+Imagine trying on a shirt and a coat. Tell a friend which colour looks good, which item is the right size and what you want to change.
+Use fit for size and suit for appearance. Point to the part that is tight, loose, short or long.
+My shoes are the right size. They [fit me/fit to me].|Fit takes the person directly.
+This colour looks good on Ana. It [suits/holds] her.|Suit describes how the colour looks on Ana.
+The belt presses hard against me. It feels [tight/loose].|Tight means there is too little space.
+What part of a jacket covers your arm? [A sleeve/A pocket for coins]|A sleeve goes around the arm.
+You want to check a shirt by wearing it briefly. Ask to [try it on/take it back tomorrow].|Try on means put it on to check.
+The waist has too much space. The trousers are too [loose/tight].|Too loose means there is extra space.
+The coat fits, but I hate the colour. What is right? [The size/The colour]|Fits tells us about the size.
+“The dress suits you.” What is the speaker saying? [You look good in it./It costs very little.]|Suit is about appearance here.
+Your fingers cannot reach the end of the sleeves. The sleeves are probably [too long/too short].|Long sleeves can cover your hands.
+These trousers are too small. Ask for [a larger size/a smaller size].|A larger size gives more room.
+I’d like to try these boots on. Can I [try them on/try on them]?|Put the pronoun them between try and on.
+Does this hat [suit/suits] me?|After does use the base form suit.
+The shirt [fits/fit] my brother perfectly.|The singular subject shirt needs fits.
+“This skirt is loose but the colour suits me.” What does the speaker like? [The colour/The extra space for certain]|The speaker praises the colour but only describes the size.
+Which question asks about size? [Does this jacket fit across the shoulders?/Does this green suit my eyes?]|Across the shoulders identifies an area to check for fit.
+
+a2-discounts|Shopping problems|Understanding a special offer|reading
+Compare a usual price with a special price and check which items qualify.
+The shop sign says “Plain notebooks £3 each or two for £5. Picture notebooks £4 each. Friday only: half price on all picture notebooks. Buy any three notebooks and get one free pen. Offers can be used together.”
+Each gives the price of one item. Two for gives one total for the pair. Half price means pay one of two equal parts of the usual price. A free gift costs nothing extra, but you may need to buy something first. Check the product and day before working out the bill.
+Two plain books cost £5 together.|One picture book costs £2 on Friday.|Two plain books and one picture book qualify for a pen.
+“Buy three and get a free pen” does not give a free third notebook. Check the name of the free thing.
+Plan a Friday purchase of two plain notebooks and one picture notebook. Write the cost of each part, the total and the free gift. Compare with Thursday.
+Read the price per item, the group price, any day limit and the name of the free item.
+@reference Plain notebooks £3 each or two for £5. Picture notebooks £4 each. Friday only: half price on all picture notebooks. Buy any three notebooks and get one free pen. Offers can be used together.
+What is the usual price of one plain notebook? [£3/£5]|Each gives the price for one notebook.
+Two plain notebooks cost how much together? [£5/£6]|The pair has a special five-pound price.
+Which books are half price on Friday? [Picture notebooks/Plain notebooks]|The Friday offer names picture notebooks.
+What is the free item? [A pen/A notebook]|The gift after three notebooks is a pen.
+Can a customer use both price and gift offers together? [Yes/No]|The final line allows offers together.
+On Thursday, one picture notebook costs [£4/£2].|Thursday is outside the Friday price offer.
+Half of the usual picture notebook price is [£2/£3].|Four pounds divided by two gives two.
+How much do you save on two plain notebooks compared with two single prices? [£1/£2]|Two single prices make six and the pair costs five.
+What is the Friday cost of two picture notebooks? [£4/£8]|Each picture notebook costs two pounds on Friday.
+Does buying two notebooks alone give you a free pen? [No/Yes]|The pen offer needs three notebooks.
+On Friday you buy two plain notebooks and one picture notebook. What is the bill? [£7/£9]|The pair costs five and the picture notebook costs two.
+Does one plain notebook and two picture notebooks qualify for a pen? [Yes/No]|Any three notebooks meet the condition.
+On Monday you buy two plain books and one picture book. Which gift is included? [A pen/An extra picture book]|The pen offer has no Friday limit in this notice.
+Which is cheaper for one book on Friday? [Picture notebook/Plain notebook]|The picture book costs two pounds against three for plain.
+Does the sign say you need a membership card? [No/Yes]|The sign gives no membership condition.
+
+a2-delivery|Shopping problems|Tracking a home delivery|reading
+Follow an order from the shop to the driver and work out how to collect it after a missed delivery.
+The tracking page says “Mon 09:00 Order received. Mon 14:00 Sent from shop. Tue 08:00 With driver. Tue 12:15 Delivery tried. No answer. Tue 16:00 Ready to collect at Pine Street shop. Bring your collection code. We keep parcels for five days.”
+Tracking means checking where an order is. Received can mean the shop has your order. Sent means the parcel left the shop. With driver means it is on its way. A delivery attempt means someone tried to bring it to you. Ready to collect tells you that you can go and get it. A code is a group of letters or numbers used to identify the parcel.
+The shop sent it on Monday afternoon.|The driver came on Tuesday at a quarter past twelve.|After four on Tuesday, take the code to Pine Street.
+“Order received” at the start does not mean the customer received the parcel. Check who received what and read the latest message.
+Write a message to someone waiting at home. Say why the parcel is missing, where it is now and what they must take to collect it.
+Follow the times in order. Look at the latest message for the next action and keep any code ready.
+@reference Mon 09:00 Order received. Mon 14:00 Sent from shop. Tue 08:00 With driver. Tue 12:15 Delivery tried. No answer. Tue 16:00 Ready to collect at Pine Street shop. Bring your collection code. We keep parcels for five days.
+Who received the order on Monday morning? [The shop/The customer at home]|The first update records the shop receiving the order.
+What happened at 14:00 on Monday? [The parcel left the shop./The driver tried the house.]|Sent from shop means the parcel left.
+Who had the parcel at eight on Tuesday? [The driver/The customer]|With driver gives its position then.
+“No answer.” Did someone answer the door? [No/Yes]|No answer means nobody responded.
+What is a collection code for? [Identifying a parcel/Showing a shoe size]|The code helps the shop find the order.
+Which day did the driver try to deliver the parcel? [Tuesday/Monday]|The attempt appears under Tue.
+What is 12:15 in words? [A quarter past twelve/A quarter to twelve]|Fifteen minutes after twelve is a quarter past.
+Did the driver give the parcel to the customer at 12:15? [No/Yes]|The message says delivery tried and no answer.
+Where can the customer collect it now? [Pine Street shop/The driver’s home]|The last update names Pine Street shop.
+When did the parcel become ready to collect? [Tuesday at four pm/Tuesday at eight am]|Sixteen hundred means four in the afternoon.
+Which item does the last message ask the customer to bring? [The collection code/The original box]|The customer needs the code to collect the box.
+How long will the shop keep the parcel? [Five days/Five hours]|Days is the unit after five.
+“With driver” comes before which event? [The delivery attempt/The order on Monday morning]|The driver had the parcel before trying the house.
+What should the customer do after seeing the final message? [Go to the collection shop with the code./Wait for a promised second delivery.]|The final instruction is collection. No second trip is promised.
+Does the page give the opening hours of the collection shop? [No/Yes]|Ready at four is a parcel update, not a weekly schedule.
+
+a2-order-error|Shopping problems|Writing about a wrong order|writing
+Write a short message that identifies an order, explains a problem and asks for a solution.
+You ordered a green lunch box. A yellow one arrived. The shop needs to know which order to check and what you want it to do.
+An order number helps a shop find your purchase. Begin with that number. Use ordered for what you asked for and received for what came. Put but between the two facts to show the difference. A replacement is another item sent in place of the first. End with a clear, polite request.
+Hello, I’m writing about order 804.|I ordered a green box, but I received a yellow one.|Could you send the green one and tell me how to return this one?
+“My order is wrong” leaves the shop guessing. Give both details: “I ordered size 6, but I received size 8.”
+Write to a shop about order 217. You ordered two white towels and received one. Say what is missing and ask the shop to send it. Sign your message.
+Give the order number. Compare your order with the delivery. Finish with the action you want from the shop.
+Which detail helps staff find the purchase? [An order number/A favourite colour alone]|The order number identifies the purchase.
+“I ordered two mugs.” How many did I ask for? [Two/One]|Ordered gives the number you requested.
+Which verb tells what arrived? [Received/Ordered]|Received tells what came to you.
+I ordered blue, [but/so] I received red instead.|But shows the difference between the two colours.
+What is a replacement? [Another item in place of the first/The same order number]|A replacement takes the place of the first item.
+Which opening gives the shop a clear reference? [This is about order 418./Something happened yesterday.]|The order number points to one purchase.
+“I ordered four plates but got three.” How many are missing? [One/Three]|Three arrived from an order of four.
+Ask for the missing plate politely. [Could you send one more plate, please?/Plates are round.]|The request gives the action and amount.
+Choose the correct past form. The parcel [arrived/arrive] yesterday.|Yesterday places the arrival in the past.
+“I received a black case instead of a grey one.” What colour arrived? [Black/Grey]|Received goes with the black case.
+You got the wrong size. Which detail is useful? [I need size 8 but got size 6./I like Saturdays.]|Both sizes show exactly what needs changing.
+What does “How can I send it back?” ask about? [The return process/The factory’s address for a visit]|Send it back means return the item.
+“Please send the correct colour.” What does correct mean? [The colour ordered/Any new colour]|Correct means matching the original order.
+Which line reports a problem without guessing the cause? [The box was empty when I opened it./Someone at your shop stole the item.]|The empty box is something the writer could see.
+Which closing thanks the reader? [Thank you for your help./The colour is blue.]|Thank you shows appreciation for help.
+
+a2-enough|Expressing limits|Enough chairs and enough space
+Put enough in the right place to describe the amount or size you need.
+Your club has twelve guests, ten chairs and a large room. Everyone can stand inside but two people cannot sit down.
+Enough means as much or as many as you need. Put enough before a noun: enough chairs, enough space. Put it after a describing word: big enough, warm enough. Add for and a person or group to say who needs it. Add to and a verb to explain the job.
+We haven’t got enough chairs for everyone.|The room is big enough for twelve people.|Is the table wide enough to hold the boxes?
+“Enough big” has the words in the wrong order. Say “a big enough room” or “The room is big enough.”
+Plan a meal for six people. You have four cups, six plates and a small table. Write two sentences about amounts and one about the size of the table.
+Use enough before a thing and after a describing word. Check what the person needs to do.
+We need [enough chairs/enough of chairs] for our guests.|Enough goes before the noun chairs without of here.
+The room is [big enough/enough big] for us.|Enough follows the describing word big.
+“We have enough food.” Must we buy more to meet our needs? [No/Yes]|Enough means we already have what we need.
+Is there enough water [for/at] everyone?|For introduces the people who need water.
+The shelf is strong enough [to hold/hold to] the books.|To hold gives the job for the shelf.
+Five guests need one seat each. There are four seats. Are there enough? [No/Yes]|One guest has no seat.
+Choose the natural order: We have [enough time/enough of time] to talk.|Time follows enough without of here.
+The coat isn’t [warm enough/enough warm] for winter.|Warm is an adjective and comes first.
+“I’m tall enough to reach it.” Can I reach it because of my height? [Yes/No]|Tall enough means the height is sufficient.
+Have we got enough [money/moneys] for the tickets?|Money is normally uncountable in this use.
+There [are/is] enough plates for six.|Plates is plural and takes are.
+There [is/are] enough milk for tea.|Milk takes singular agreement here.
+“The bag isn’t large enough.” Which change helps? [A bigger bag/A smaller bag]|The present bag needs more space.
+We have six places for six guests. Is that enough? [Yes/No]|The number matches the need exactly.
+Can you speak [slowly enough/enough slowly] for me to follow?|Enough goes after the word slowly.
+
+a2-too-much|Expressing limits|Too much work or too many jobs?
+Use too, too much and too many to explain a problem.
+You are carrying six bags. You can carry only four safely. “There are too many bags” tells another person why you need help.
+Too means more than is good or possible here. Put it before a describing word: too heavy. Use too many with things you count: too many boxes. Use too much with an amount you do not count directly: too much water. Very makes a description strong, but it does not always mean there is a problem.
+The bag is too heavy to lift.|There are too many people in the lift.|There is too much sugar in my tea.
+“Too much chairs” needs many because you can count chairs. Compare too much furniture with too many chairs.
+Write a note about a crowded room. Describe the noise, the number of people and the temperature. Use too much, too many and too once each.
+Use too before a description. Choose many for separate things and much for an amount. Explain why the amount is a problem.
+This suitcase is [too/too many] heavy to carry.|Too comes before heavy without many.
+There are too [many/much] bags for one taxi.|Bags are separate things you count.
+The soup has too [much/many] salt.|Salt is an amount here.
+Which phrase clearly says the heat is a problem? [Too hot to drink/Very hot]|Too hot to drink tells us what is impossible.
+There is too much [furniture/chairs] in here.|Furniture is uncountable in this use.
+We have too [many/much] jobs to finish today.|Jobs can be counted one by one.
+I have too [much/many] work this morning.|Work describes an amount here.
+The music is [too loud/too much loud] for the baby.|Loud follows too directly.
+Too many [cars/traffic] use this road.|Cars is a plural count noun.
+There’s too [much/many] traffic near the school.|Traffic is an uncountable noun.
+“The shoes are too tight.” Would more room help? [Yes/No]|Too tight means there is too little room.
+The coffee is too hot [to drink/drink to].|To drink names the action the heat prevents.
+Which statement can be a compliment about food? [It’s very tasty./It’s too salty to eat.]|Very tasty expresses a strong positive opinion.
+There [are/is] too many boxes here.|Boxes is plural and takes are.
+I put too much water in the glass. What is the problem? [More water than needed/Less water than needed]|Too much describes an amount above the need.
+
+a2-less-fewer|Expressing limits|More rice and fewer potatoes
+Compare two quantities using more, less and fewer in careful written English.
+A café wants to change its lunch boxes. The cook plans to use more rice, less cheese and fewer potatoes. Which things can you count?
+More works with both amounts and separate things: more milk, more apples. For a smaller amount use less with an uncountable noun like milk. For a smaller number use fewer with a plural count noun like apples in careful writing. Use than before the other thing in a comparison. You may hear less with plural nouns in conversation.
+We need more cups than yesterday.|This drink has less sugar than that one.|There are fewer tables in the new café.
+Check the noun closest to the quantity word. Write less water but fewer bottles of water. Bottles are separate things you can count.
+Compare two lunch boxes. Box A has three apples and a little rice. Box B has one apple and a lot of rice. Write a sentence with more, one with fewer and one with less.
+More works for both kinds of noun. For smaller quantities in careful writing use fewer with things you count and less with an amount.
+For a smaller amount of rice, write [less rice/fewer rice].|Rice is an uncountable amount here.
+For a smaller number of apples, choose [fewer apples/fewer apple].|Fewer takes a plural count noun.
+Which word can go before both cups and tea to show an increase? [More/Fewer]|More works with both types of noun.
+There are more chairs [than/that] tables.|Than introduces the second part of a comparison.
+Write fewer bottles of water because you count [bottles/water itself].|Bottles names the separate containers.
+In careful writing, three seats instead of five means [fewer seats/more seats].|Three is a smaller number than five.
+We want a smaller amount of butter. Ask for [less butter/fewer butter].|Butter is an amount in this request.
+The new room has fewer [windows/light] than the old one.|Windows are separate things we can count.
+“This bag has more books than mine.” Which bag has the smaller number? [Mine/This bag]|More books are in this bag than in mine.
+Choose the careful comparison for packets. [Fewer packets of sugar/Fewer sugar]|Packets are the units we count.
+I drink less [coffee/cups of coffee] at work. Choose the uncountable noun.|Coffee names the drink as an amount.
+The shop sold ten tickets yesterday and twelve today. It sold [more/fewer] today.|Twelve is two above ten.
+“I have less time than you.” Who has more time? [You/I do]|Less time for me means more for you.
+Which phrase refers to a smaller amount of food? [Less food/More food]|Less gives the smaller amount.
+Choose the matching pair for smaller quantities. [Less juice and fewer oranges/Fewer juice and less orange fruits]|Juice is an amount and oranges are countable.
+
+a2-price-questions|Expressing limits|How much does each one cost?
+Ask about a single price, a group price and a total using cost and be.
+A stall sells one candle for two pounds. You want four candles. The price of one candle is different from the total for four.
+Ask “How much is this?” for one item and “How much are these?” for more than one. With cost use does for one and do for several. Leave cost in its plain form after do or does. Each asks for one price. Altogether means the total for the whole group.
+How much does one candle cost? It costs two pounds.|How much do four candles cost altogether? Eight pounds.|How much are these each? Two pounds.
+“How much does it costs?” has two endings. Keep the s on does and use cost. In the answer, use “It costs…” without does.
+Imagine a stall with three mugs at four pounds each. Ask about one mug with does, the group with are and the total with do. Write all three answers.
+Use is or does for one, are or do for several. Check each and altogether before you answer.
+How much [is/are] this candle?|This candle is a single item.
+How much [are/is] these candles?|Use are with the plural noun candles.
+How much does one mug [cost/costs]?|Does takes the plain verb cost.
+“Each” asks about the price of [one item/the whole group together].|Each separates one item from the group.
+What does altogether mean on a bill? [In total/For one only]|Altogether combines all the prices.
+How much [do/does] these pens cost?|These pens takes do in the question.
+How much [does/do] that bag cost?|That bag is singular and takes does.
+The ticket [costs/cost] six pounds today.|One ticket takes costs in the statement.
+The two tickets [cost/costs] twelve pounds together.|Two tickets take cost without s.
+“Three pounds each.” How much for two at that price? [Six pounds/Three pounds]|Pay three pounds for each of two.
+“Six pounds altogether for two.” At equal prices, how much is one? [Three pounds/Six pounds]|Divide the total into two equal parts.
+Which asks for the full bill? [How much is everything together?/How much is one apple?]|Everything together asks for the total.
+Choose the full question with cost. [How much does the book cost?/How much is the book cost?]|Does helps form the question with cost.
+How much [are/is] the red shoes in the window?|Shoes is plural even for one pair.
+Which answer gives a price rather than a number of things? [Four pounds each/Four bags]|Pounds each gives the cost of one.
+
+a2-choice-or|Expressing limits|Offering two clear choices
+Use or to offer alternatives and both or neither to answer about two choices.
+A customer asks about drinks. You have water and apple juice. Give the customer a choice and listen for whether they want one drink, two or no drink.
+Or links choices: “Water or juice?” Give one choice by naming it. Both means the two together. Neither means not one and not the other. Either is useful when both choices are acceptable but you only need one. In a short answer, “Either is fine” lets the other person choose.
+Would you like tea or coffee? Tea, please.|Do you want both bags? Yes, both, please.|Which colour do you prefer? Either is fine.
+“Either is fine” means one of the two is enough. “Both, please” asks for the two together. To refuse the pair, say “Neither, thanks.”
+Offer two snacks to a friend. Write four possible replies: one chosen snack, two snacks, no snack and one snack with no preference.
+Use or to give choices. Both takes the pair, neither refuses the pair and either leaves the choice open.
+Offer a choice: “Tea [or/because] coffee?”|Or introduces an alternative drink.
+“Both, please.” How many of two items does the customer want? [Two/None]|Both means the pair together.
+“Neither, thanks.” How many of the two drinks did the customer choose? [Zero/Two]|Neither refuses both choices.
+“Either is fine.” Does the customer have a strong preference? [No/Yes]|Either leaves the final choice open.
+“Red or green?” Pick just one colour: [Green, please./Both, please.]|Green names only one colour.
+You want two bags, one blue and one black. Say [Both, please./Neither, thanks.]|Both asks for the two bags.
+You dislike tea and coffee. Refuse them together. [Neither, thanks./Either is fine.]|Neither means you want neither drink.
+You need one pen and any colour is OK. The choice is blue or black. Say [Either is fine./I need both.]|Either accepts either colour for one pen.
+Choose the word for two things together: [Both/Neither] buses go to town, so you can take either.|Both buses share the same destination.
+“Monday or Tuesday?” Which reply gives a clear preference? [Tuesday is better for me./Either day is fine.]|Better for me chooses Tuesday.
+Use a singular noun after either here: [Either seat/Either seats] is fine.|Either before a count noun takes the singular here.
+“Neither jacket fits.” Does the speaker have a jacket that fits among those two? [No/Yes]|Neither rules out both jackets.
+“I like both colours.” Does the speaker like the second colour? [Yes/No]|Both includes the second colour too.
+Which question gives a choice of places? [Inside or outside?/Today or tomorrow?]|Inside and outside are places.
+“Do you want the large one or the small one?” Ask to see the pair. [Can I see both?/Can I see neither?]|Both asks to see the two sizes together.

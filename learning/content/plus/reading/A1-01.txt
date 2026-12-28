@@ -1,0 +1,21 @@
+picnic|Everyday messages|Lunch by the lake|Plans and changes
+Find the meeting place, time and things to bring.
+Read a short message from a friend. Look for the plan for today.
+Hi Rosa,\nIt’s hot today. Let’s eat by the lake, under the big tree. The café is closed. I have bread and cheese for us. Can you bring some water? Meet me at the park gate at twelve. We can walk to the lake together.\nDan
+by the lake: near the water\nclosed: not open\ngate: a place to enter the park
+Choose the answer that fits Dan’s message.
+Where will the friends meet first?|At the park gate~Under the tree~Inside the café|Meet me at the park gate|The gate is the meeting point. They walk to the tree later.
+What does Dan ask Rosa to bring?|Water~Bread~Cheese|Can you bring some water?|Dan already has the food. He asks Rosa for a drink.
+Why can’t they eat inside the café?|It is closed.~It is too small.~It has no chairs.|The café is closed.|This tells us why the café is unavailable. Dan says nothing about its size.
+What time should Rosa arrive?|At noon~At ten~At two|at twelve|Twelve in a message about lunch means noon.
+
+bag-tag|Public notices|A bag at the pool|Matching details
+Use colour, place and time to identify a lost item.
+Read the notice at the swimming pool.
+FOUND: A small red bag\nA cleaner found this bag under a chair near the pool on Friday. There is a yellow towel inside. Is it yours? Come to the front desk on Saturday between nine and eleven in the morning. Tell us the name on the towel.
+found: saw and picked up something that someone lost\ntowel: cloth you use to dry yourself\nfront desk: place where staff help visitors
+Choose the details that match the notice.
+What colour is the bag itself?|Red~Yellow~Blue|A small red bag|Red describes the bag. Yellow describes what is inside.
+Where was the bag when the cleaner saw it?|Under a chair~On the front desk~In the water|under a chair near the pool|Near the pool means close to it. Under a chair gives the exact place.
+When can the owner collect it?|Saturday at ten in the morning~Friday at ten in the morning~Saturday at noon|on Saturday between nine and eleven in the morning|Ten is inside this time period. Friday is when the cleaner found it.
+What information must the owner give?|A name~A phone number~A home address|Tell us the name on the towel.|Staff want the name written on the towel to check ownership.

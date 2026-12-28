@@ -1,0 +1,10 @@
+pots|Shopping by phone|A change to a garden order|Numbers and corrections
+Follow a correction to an order and work out what the customer should bring.
+Listen to a shop assistant’s message about some plant pots.
+Hello, this is Ben from the garden shop. You ordered six large blue pots on Monday. I said we had four here, but I made a mistake. We only have three. We can get the other three from our second shop by Friday afternoon. You can take the first three today, or come on Saturday for all six. There is no extra charge. Please bring the yellow order slip with you. A photo of it on your phone is fine too.
+pot: a container for a plant\nextra charge: more money to pay\norder slip: a small paper with details of a purchase
+Use the corrected number and distinguish the delivery day from the suggested collection day.
+How many blue pots can the customer take today?|Three~Four~Six|We only have three.|Ben corrects his earlier count of four. Six is the number ordered.
+Where will the missing pots come from?|Another branch of the shop~The customer’s garden~A factory abroad|from our second shop|The company can move the remaining pots from another shop.
+Which day does Ben suggest for collecting the complete order?|Saturday~Monday~Thursday|come on Saturday for all six|Monday was the order date. Saturday is the suggested day for collecting everything together.
+What can the customer show instead of the paper slip?|A photo of the slip~A picture of a blue pot~A message from a friend|A photo of it on your phone is fine too.|It refers to the yellow order slip in the preceding sentence.

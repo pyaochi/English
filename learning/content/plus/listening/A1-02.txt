@@ -1,0 +1,10 @@
+coats|Lost property|Which coat is mine?|Colours and belongings
+Use two details to identify a coat and find the right person to ask.
+Listen to a message from a friend after a party.
+Hi, Sam. I have your coat. It is black with big red buttons. My coat is black too, but the buttons are white. Can you look for it in the kitchen? My bus card is in the left pocket. Please give my coat to Anna. I can get it from her at school tomorrow.
+button: a small object you use to close a coat\npocket: a small part of a coat that can hold things\nlook for: try to find
+Think about the two coats. Choose what Sam needs to do.
+What colour are the buttons on Sam’s coat?|Red~White~Black|I have your coat. It is black with big red buttons.|Your means Sam’s. Black describes the coat and red describes its buttons.
+Where should Sam look for the other coat?|In the kitchen~At school~On the bus|Can you look for it in the kitchen?|The friend asks Sam to search the kitchen. School is the meeting place for tomorrow.
+What is inside the left pocket?|A bus card~A red button~A school key|My bus card is in the left pocket.|The friend names a card for travel.
+Who should receive the coat from Sam?|Anna~The bus driver~A teacher|Please give my coat to Anna.|Anna will take the coat to the friend later.

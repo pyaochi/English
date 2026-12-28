@@ -1,0 +1,241 @@
+#word-classes|Parts of speech|The nine parts of speech
+Identify a word’s job by looking at its neighbours.
+Words can name, describe, connect or express a reaction. Their job in a sentence tells you their class.
+This guide uses nine classes. Nouns name things; pronouns stand in for noun phrases; verbs express actions or states. Adjectives describe nouns, while adverbs can modify verbs, adjectives, other adverbs or whole clauses.\nDeterminers, including articles, help identify or quantify nouns. Prepositions introduce relationships. Conjunctions join units. Interjections express reactions. Some books group these classes differently. A word like light can belong to several classes.
+Wow! The little bird sings beautifully.|They waited under a tree and listened.|Light the lamp. The light is soft. This bag is light.
+Read a short text message. Circle the verbs, underline the nouns and label the little words that connect them.
+She sings [beautifully/beautiful].|Describe how she sings with an adverb.
+It is a [quiet/quietly] room.|An adjective describes the noun room.
+“Book a seat”: book is a [verb/noun].|It tells someone what to do.
+“A book”: book is a [noun/verb].|It names an object after a determiner.
+“Ouch!” is an [interjection/article].|It expresses pain independently.
+“They arrived”: they is a [pronoun/preposition].|It substitutes for the people’s names.
+“The key”: the is a [determiner/verb].|The definite article identifies the noun.
+“Very loud”: very is an [adverb/adjective].|It modifies loud.
+“Tea or coffee”: or is a [conjunction/noun].|It links alternatives.
+“Under the table”: under is a [preposition/pronoun].|It introduces a spatial relationship.
+“We agree”: agree is a [verb/determiner].|It expresses a state of agreement.
+“A red hat”: red is an [adjective/adverb].|Red describes the hat.
+“London grew”: London is a [noun/conjunction].|It names a city.
+“Well done!”: well modifies done as an [adverb/article].|It describes how something was done.
+“Oh! I forgot”: Oh is an [interjection/adjective].|It signals sudden realization.
+
+#nouns|Parts of speech|Nouns and their classifications
+Distinguish proper, common, concrete, abstract, collective and compound nouns.
+A noun names a person, place, thing, group or idea.
+Common nouns name a kind of thing, like city. Proper nouns name particular people or places, like Seoul. Concrete nouns refer to things you can sense; abstract nouns name ideas, feelings or qualities.\nA collective noun names a group as a unit. A compound noun combines words and may be written together, apart or with a hyphen. Categories overlap: football team is a common, collective compound noun.
+My aunt lives in Seoul.|The team showed courage.|A bus stop stood near the playground.
+Label five things on your desk. Then name two qualities you value in a friend and explain which nouns are abstract.
+My cousin lives in [Paris/paris].|Capitalize a proper place name.
+We bought two [toothbrushes/teethbrush].|Pluralize the head brush in this compound.
+“Teacher” is a [common/proper] noun.|It names an occupation rather than an individual.
+“Joy” meaning happiness is [abstract/concrete].|It names a feeling.
+“Flock” is [collective/proper].|It names a group of birds or animals.
+“River” is [common/proper].|Many rivers share this label.
+“The Nile” contains a [proper/collective] name.|Nile identifies a particular river.
+“Raincoat” is a [compound/simple] noun.|It combines rain and coat.
+“Honesty” is [abstract/concrete].|Honesty is a quality.
+“Stone” meaning a small rock is [concrete/abstract].|A rock can be touched.
+“Audience” is a [collective/proper] noun.|It denotes a group of spectators.
+“Swimming pool” is [a compound noun/a proper name].|Two words together name one kind of facility.
+My sister’s name is [Leila/leila].|Personal names begin with a capital.
+“Childhood” names [a stage of life/a physical object].|A stage of life is abstract.
+“Keyboard” combines [two words/three words].|Key and board form one compound.
+
+#countability|Parts of speech|Countable and uncountable nouns
+Choose suitable quantities, plurals and units of measurement.
+Count separate objects with numbers. For a substance or a general idea, use a measure if you need a number.
+Count nouns have singular and plural forms: a chair, three chairs. Most take s; some add es or change internally, like child and children. Mass nouns such as furniture and advice usually take singular agreement.\nMany and a few go with plural count nouns; much and a little go with mass nouns. Meaning can change the class: coffee as a drink is uncountable, but two coffees can mean two servings.
+There is a little rice left.|We need a few bowls.|Two pieces of luggage are missing.
+Write a grocery order using three count nouns and two measures such as a litre of milk.
+I need some [information/informations].|Information is normally uncountable in English.
+How [many/much] apples are there?|Apples are separate countable items.
+We bought two [loaves/loafs] of bread.|The food noun loaf has the plural loaves.
+That furniture [is/are] expensive.|Furniture is a mass noun.
+I have a [little/few] money.|Money takes little.
+Two [children/childs] arrived.|Children is the irregular plural.
+How [much/many] water remains?|Water here means a substance.
+She gave me [a piece of advice/an advice].|Use piece to count advice.
+A [few/little] students stayed.|Students is plural and countable.
+The news [is/are] good.|News has singular agreement despite its ending.
+One [box/boxes] is empty.|One requires a singular count noun.
+We need three [bottles/bottle] of oil.|The measure bottle carries the plural.
+There [are/is] two mice.|Mice is the plural of mouse.
+I bought some [equipment/equipments].|Equipment usually has no plural form.
+Two coffees at a café usually means two [servings/coffee plants].|A drink name can count individual orders.
+
+#personal-pronouns|Parts of speech|Personal and possessive pronouns
+Use subject, object and possessive forms without confusing their roles.
+Use I for the subject, me for the object, my before a noun and mine on its own.
+Subject forms are I, you, he, she, it, we and they. Object forms are me, you, him, her, it, us and them. Use object forms after most prepositions too.\nMy, your, his, her, its, our and their are possessive determiners. Mine, yours, his, hers, ours and theirs can replace a whole possessive noun phrase. Singular they can refer to one person.
+She called me.|Our room is next to theirs.|A visitor left their bag.
+Divide the items in a shared kitchen: “Those cups are ours. Is this your plate?”
+[She/Her] is my sister.|Use the subject form before is.
+Can you help [me/I]?|Help takes an object here.
+This is [my/mine] coat.|My comes before a noun.
+The red one is [yours/your].|Yours stands alone.
+Come with [us/we].|With takes an object form.
+[They/Them] work here.|The subject performs the action.
+I met [him/he] today.|Him is the object of met.
+Those shoes are [hers/her].|Hers replaces her shoes.
+Is this [their/theirs] dog?|Their modifies dog.
+The dog wagged [its/it’s] tail.|Its marks possession; it’s means it is or it has.
+Jo and [I/me] work together.|Use the subject form in this coordinated subject in standard written English.
+The parcel is for Maya and [me/I].|For takes object forms even in a pair.
+Our car is newer than [theirs/their].|Theirs stands for their car.
+Someone left [their/theirs] phone.|Singular their can refer to an unknown person.
+The blue car belongs to us. It is [ours/our].|Ours stands for our car without a following noun.
+
+#verbs|Parts of speech|Action, state and helping verbs
+Recognize main verbs, auxiliaries, linking verbs and regular or irregular forms.
+Verbs tell us what happens or what is true. Helping verbs work with another verb.
+Action verbs include run and build. Stative verbs such as know express conditions or thoughts. A linking verb connects the subject to a description: the milk smells sour.\nBe, have and do can be main or auxiliary verbs. Modals such as can express ability or possibility. Regular verbs form the past with ed; irregular verbs have other patterns. A finite verb anchors a clause to tense or modality; an infinitive or participle is non-finite.
+I have a bike. I have finished.|The soup tastes salty.|We walked home, but Ali went by bus.
+Describe a workday with one action, one state and one ability. Underline the helping verb.
+I [know/am knowing] the answer.|Know normally describes a state rather than an activity in progress.
+She can [swim/swims].|A modal takes a bare infinitive.
+“He is reading”: is is an [auxiliary/adjective].|Be helps form the continuous.
+“He seems happy”: seems is [linking/an object].|It connects he to happy.
+The past of walk is [walked/walken].|Walk is regular.
+Yesterday we [went/goed] home.|Go has an irregular past.
+“I have lunch”: have is the [main verb/auxiliary].|No other verb follows it.
+“Do you agree?”: do is [a helper/the main action].|It forms a question with agree.
+“We own a car” describes [a state/a movement].|Own expresses possession.
+“She danced” describes [an action/a possession].|Dance is dynamic.
+“It became dark”: dark describes [it/an object].|Became is a linking verb.
+“They will return”: will is a [modal/noun].|Will is a modal auxiliary.
+“She wants to read”: to read is [non-finite/finite].|The infinitive does not carry tense.
+“He works”: works is [finite/an infinitive].|It marks present tense and third-person singular.
+“We have eaten”: have is [an auxiliary/a linking adjective].|Have supports the past participle in the perfect construction.
+
+#adjectives|Parts of speech|Adjectives and comparisons
+Place descriptive adjectives and compare two or more things.
+Adjectives describe nouns. They often come before a noun or after a linking verb.
+Attributive adjectives precede nouns; predicative adjectives follow linking verbs. They do not take plural endings. In a sequence, opinion usually precedes size, age, colour, origin and material.\nShort adjectives often take er and est; longer ones often use more and most. Some are irregular: good, better, best. Compare equals with as … as.
+A lovely small wooden box stood there.|The streets look empty.|This route is shorter than that one.
+Compare two apartments in a message. Mention size, cost and one feature they share.
+We saw three [red/reds] cars.|English adjectives do not agree in number.
+The food smells [delicious/deliciously].|Smells links the food to a quality.
+This bag is [bigger/more bigger].|Use only one comparative marker.
+The exam was [more difficult/difficulter] than last year’s.|Long adjectives generally use more.
+This is the [best/goodest] option.|Good has an irregular superlative.
+Which is [better/gooder]?|Better is the comparative of good.
+She looks [happy/happily] in the photo.|Looks describes her appearance.
+He is as tall [as/than] I am.|Equality uses as on both sides.
+It is colder [than/as] yesterday.|Comparatives use than.
+Of all five, this is the [cheapest/cheaper].|Compare one item with the whole set using a superlative.
+A [beautiful old/old beautifully] house stood nearby.|Opinion usually precedes age.
+The sky is [blue/bluely].|The colour adjective follows be.
+“The dark room”: dark is [attributive/predicative].|It directly precedes the noun.
+“The room is dark”: dark is [predicative/attributive].|It follows the linking verb.
+The second task is [easier/easyer] than the first.|Change consonant plus y to ier.
+
+#articles|Determiners|Articles: a, an, the and zero
+Choose an article by sound, countability and what the listener knows.
+Use a or an for one unspecified item. Use the when the listener can identify it.
+The first sound matters: an hour begins with a vowel sound, while a university begins with a consonant sound. A singular common count noun usually needs an article or another determiner.\nUse the for shared or uniquely identified references. Use zero article for general plural or mass nouns and most personal, city and country names. Some names include the, such as the Netherlands.
+I saw a fox. The fox ran away.|Music helps me work.|She studies at a university in Osaka.
+Describe something you found. Introduce it with a or an, then refer to it again using the.
+She waited for [an/a] hour.|The h in hour is silent.
+It is [a/an] useful tool.|Useful starts with the consonant sound in yes.
+I bought [an/a] umbrella.|Umbrella starts with a vowel sound.
+I saw a cat. [The/An] cat followed me.|The same cat is now identifiable.
+In general, [dogs/a dogs] need exercise.|General plural nouns can take zero article.
+She is [a/an] nurse.|Nurse starts with a consonant sound.
+He sent [an/a] email.|Email begins with a vowel sound.
+They live in [Italy/the Italy].|Most country names take no article.
+We visited [the Netherlands/Netherlands the].|This country name includes the.
+Please close [the/an] door next to you.|The description identifies a specific door.
+I need [some advice/an advice].|Advice is uncountable.
+She has [a/an] European passport.|European begins with a y sound.
+It’s [an/a] honest mistake.|The h is silent.
+He is [an/a] engineer.|Engineer begins with a vowel sound.
+[The/An] sun rises in the east.|The sun is uniquely identifiable in everyday conversation.
+
+#prepositions|Parts of speech|Prepositions of place, movement and time
+Choose in, on, at and directional prepositions for everyday arrangements.
+Prepositions show relationships such as where, when or which way.
+In often describes an enclosed space or a longer time period. On marks a surface, a day or a date. At points to a location or a clock time. Fixed expressions such as at night also matter.\nTo gives a destination; into emphasizes entering; through describes movement within and out of a space. A preposition can take a noun phrase or an object pronoun.
+Meet me at the station at six.|The note is on the fridge.|We walked through the tunnel.
+Text a friend the date, time and exact meeting point for a museum visit.
+See you [on/at] Tuesday.|Use on with named days.
+We start [at/in] 8:30.|At marks an exact time.
+She was born [in/on] July.|A month alone takes in.
+His name is [on/at] the cover.|The cover is a surface.
+The keys are [in/at] my pocket.|A pocket is a container.
+He walked [into/at] the room from outside.|Into expresses entry.
+Give it to [her/she].|To takes an object pronoun.
+We fly [to/at] Madrid tomorrow.|To introduces a destination.
+The train went [through/between] a tunnel.|Through describes passage inside.
+They arrived [on/in] 12 May.|On introduces a date.
+Owls often hunt [at/on] night.|At night is a fixed expression.
+We moved here [in/at] 2021.|Years take in.
+The cinema is [between/through] the bank and the library.|Between relates the cinema to two landmarks.
+I usually read [in/on] the morning.|Use in for a general part of the day.
+We met [on/in] Friday morning.|A named day with a part of the day takes on.
+
+#interjections|Parts of speech|Interjections and everyday reactions
+Recognize independent reactions and punctuate them to suit the situation.
+An interjection is a short expression of feeling or reaction. It can stand outside the grammar of a sentence.
+Primary interjections include oh, ouch and wow. Other words can be used as interjections too: Help! and Goodness! A strong reaction often stands alone with an exclamation mark; a softer one can be followed by a comma.\nTone and context matter. Oh can signal surprise, disappointment or understanding. Very casual reactions may be unsuitable in a formal apology.
+Oops! I sent the wrong file.|Oh, now I understand.|Hooray! We won.
+Reply to a friend’s good news, then rewrite your response for a formal workplace announcement.
+[Ouch!/Hooray!] That sharp pin hurt.|Ouch signals sudden pain.
+[Oops!/Congratulations!] I dropped my keys again.|Oops acknowledges a small accident.
+You win a race and cheer: [Hooray!/Ouch!]|Hooray expresses celebration.
+You are amazed: [Wow!/Shh!] What a view!|Wow signals surprise or admiration.
+Ask for silence: [Shh!/Yay!] The baby is asleep.|Shh requests quiet.
+Show disgust at spoiled food: [Yuck!/Bravo!]|Yuck expresses disgust.
+Praise a performance: [Bravo!/Oops!]|Bravo expresses applause or approval.
+“Oh, I see.” Oh is an [interjection/article].|It marks a reaction to information.
+“Wow!” can stand [alone/only before a noun].|Interjections can form independent utterances.
+For a formal apology choose [I apologize for the error./Oopsie!].|An explicit apology suits a professional audience.
+“Oh, that explains it.” The comma marks [a mild reaction/a possessive].|It separates the interjection from the clause.
+“Help!” in an emergency is [an urgent call/a greeting].|The exclamation conveys urgency.
+“Phew! We made it.” conveys [relief/disgust].|Phew often follows the end of a worry.
+“Hey!” can attract [attention/possession].|Hey is a casual attention signal.
+“Hmm, let me think” signals [reflection/physical pain].|Hmm can signal a pause for thought.
+
+#present-simple|Tenses|Present simple
+Describe routines and facts, and form questions and negatives.
+Use the present simple for regular actions, stable situations and general truths.
+Use the base verb except with he, she or it, where most verbs add s or es. Study becomes studies. In negatives and questions, do or does carries the agreement, so the main verb stays in its base form.\nBe has its own pattern: I am, you are, she is. Invert be with the subject for a question. Timetables can use present simple for future events.
+The shop opens at nine.|Does she live nearby?|I don’t drive. Are you ready?
+Write your weekly routine, then change the subject from I to a friend’s name.
+Mina [works/work] on Mondays.|A singular third-person subject takes s.
+Does he [play/plays] chess?|Does already carries the s marking.
+I [am/is] ready.|I takes am.
+They [go/goes] home early.|They takes the base form.
+He [studies/studys] law.|Change consonant plus y to ies.
+We [don’t/doesn’t] eat meat.|We takes do.
+[Is/Does] she tired?|Invert be before the subject.
+My train [leaves/leave] at noon tomorrow.|A timetable permits the present simple with singular train.
+Sam [doesn’t/don’t] smoke.|Sam takes does.
+Water [freezes/freeze] at zero degrees Celsius under standard conditions.|Water is a singular mass noun.
+[Do/Does] your friends travel?|Friends is plural.
+She [has/have] a dog.|Has is the third-person singular form.
+He [watches/watchs] films.|Add es after ch.
+I usually [read/reads] at night.|I takes the base form.
+The offices [close/closes] at five every day.|Offices is a plural subject.
+
+#present-continuous|Tenses|Present continuous
+Build be plus ing to describe current actions and temporary arrangements.
+Use the present continuous for an activity in progress or a temporary situation.
+Choose am, is or are, then add the ing form. Drop silent e in making and double the final consonant in running. Put not after be and move be before the subject in questions.\nA confirmed future arrangement can use this form with a time expression. State verbs like own rarely take continuous forms, but verbs with an activity meaning can: I’m having lunch.
+I’m reading your message now.|We’re staying with friends this week.|Are you meeting Jo tomorrow?
+Send a voice note about what is happening around you and one arrangement for tomorrow.
+We [are waiting/waiting] outside.|The continuous requires a form of be.
+She is [making/makeing] tea.|Drop the silent e before ing.
+I [am/is] listening.|Use am with I.
+Look! The dog is [running/runing].|Double the final n after the stressed short vowel.
+[Are/Do] you working today?|Invert the auxiliary are.
+He is [not coming/doesn’t coming].|Put not after is.
+They [are/is] playing now.|They takes are.
+She usually [owns/is owning] one car at a time.|Ownership is normally a state.
+Right now we [are having/are have] lunch.|Have here denotes an activity.
+I’m [meeting/met] Tom at six tomorrow.|A fixed arrangement can use be plus ing.
+The weather [is getting/is get] warmer.|A gradual change can be in progress.
+He’s [lying/lieing] on the sofa.|Change ie to y before ing.
+What [is she doing/she is doing] now?|Direct questions invert is and she.
+The baby [is sleeping/sleeping is] at the moment.|Put the auxiliary before the participle.
+Are the children [dancing/dance] now?|The auxiliary are requires an ing form for a current activity.

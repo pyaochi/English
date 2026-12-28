@@ -1,0 +1,19 @@
+cake|Phone messages|A birthday message|People and times
+Listen for a change of time and a request.
+You hear a message from your sister. Listen once for the plan and again for the time.
+Hi, it’s Emma. Dad’s birthday is today. I have a cake for him. Please come to my house at six. Sorry, I mean seven. I finish work at six. Can you bring the candles? See you tonight!
+candles: things you light on a birthday cake\nI mean: words used here to correct a mistake
+Choose the final time and the correct birthday details.
+Whose birthday is it today?|Emma’s father’s~Emma’s~Emma’s sister’s|Dad’s birthday is today.|Emma is the speaker. Dad is the person with a birthday.
+When should the listener arrive at Emma’s house?|Seven~Six~Five|Sorry, I mean seven.|Emma corrects the first time. Six is when she finishes work.
+What does Emma want the listener to bring?|Candles~A cake~A card|Can you bring the candles?|Emma has the cake already. The request is for candles.
+
+platform|Announcements|A train to Hilltown|Names and numbers
+Match a destination to the right platform and departure time.
+You hear an announcement at a small station. There are two trains.
+Good morning. The train to Hilltown leaves at nine fifteen from platform two. It stops at West Park. The train on platform three goes to Green Bay. It leaves at nine thirty. Please have your tickets ready.
+platform: the place where you get on a train\nleaves: goes away from the station\nready: prepared for use
+You want to travel to West Park. Listen for the train that stops there.
+Which train can take you to West Park?|The Hilltown train~The Green Bay train~Neither train|The train to Hilltown leaves at nine fifteen from platform two. It stops at West Park.|It refers to the Hilltown train mentioned just before it.
+Which platform do you need for Hilltown?|Two~Three~One|nine fifteen from platform two|Two is the platform number. Three belongs to the other train.
+What time does the Green Bay train leave?|9:30~9:15~9:03|goes to Green Bay. It leaves at nine thirty.|Nine thirty means thirty minutes after nine. The earlier time is for Hilltown.

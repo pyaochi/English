@@ -1,0 +1,77 @@
+{% extends "mock/base.html" %}
+{% block mock %}
+<section class="m-banner">
+  <small>{{ track_name }} · {{ test }} · #{{ run.pk }} · {{ run.completed|date:"j M Y, H:i" }}</small>
+  <h1>{% if run.overall != None %}Estimated {% if run.mode == "full" %}overall {% endif %}band {{ run.overall|floatformat:1 }}{% else %}Speaking ratings required{% endif %}</h1>
+  <p>Practice estimate only. AI and local estimates are not official IELTS results.</p>
+  {% if other %}<p>Previous #{{ other.pk }} · {% if other.overall != None %}{{ other.overall|floatformat:1 }}{% else %}Pending{% endif %}</p>{% endif %}
+</section>
+{% if other %}
+<form class="m-line m-box panel" method="get">
+  <label for="compare">Compare with</label>
+  <select id="compare" name="compare">{% for past in prior %}<option value="{{ past.token }}" {% if other.pk == past.pk %}selected{% endif %}>#{{ past.pk }} · {{ past.completed|date:"j M Y, H:i" }}</option>{% endfor %}</select>
+  <button class="primary">Compare</button>
+</form>
+{% endif %}
+<div class="m-cards">
+{% for key,row in run.results.items %}
+  <a class="panel m-box m-score" href="#{{ key }}">
+    {{ key|title }}<strong>{{ row.band|floatformat:1|default:"Pending" }}</strong>
+    {% if other %}<small>Previous: {{ row.previous|floatformat:1|default:"Pending" }}</small>{% endif %}
+  </a>
+{% endfor %}
+</div>
+<details class="panel m-box reference">
+  <summary>How to interpret your estimates</summary>
+  <p>One mark per correct answer. Listening, Academic Reading and General Training Reading use separate approximate conversion tables. Real boundaries vary. An overall estimate averages all four skills and rounds to the nearest half band, rounding quarter ties up.</p>
+  <p>Writing uses four equal criteria per task and double weight for Task 2. Local estimates use topic cues, length, vocabulary variation, paragraph and sentence patterns. They cannot verify factual accuracy, argument quality or relevance. The local writing estimate is capped at 8 and can misjudge an answer.</p>
+  <p>Speaking uses four equal criteria. Local vocabulary and grammar estimates use your transcript; you rate fluency and pronunciation from your own delivery. Recognition mistakes can distort results. Optional AI scores replace the corresponding estimate and may be inaccurate, especially with short samples.</p>
+  <a href="https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail">Official scoring guidance</a>
+</details>
+{% for key,row in run.results.items %}
+<section class="panel m-box" id="{{ key }}">
+  <div class="m-line"><h2>{{ key|title }}</h2><b>{{ row.source }} {% if row.raw != None %}· {{ row.raw }}/40{% endif %}{% if row.expired %} · Time expired{% endif %}</b></div>
+  {% if row.pending %}
+  <p>Rate your delivery to complete this estimate. Choose the closest description for your performance across all three parts.</p>
+  <form method="post" action="{% url 'mock-assess' run.token key %}">{% csrf_token %}
+    {% for field,label,items in ratings %}<label for="{{ field }}">{{ label }}</label>
+      <select id="{{ field }}" name="{{ field }}" required><option value="">Choose a descriptor</option>
+      {% for level in items %}<option value="{{ forloop.counter0 }}">{{ forloop.counter0 }} · {{ level }}</option>{% endfor %}</select>
+    {% endfor %}
+    <button class="primary" name="action" value="rate">Save ratings</button>
+  </form>
+  {% else %}
+  {% for name,value,fraction in row.rows %}
+  <div class="m-stat"><span>{{ name }}</span><meter min="0" max="1" value="{{ fraction }}"></meter><b>{{ value }}</b></div>
+  {% endfor %}
+  <p><b>Strengths:</b> {{ row.strengths|join:", "|default:"No clear strength yet" }}<br><b>Needs work:</b> {{ row.weaknesses|join:", "|default:"Maintain accuracy under time pressure" }}</p>
+  <p class="m-tip">{{ row.recommendation }}</p>
+  {% endif %}
+  {% if row.evidence %}<p>{{ row.evidence }}</p>{% endif %}
+  {% for task in row.tasks %}<p><b>Task {{ forloop.counter }}:</b> {{ task.evidence }}</p>{% endfor %}
+  <details class="reference"><summary>Review responses</summary>
+    {% if row.raw != None %}
+    {% for q in row.keys %}
+    <div class="m-item"><b>{{ q.number }}. {{ q.prompt }}</b>
+    <p>{% if q.correct %}✓ Correct{% else %}✗ Incorrect{% endif %} · {{ q.given|default:"Blank" }}<br>Accepted: {{ q.accepted|join:" / " }}</p>
+    <small>{{ q.why }}</small></div>
+    {% endfor %}
+    {% else %}
+    {% for section in row.sections %}{% for item in section.items %}
+    <div class="m-item"><b>{{ item.prompt }}</b>{% if item.table %}{% include "mock/table.html" with table=item.table %}{% endif %}{{ item.value|default:"No transcript or text saved"|linebreaks }}</div>
+    {% endfor %}{% endfor %}
+    {% endif %}
+  </details>
+  {% if row.ai %}
+  <details class="reference"><summary>Optional AI estimate</summary>
+    <form method="post" enctype="multipart/form-data" action="{% url 'mock-assess' run.token key %}">{% csrf_token %}
+      {% if key == "speaking" %}<label>Interview recording · mono or stereo PCM WAV, up to 15 minutes and 25 MB<input required type="file" name="audio" accept=".wav"></label>{% endif %}
+      <label><input type="checkbox" required name="consent" value="yes"> Send my {% if key == "speaking" %}selected recording{% else %}two responses{% endif %} and prompts to OpenAI for an unofficial estimate. This replaces this skill’s score. Provider fees and retention policies may apply.</label>
+      <button class="primary">Request AI estimate</button>
+    </form>
+  </details>
+  {% endif %}
+</section>
+{% endfor %}
+<form method="post" action="{% url 'mock-create' track run.mode %}">{% csrf_token %}<button class="primary">Retake examination</button></form>
+{% endblock %}

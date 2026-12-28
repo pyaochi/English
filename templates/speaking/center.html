@@ -1,0 +1,49 @@
+{% extends "speaking/base.html" %}
+{% block session %}
+<section class="hero grammar-cover voice-cover">
+  <div class="badge">{% include "icon.html" with icon="mic" %} A1 – C2 · Speaking practice</div>
+  <h1>Speaking &amp; Pronunciation Center</h1>
+  <p>Listen, record your voice and take part in a conversation.</p>
+  <div class="meter"><progress value="{{ completed|length }}" max="{{ total|default:1 }}" aria-label="Speaking lessons completed"></progress>{{ completed|length }} / {{ total }} completed</div>
+</section>
+{% if recent %}
+  <div class="section-heading"><h2>Recent sessions</h2></div>
+  <div class="recent-voice">
+    {% for session in recent %}
+      <a class="panel" href="{% url 'speaking-session' session.lesson.slug session.token %}">{{ session.lesson.title }} · {{ session.turns|length }}/{{ session.lesson.prompts|length }} →</a>
+    {% endfor %}
+  </div>
+{% endif %}
+<form class="finder" role="search">
+  <input type="search" name="q" value="{{ query }}" maxlength="100" aria-label="Find speaking practice" placeholder="Search sounds, skills or conversations…">
+  <input type="hidden" name="level" value="{{ level }}">
+  <button class="primary">Search</button>
+</form>
+<div class="filters">
+  <a href="{% querystring level=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+  {% for code in levels %}<a href="{% querystring level=code %}" {% if level == code %}aria-current="page"{% endif %}>{{ code }}</a>{% endfor %}
+</div>
+<div class="section-heading"><h2>{{ lessons|length }} exercise{{ lessons|length|pluralize }}</h2>
+  {% if level or query %}<a href="{% url 'speaking' %}">Clear filters</a>{% else %}<a href="{% url 'speaking-lessons' %}">Path lessons →</a>{% endif %}
+</div>
+<div class="guide-grid">
+  {% for lesson in lessons %}
+    <a class="panel guide-card speaking" href="{% url 'speaking-task' lesson.slug %}">
+      <div class="between"><span class="tag">{{ lesson.level_id }}</span><small>{% if lesson.repeat %}Listen &amp; repeat{% else %}Conversation{% endif %}</small>
+        {% if lesson.pk in completed %}{% include "icon.html" with icon="circle-check-big" %}{% else %}{% include "icon.html" with icon="mic" %}{% endif %}
+      </div>
+      <h3>{{ lesson.title }}</h3><p>{{ lesson.focus|truncatewords:22 }}</p>
+      <strong>{% if lesson.pk in completed %}Practise again{% else %}Start practice{% endif %} →</strong>
+    </a>
+  {% empty %}<p>No exercises found. Try another level or search term.</p>{% endfor %}
+</div>
+{% if path_lessons %}
+  <details class="panel reference speech-path">
+    <summary>Speaking lessons on the learning path ({{ path_lessons|length }})</summary>
+    <p>These lessons follow the prerequisites in your CEFR course.</p>
+    {% for item in path_lessons %}
+      <a class="session-link" href="{% url 'study' item.key %}">{{ item.unit.module.course.level_id }} · {{ item.title }} →</a>
+    {% endfor %}
+  </details>
+{% endif %}
+{% endblock %}

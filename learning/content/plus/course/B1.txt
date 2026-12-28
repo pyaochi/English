@@ -1,0 +1,95 @@
+unfinished-time|Time and experience|News from the project
+Distinguish a finished past event from a present result or continuing period.
+A project update often starts with news. A follow-up sentence tells us exactly when the event happened.
+The present perfect joins have or has to a past participle, the form in has written. It can announce a present result or measure experience up to now. Use the simple past with a finished time such as last May. For a situation continuing now, since marks a starting point and for gives a duration.
+We have secured a room. We signed the contract yesterday.|I have known the organiser since March.|Have you ever led a meeting?
+In standard English, avoid I have called yesterday. Yesterday closes the period; write I called yesterday.
+Write an update announcing two results. Add dates in separate sentences and say how long you have known one person on the team.
+Choose the time frame before the verb. A past date and a result relevant now can belong in separate sentences.
+We [met/have met] the sponsor last Tuesday.|Last Tuesday is a finished time.
+She has [written/wrote] a new plan.|Written is the participle after has.
+I have worked here [since/for] January.|January fixes the starting point.
+The hall has been empty [for/since] three hours.|Three hours measures duration, not a point.
+[Has/Have] the team leader arrived yet?|The head noun leader is singular.
+We [opened/have opened] this branch in 2019.|In 2019 places the opening in a closed past period.
+The tutors have [chosen/chose] a textbook.|Choose has past chose and participle chosen.
+How long have you [known/knew] Jo?|Known follows have in this question about duration.
+They have lived here [since/for] the school opened.|The opening event marks when residence began.
+The printer [broke/has broken] two days ago.|Ago measures back to a finished event.
+Use the present perfect: [Have you ever/Did you ever] spoken in public?|Spoken needs have here. Did would require speak.
+No one [has/have] replied so far.|No one takes singular agreement despite referring to a group.
+Our costs have [fallen/fell] this year.|Fallen is the participle. Fell is the simple past.
+Have they finished? No, they [haven’t/didn’t].|The short reply repeats the perfect helper have.
+The show ended in May. It [ran/has run] for ten weeks before closing.|The whole run ended in May. For can measure a completed period too.
+
+incident-log|Time and experience|Reconstructing a delay
+Sequence a background action, a sudden event and an earlier cause.
+At noon a lift stopped. Engineers were checking the roof. A fuse had failed earlier. The order of the sentences differs from the order of events.
+Use the past continuous for an activity already in progress at a past reference point. Use the simple past for the event that advances the story. Had plus a past participle looks further back. We often return to the simple past once the earlier time is clear. While and when help connect events but do not select a tense automatically.
+We were waiting when the screen went dark.|The guide had already left by the time we arrived.|While I was calling for help, Jo was checking the doors.
+Was waited is not the active continuous form of wait. Use was waiting to describe the person’s activity.
+Write a short incident log about missing a bus. Begin at the stop, then explain what had happened at home. Underline the earliest event.
+Set a past reference point. Use was or were plus ing for the background and had plus participle to look back.
+At nine the workers were [testing/tested] the alarm. They were doing the test.|Active work in progress requires testing.
+The bell [rang/rung] once at noon.|Rang is the simple past of ring.
+The visitors had [gone/went] before we arrived.|Had requires the past participle gone.
+I [was/were] taking notes when the lights failed.|A factual past continuous with I uses was.
+By the time we called, the driver [had left/has left].|The departure was already complete before a past call.
+The bridge had already [been/being] closed when we got there.|The past perfect passive uses had been plus a participle.
+Which happened first? “When I arrived, they had eaten.” [The meal/My arrival]|Had eaten places the meal before arrival.
+Which action was in progress? “I was cycling when a tyre burst.” [Cycling/The burst]|Was cycling gives the ongoing background.
+Both assistants [were/was] talking at that moment.|Both assistants is a plural subject.
+By dawn the water had [risen/rose] a metre.|The participle of rise is risen.
+The train [came/come] to a stop yesterday.|A completed event needs the simple past came.
+Had you [seen/saw] the warning before the accident?|After had, the participle is seen.
+We were [lying/laying] on the grass when it started raining.|Lie meaning rest has the ing form lying. Lay normally takes an object.
+At the time of the call, he [was making/was make] tea.|Was needs an ing form for an action in progress.
+The bus had left. Which reference time fits? [Before we reached the stop/Before we reach the stop tomorrow]|Past perfect looks back from a past reference point.
+
+local-news|Reporting events|Who did the work?
+Choose an active or passive clause according to the focus of a news item.
+A local report can start with a builder or a bridge. The choice tells readers which one to follow.
+An active subject normally performs the action in these examples. In the passive, the object of the active verb becomes the subject. Put be in the required tense and use a past participle. Add by to identify the agent, the person or thing responsible, only when that detail matters. Verbs such as arrive normally have no object to promote.
+Volunteers painted the hall. → The hall was painted by volunteers.|The streets are swept every morning.|A new gate will be fitted tomorrow.
+The hall was paint lacks a participle. The builders were arrived also fails: arrive does not take a direct object.
+Report a playground repair twice. First thank the workers by name. Then write a notice that focuses on when the playground will reopen.
+Keep the time of the original event. Move the affected thing to the front and let be agree with it.
+The new school was [built/build] in May.|Built is the participle used after was.
+These bins [are/is] emptied weekly.|Bins is plural, so be takes the form are.
+The mural was designed [by/from] local pupils.|By introduces the people responsible for the design.
+Which is active? [A dog found the bag./The bag was found.]|The dog performs the action expressed by found.
+They will repair the roof. The roof will [be repaired/be repair].|After will use be and the participle repaired.
+The letters [were/was] sent yesterday.|Letters is plural and yesterday requires past time.
+The editor checks each report. Each report [is checked/was checked] by the editor. Keep the tense.|The active verb checks is present simple, so retain present is.
+An artist drew the map. The map was [drawn/drew] by an artist.|Drawn is the participle. Drew is simple past.
+The missing keys have been [found/find].|Have been introduces a passive participle here.
+Which needs no passive? [The guests arrived./The guests were arrived.]|Arrive normally describes what its subject does without an object.
+The soup is made [by/at] our chef.|The chef is the agent, introduced by by.
+Someone stole the bike. The bike [was stolen/stole] last night.|The bike received the action. The participle of steal is stolen.
+The tickets must [be shown/be show] at the gate.|A modal passive needs be plus the participle shown.
+Who performs the action in “The fields are watered by a machine”? [A machine/The fields]|The by phrase identifies what provides the water.
+Rewrite “They sell bread here” without naming the seller. [Bread is sold here./Bread sells them here.]|Bread becomes the passive subject. Is sold preserves the present tense.
+
+people-places|Joining ideas|Defining a person or place
+Combine clues with relative clauses and decide when a linking word can be omitted.
+At a conference, “the woman” may describe many people. “The woman who opened the conference” narrows the choice.
+A defining relative clause identifies a noun. Use who for people, which for things and where for a place when the missing meaning is in or at that place. That can often replace who or which in defining clauses. If the missing element is an object, the relative word can often disappear. A missing subject still needs its relative word.
+The man who called left a number.|The room where we met was cold.|The film I recommended starts at nine.
+Avoid the report that I wrote it. That already represents the object of wrote. Keep only the report that I wrote.
+Describe a colleague, a meeting place and an object without naming them. Ask someone to guess. Remove one optional relative word.
+Identify the noun and find the gap inside the new clause. Check whether a subject or an object is missing.
+The nurse [who/where] helped me works nights.|The nurse is a person and the subject of helped.
+The café [where/who] we met has closed.|Where means at which café here.
+The book [which/where] fell belongs to me.|A book is a thing and supplies the subject of fell.
+I know a student [whose/who] sister lives here.|Whose connects the student to a family member.
+Choose the shorter correct form. [The car I hired/The car hired I] broke down.|I is the subject of hired. Car is its understood object.
+A friend [who/whose] lives nearby can help.|The verb lives requires a subject, supplied by who.
+That is the jacket [I bought/I bought it] last week.|Jacket already supplies the missing object of bought.
+The hotel [which/where] we booked was full.|We booked the hotel. The gap is a direct object, not a location phrase.
+This is the town [where/which] I was born.|The meaning is born in the town. Where supplies in plus place.
+The people who [work/works] here are helpful.|Who refers to plural people, so use work.
+I lost the key that [opens/open] the cupboard.|That refers to the singular key.
+Can who be dropped in “the chef who won”? [No/Yes]|Who supplies the subject of won. No other subject follows.
+Can that be dropped in “the meal that we ordered”? [Yes/No]|We already supplies a subject and meal is the missing object.
+The neighbour [whose/who’s] dog escaped called us.|Whose marks possession. Who’s stands for who is or who has.
+Choose the clause with a clear subject. [The train that leaves at six/The train leaves at six that] is fast.|That links train to leaves and fills the subject position.

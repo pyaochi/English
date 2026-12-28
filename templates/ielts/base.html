@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="/static/ielts.css">
+<div class="prep">
+  <div class="switch">
+    {% for code,label in tracks.items %}
+    <a href="{% if skill_key %}{% url 'ielts-skill' code skill_key %}{% else %}{% url 'ielts-track' code %}{% endif %}" {% if code == track %}aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </div>
+  <p class="origin">Original English Mastery practice · Independent of IELTS. No official exam questions or certified scores.</p>
+  {% if skill_key %}
+  <div class="trail"><a href="{% url 'ielts-track' track %}">{% include 'icon.html' with icon='arrow-left' %} Overview</a>
+    {% for module,time in modules %}<a href="{% url 'ielts-skill' track module.key %}" {% if skill_key == module.key %}aria-current="page"{% endif %}>{{ module.name }}</a>{% endfor %}
+  </div>
+  {% endif %}
+  {% block prep %}{% endblock %}
+</div>
+{% endblock %}

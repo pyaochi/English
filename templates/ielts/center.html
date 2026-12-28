@@ -1,0 +1,65 @@
+{% extends "ielts/base.html" %}
+{% block prep %}
+<section class="hero">
+  <div class="badge">{% include "icon.html" with icon="graduation-cap" %} IELTS {{ track_name }}</div>
+  {% if skill_key %}
+  <h1>{{ skill_key|title }}</h1><p>{{ guide.0 }}</p>
+  {% else %}
+  <h1>IELTS Preparation Center</h1>
+  <p>{% if track == "academic" %}Explore research passages and learn to report visual data.{% else %}Read everyday and workplace texts and practise letters for different audiences.{% endif %} Both tracks share Listening, Speaking and essay practice.</p>
+  <a class="primary" href="#practice">Choose a skill {% include 'icon.html' with icon='chevron-down' %}</a>
+  {% endif %}
+  <a class="primary" href="{% url 'mock-hub' track %}">Timed mock exams {% include 'icon.html' with icon='clock' %}</a>
+  <a class="primary" href="/workshops/ielts/">IELTS workshops →</a>
+</section>
+{% if skill_key %}
+<div class="study-grid">
+  <section class="panel"><h3>Time management</h3><p>{{ guide.1 }}</p></section>
+  <section class="panel"><h3>Exam strategy</h3><p>{{ guide.2 }}</p></section>
+  <section class="panel"><h3>Common mistakes</h3><p>{{ guide.3 }}</p></section>
+</div>
+<h2>Practice library</h2>
+{% for a in activities %}
+  {% ifchanged a.group %}<h3 class="group">{{ a.group }}</h3>{% endifchanged %}
+  <a class="panel activity" href="{% url 'ielts-practice' track skill_key a.key %}">
+    <div><b>{{ a.title }}</b>{% if a.key in examples %}<small>Includes estimated band comparisons</small>{% endif %}
+    {% if a.sections %}<small>{% for section in a.sections %}{{ forloop.counter }}. {{ section.title }}{% if not forloop.last %} · {% endif %}{% endfor %}</small>
+    {% elif a.target %}<small>{{ a.prompts.0 }}</small>{% endif %}</div>
+    <strong>{{ a.minutes }} min</strong>{% include "icon.html" with icon="chevron-right" %}
+  </a>
+{% endfor %}
+{% include "ielts/criteria.html" %}
+{% else %}
+<h2 id="practice">Practise by skill</h2>
+<div class="module-grid">
+  {% for module,time in modules %}
+  <a class="panel card {{ module.key }}" href="{% url 'ielts-skill' track module.key %}">
+    <span class="tile">{% include 'icon.html' with icon=module.icon %}</span>{% include 'icon.html' with icon='arrow-right' %}
+    <h3>{{ module.name }}</h3><p>{{ time }}</p>
+    <small>{% if module.key == 'listening' %}Recordings, forms and a garden plan{% elif module.key == 'reading' %}40 questions with evidence{% elif module.key == 'writing' %}Task 1 and Task 2 · Band comparisons{% else %}Interview, cue cards and discussion{% endif %}</small>
+  </a>
+  {% endfor %}
+</div>
+<h2>Understanding bands</h2>
+<section class="panel lesson">
+  <p>Each skill contributes equally to the overall band. Average the four scores and round to the nearest half band, rounding quarter ties up. For example, 7, 6.5, 6 and 7.5 average 6.75, reported as 7.0.</p>
+  <p>Use the skill guides for marking criteria. The example bands are teaching estimates. Shorter practice material cannot predict your exam result.</p>
+  <a href="https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail">Official IELTS scoring guidance {% include 'icon.html' with icon='arrow-right' %}</a>
+</section>
+{% endif %}
+<h2 id="history">My {{ track_name }} practice</h2>
+{% if not user.is_authenticated %}<small>Guest drafts and reviews are available in this session. Register to keep them. Signing into an existing account switches to its own history.</small>{% endif %}
+{% for item in work %}
+<a class="panel activity" href="{% url 'ielts-version' track item.skill item.activity item.pk %}">
+  <div>{{ item.skill|title }} · {{ item.label }}<small>{{ item.created|date:"j M Y, H:i" }}</small></div>
+  <strong>{% if item.draft %}Resume draft{% else %}Review{% endif %}</strong>
+</a>
+{% empty %}<p>Save a draft or finish an activity to see it here.</p>{% endfor %}
+<div class="trail">{% if work.has_previous %}<a href="{% querystring page=work.previous_page_number %}#history">Newer practice</a>{% endif %}{% if work.has_next %}<a href="{% querystring page=work.next_page_number %}#history">Older practice</a>{% endif %}</div>
+{% if prior %}
+<h2 id="results">IELTS result history · Both tracks</h2>
+{% for result in prior %}<section class="panel lesson"><h3>{{ result.attempt.exam.title }}</h3>{{ result.graded_at|date }} · {{ result.score }}/{{ result.maximum }}
+{% if result.ielts %}{% include "bands.html" with assessment=result.ielts %}{% endif %}</section>{% endfor %}
+<div class="trail">{% if prior.has_previous %}<a href="{% querystring result=prior.previous_page_number %}#results">Newer results</a>{% endif %}{% if prior.has_next %}<a href="{% querystring result=prior.next_page_number %}#results">Older results</a>{% endif %}</div>
+{% endif %}
+{% endblock %}

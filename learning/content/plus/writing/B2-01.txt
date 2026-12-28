@@ -1,0 +1,11 @@
+cycle-trial|104|Should the cycle trial continue?|125
+Compare two indicators that point in different directions. Report the figures first, then decide which additional evidence would change your recommendation.
+Write a briefing for a council. After a cycle lane opened, weekday cycle journeys rose from 400 to 520 per day. Bus journeys took 24 minutes instead of 21. Only one week was measured. Recommend extending, changing or ending the trial and explain how to judge the next stage.
+[Recommendation]\n[Comparison and trade-off]\n[Evidence limit]\n[Next measurement and decision rule]
+weekday average, rise by, increase from, travel time, trial period, offset
+Use by for a difference and to for an end value. Use may have to describe a possible past cause. Use if with a present verb for a future decision.
+“Journeys rose by 520” → “Journeys rose to 520.” The new total is 520. The increase is 120, or 30% of the original 400.
+I recommend keeping the temporary cycle lane for another month while the council tests a change to the bus signals.\nAverage weekday cycle journeys rose from 400 to 520 a day, an increase of 30%. However, the average bus journey took 24 minutes, three minutes longer than before. The figures do not tell us how many passengers experienced that delay.\nA single week gives us little confidence that either change will last. Good weather may have encouraged more people to cycle. During the extension, the council should record passenger numbers, travel times and rainfall. If the revised signals bring bus journeys back to 21 minutes while cycling remains above its earlier level, I would support a permanent lane.
+The recommendation appears before the figures. The writer calculates the percentage against the original 400, acknowledges a cost to bus users and proposes a measurable rule for keeping the lane.
+Both changes are reported with accurate units and direction.|The recommendation addresses cyclists and bus users.|A limitation leads to a specific data request.|The decision rule and comparisons are grammatically clear.
+lane cycle bus council journeys trial passengers cycling

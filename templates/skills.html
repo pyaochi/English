@@ -1,0 +1,11 @@
+<div class="cards">
+  {% for row in skill_progress %}
+    <a class="panel card {{ row.skill.key }}" href="/{{ row.skill.key }}/">
+      <div class="tile">{% include 'icon.html' with icon=row.skill.icon %}</div>
+      {% include 'icon.html' with icon='chevron-right' %}
+      <h3>{{ row.skill.name }}</h3>
+      <div class="between"><small>{{ row.count }} / {{ row.total }} lesson{{ row.total|pluralize }}</small><b>{{ row.percent }}%</b></div>
+      <progress aria-label="{{ row.skill.name }} progress" value="{{ row.percent }}" max="100"></progress>
+    </a>
+  {% endfor %}
+</div>

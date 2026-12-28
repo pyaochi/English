@@ -1,0 +1,36 @@
+.reading-cover{background:linear-gradient(116deg,#07595c,#087e76 65%,#13a28f)}
+.reading-cover:after{background-image:url(reading.svg);width:32%}
+.reading-cover h1,.reading-cover p{max-width:66%}
+.skill-bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px;align-items:start}
+.skill-bank .reference{display:block;padding:14px;font-size:14px}
+.skill-bank details[open]{grid-column:1/-1}
+.skill-bank p,.read-tip p,.read-help p{margin-top:12px;line-height:1.7}
+.read-meta,.read-links{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:14px}
+.read-meta{margin-top:18px;color:var(--brand);justify-content:space-between}
+.read-links{margin:14px 0}
+.read-links a,.return-text,.read-help summary{color:var(--brand);font-weight:700}
+.read-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;align-items:start;margin-top:22px;overflow-wrap:anywhere}
+.read-layout>*{padding:clamp(16px,2vw,30px);min-width:0;scroll-margin-top:calc(var(--top) + 15px)}
+.read-text{position:sticky;top:calc(var(--top) + 16px);max-height:calc(100dvh - var(--top) - 32px);overflow:auto}
+.read-text .read-links{justify-content:space-between;margin:0}
+.read-text p{font:19px/1.8 Georgia,serif;margin-top:20px}
+.read-text p b{font:800 14px Jakarta,sans-serif;color:var(--brand);background:var(--tint);padding:4px 8px;border-radius:6px;margin-right:6px}
+.read-help{margin-top:14px;font-size:14px}
+.read-questions legend small{display:block;color:var(--brand);margin-bottom:8px}
+.read-questions .answers{border-bottom:1px solid var(--edge);padding-bottom:18px}
+.read-questions .answers label[for]{padding:0;font-size:14px;border:none;cursor:text;background:none;color:var(--muted)}
+.read-questions select,.read-questions input[type=text]{width:100%;height:auto;border:1px solid var(--muted);color:inherit;background:var(--paper);border-radius:10px;font:inherit;padding:12px;min-width:0}
+.read-feedback p{margin-top:10px;font-size:15px;line-height:1.65}
+.read-feedback .right{border-left:3px solid #13a28f;padding-left:10px}
+.return-text{display:none}
+@media(max-width:800px){
+ .read-layout{grid-template-columns:100%}
+ .read-text{position:static;max-height:none}
+ .return-text{display:inline-block;margin-top:12px;font-size:13px}
+ .skill-bank{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .skill-bank .reference{padding:10px;overflow-wrap:anywhere}
+ .reading-cover h1{max-width:100%}
+ .reading-cover:after{top:auto;bottom:6%;height:38%;width:29%}
+ .reading-cover p{font-size:13px}
+ .reading-cover .meter{max-width:70%;flex-wrap:wrap}
+}

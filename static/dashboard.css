@@ -1,0 +1,100 @@
+.between,.entry,.week{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.welcome{margin-bottom:24px}
+.welcome .intro{margin-bottom:0}
+.level{background:var(--paper);border:1px solid var(--edge);padding:10px 14px;border-radius:13px;font-size:14px;font-weight:700;white-space:nowrap}
+.level svg:first-child,.between a,.block>a{color:var(--brand)}
+.level svg:last-child,.goal a svg{width:16px;color:var(--muted)}
+.focus-grid,.insights{display:grid;gap:20px;grid-template-columns:minmax(0,2.25fr) minmax(240px,1fr)}
+.focus-grid .hero{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:26px 30px}
+.hero h2,.hero p{max-width:58%;overflow-wrap:anywhere}
+.hero h2{font-size:clamp(26px,2.15vw,34px)}
+.hero p{font-size:14px}
+.hero:after{right:-3%;width:51%}
+.meter progress{width:clamp(105px,12vw,195px)}
+.goal,.block{padding:22px 24px}
+.goal{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.ring{width:134px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#5265ff var(--filled),var(--tint) 0);padding:10px;margin:auto}
+.ring div{display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:50%;background:var(--paper)}
+.ring div{height:100%}
+.ring svg{width:26px}
+.ring b{font-size:19px;letter-spacing:-.04em}
+.ring small,.entry small,.medals small{font-size:12px}
+.week{gap:3px;text-align:center;color:var(--muted);font-size:12px;font-weight:700}
+.week span{display:block;width:22px;height:22px;background:var(--bg);border:1px solid var(--edge);border-radius:50%;margin-top:6px}
+.week .today{color:var(--brand)}
+.today span{border:2px solid var(--brand);background:var(--tint)}
+.week .studied{background:#0a9572;color:#fff;border-color:transparent}
+.card{padding:19px 22px}
+.card h3{margin:12px 0 6px}
+.card .tile{width:45px;height:45px;border-radius:13px}
+.card .tile svg{width:25px;height:25px}
+.card small,.card b,.block a{font-size:13px}
+.card b{color:var(--color)}
+.dark .card b{color:var(--ink)}
+.card progress{display:block;width:100%;background:var(--edge);height:6px;margin-top:11px}
+.card progress::-webkit-progress-value{background:var(--color)}
+.card progress::-moz-progress-bar{background:var(--color)}
+.insights{grid-template-columns:repeat(2,minmax(0,1fr))}
+.block{overflow-wrap:anywhere}
+.block a{font-weight:700}
+.block a:hover,.level:hover{color:var(--brand);text-decoration:underline}
+.block p{color:var(--muted);font-size:14px;margin:18px 0}
+.block .between a,.entry small{white-space:nowrap}
+.entry{border-top:1px solid var(--edge);margin-top:14px;padding-top:14px}
+.medals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;text-align:center}
+.medal{display:grid;place-items:center;margin:0 auto 9px;width:50px;height:50px;border-radius:50%;background:var(--bg);color:var(--muted);border:2px solid var(--edge)}
+.medal svg{width:28px;height:28px}
+.earned .medal{color:#b86702;background:#fff0c5;border-color:#ffc44a}
+.medals b{font-size:13px;display:block}
+.medals small{display:block;margin-top:4px}
+.cards+.block{margin-top:22px}
+.bands{display:grid;gap:8px 20px;grid-template-columns:1fr 1fr;font-size:14px}
+.bands b{grid-column:span 2;color:var(--brand)}
+.bands strong{float:right}
+.account select{width:100%;font:inherit;padding:12px;color:inherit;background:var(--bg);border:1px solid var(--muted);border-radius:10px}
+.account p{font-size:14px;overflow-wrap:anywhere}
+.account form p{margin-top:10px}
+.row,.reference,.profile,.article{overflow-wrap:anywhere}
+@media(max-width:1190px){
+  .focus-grid,.insights{gap:15px}
+  .focus-grid .hero,.goal,.block{padding:20px}
+  .hero h2{font-size:25px}
+  .hero p{font-size:13px}
+  .hero:after{width:48%;right:-3%}
+  .card{padding:17px}
+}
+@media(max-width:760px){
+  .focus-grid,.insights{grid-template-columns:1fr}
+  .goal{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center}
+  .ring{grid-row:1/3;width:108px;padding:8px}
+  .ring b{font-size:15px}
+  .ring svg{width:19px}
+  .medals{gap:8px}
+  .welcome{flex-wrap:wrap}
+  .level{font-size:12px;padding:6px 10px;gap:6px}
+  .level svg:first-child{width:17px}
+}
+@media(max-width:580px){
+  .welcome{margin-bottom:18px}
+  .hero h2,.hero p{max-width:100%}
+  .hero:after{width:47%}
+  .hero .primary{font-size:13px;gap:5px;padding:12px}
+  .meter progress{width:36vw}
+  .card,.goal,.block{padding:14px}
+  .card small,.card b{font-size:11px}
+  .card .between{gap:3px}
+  .goal{column-gap:14px}
+  .week span{width:19px;height:19px;line-height:16px}
+  .entry{flex-wrap:wrap}
+  .block .reference{padding:14px 0}
+  .block .between{flex-wrap:wrap}
+  header b{font-size:14px;line-height:1.15;overflow-wrap:anywhere}
+  .actions{flex-wrap:wrap}
+}
+@media(max-width:370px){
+  .hero:after{width:41%}
+  .goal{column-gap:9px}
+  .ring{width:92px}
+  .ring b{font-size:13px}
+  .section-heading a{font-size:11px}
+}

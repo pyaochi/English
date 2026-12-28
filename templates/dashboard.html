@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="between welcome">
+  <div>
+    <h1>Welcome{% if done %} back{% endif %}, {{ student|default:"learner"|truncatechars:22 }}! <span class="wave">👋</span></h1>
+    <p class="intro">{% if goal_percent == 100 %}Daily goal reached! Take a break or try a challenge.{% elif due_count %}A few answers are ready for another try. You’ve got this!{% else %}Ready to practice your English today?{% endif %}</p>
+  </div>
+  <a class="level" href="/profile/" title="Edit your CEFR level">{% include 'icon.html' with icon='graduation-cap' %}{{ current_level|default:"Set level" }}{% include 'icon.html' with icon='chevron-down' %}</a>
+</div>
+{% if user.is_authenticated %}<div class="actions"><a href="{% url 'learning-insights' %}">Learning insights and recommendations →</a></div>{% endif %}
+<div class="focus-grid">
+  {% if unit %}
+    <section class="hero">
+      {% if next_exam %}
+      <div class="badge">{% include 'icon.html' with icon='award' %} Up next · {{ next_exam.level_id }}</div>
+      <h2>{{ next_exam.title }}</h2>
+      <p>Score 80% to move on</p>
+      <a class="primary" style="margin-top:22px" href="{% url 'assessment' next_exam.path_key %}">Start {% if next_exam.checkpoint_id %}checkpoint{% else %}exam{% endif %} {% include 'icon.html' with icon='arrow-right' %}</a>
+      {% else %}
+      <div class="badge">{% include 'icon.html' with icon='book-open' %} {% if finished %}Review{% else %}Up next{% endif %} · {{ course.level_id }} {{ recommended.get_skill_display }}</div>
+      <h2>{{ recommended.title }}</h2>
+      <p>{{ course.title }} <span>•</span> Unit {{ unit.position }}</p>
+      <div class="meter"><progress max="{{ total }}" value="{{ count }}" aria-label="Unit progress"></progress>{{ count }} / {{ total }} lessons</div>
+      <a class="primary" href="{% url 'study' upcoming %}">{% if finished %}Review lessons{% elif done %}Continue learning{% else %}Start learning{% endif %}{% include 'icon.html' with icon='arrow-right' %}</a>
+      {% endif %}
+    </section>
+  {% else %}
+    <section class="panel block">No lessons are published yet.</section>
+  {% endif %}
+  <section class="panel goal">
+    <div class="between"><h3>Daily goal</h3><a href="/profile/#id_target" aria-label="Edit daily goal">{% include 'icon.html' with icon='pen-line' %}</a></div>
+    <div class="ring" style="--filled:{{ goal_percent }}%">
+      <div>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffbe10" stroke="#efa20a" stroke-linejoin="round" d="M14 1 3 14h8l-1 9 11-14h-8Z"/></svg>
+        <b>{{ today_xp }} / {{ goal }}</b><small>XP today</small>
+      </div>
+    </div>
+    <div class="week" aria-label="Learning days this week">
+      {% for day in week %}
+        <div class="{% if day == today %}today{% endif %}" title="{{ day|date:'D, M j' }}">{{ day|date:"D"|first }}
+          {% if day in dates %}<span class="studied" aria-label="Lesson completed">✓</span>{% else %}<span></span>{% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+{% include "missions.html" %}
+<div class="section-heading"><h2>Skill progress</h2><a href="/path/">View learning path {% include 'icon.html' with icon='arrow-right' %}</a></div>
+{% include 'skills.html' %}
+<div class="section-heading"><h2>Learning overview</h2><a href="/progress/">{{ overall_count }} / {{ overall_total }} lessons {% include 'icon.html' with icon='arrow-right' %}</a></div>
+<div class="insights">
+  <section class="panel block">
+    <div class="between"><h3>Recent activity</h3><a href="/progress/">View progress</a></div>
+    {% for row in recent %}
+      <div class="entry">
+        {% if row.lesson__published %}<a href="/study/{{ row.lesson__key }}/">{{ row.lesson__title }}</a>{% else %}{{ row.lesson__title }}{% endif %}
+        <small>{{ row.completed_at|date:"M j" }} · +{{ row.xpevent__points|default:0 }} XP</small>
+      </div>
+    {% empty %}<p>Your completed lessons will appear here.</p><a href="/path/">Explore lessons →</a>{% endfor %}
+  </section>
+  {% include 'awards.html' %}
+  <section class="panel block">
+    <div class="between"><h3>Recent exam results</h3><span class="actions"><a href="/exam-center/">Exam Center</a><a href="/exams/">View all</a></span></div>
+    {% if practice_result %}
+      <div class="entry"><a href="{% url 'examcenter-review' practice_result.token %}">{{ practice_result.paper.title }}</a><small>Practice · {{ practice_result.score }}/{{ practice_result.max_score }}</small></div>
+    {% endif %}
+    {% for result in results %}
+      <div class="entry"><a href="/exams/">{{ result.attempt.exam.title }}</a><small>{{ result.graded_at|date:"M j" }} · {{ result.score }}/{{ result.maximum }}</small></div>
+    {% empty %}{% if not practice_result %}<p>No graded exams yet.</p><a href="/practice/">Practice your skills →</a>{% endif %}{% endfor %}
+  </section>
+  <section class="panel block">
+    <div class="between"><h3>IELTS progress</h3><a href="/ielts/">View IELTS</a></div>
+    {% if mock_result %}
+      <p><a href="{% url 'mock-report' mock_result.token %}">{% if mock_result.track == "general" %}General Training{% else %}Academic{% endif %} · {{ mock_result.mode|title }} mock →</a></p>
+      <p>{% if mock_result.overall != None %}Estimated band {{ mock_result.overall|floatformat:1 }}{% else %}Speaking ratings pending{% endif %} · {{ mock_result.completed|date }}</p>
+    {% endif %}
+    {% if latest_band %}
+      <p>{{ latest_band.attempt.exam.get_kind_display }} · {{ latest_band.graded_at|date }}</p>
+      {% include 'bands.html' with assessment=latest_band.ielts %}
+      {% if previous_band %}<p>Previous overall band: {{ previous_band.ielts.overall|floatformat:1 }} · {{ previous_band.graded_at|date }}</p>{% endif %}
+    {% elif not mock_result %}<p>Complete a timed mock to see your estimated band here.</p><a href="/ielts/">Explore IELTS practice →</a>{% endif %}
+  </section>
+</div>
+{% endblock %}

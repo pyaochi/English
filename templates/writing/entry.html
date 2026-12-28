@@ -1,0 +1,47 @@
+{% extends "writing/base.html" %}
+{% block workshop %}
+<h1>{{ task.title }}</h1>
+<p class="intro">{{ entry.created|date:"j M Y · H:i" }} UTC · {{ entry.words }} words · {% if report %}Reviewed{% else %}Draft saved{% endif %}</p>
+<div class="workbench">
+  <section class="panel write-box">
+    <div class="write-links"><h2>Your version</h2><a href="{% url 'writing-task' task.slug %}?version={{ entry.pk }}">Edit a copy →</a></div>
+    <p class="manuscript">{{ entry.body }}</p>
+    <details><summary>Assignment</summary><p>{{ task.prompt }}</p></details>
+    <details><summary>Sample answer</summary><p class="manuscript">{{ task.sample }}</p></details>
+    {% if task.analysis %}<p>{{ task.analysis }}</p>{% endif %}
+    {% include "writing/rubric.html" %}
+    {% if report %}
+      <h3>Revision tracker</h3>
+      <table>
+        <thead><tr><th>Measure</th>{% if previous %}<th>Previous</th>{% endif %}<th>Now</th></tr></thead>
+        <tbody>
+          <tr><td>Words</td>{% if previous %}<td>{{ previous.words }}</td>{% endif %}<td>{{ entry.words }}</td></tr>
+          <tr><td>Distinct words</td>{% if previous %}<td>{{ previous.feedback.different }}</td>{% endif %}<td>{{ report.different }}</td></tr>
+          <tr><td>Text blocks</td>{% if previous %}<td>{{ previous.feedback.paragraphs }}</td>{% endif %}<td>{{ report.paragraphs }}</td></tr>
+          <tr><td>Grammar flags</td>{% if previous %}<td>{{ previous.feedback.errors }}</td>{% endif %}<td>{{ report.errors }}</td></tr>
+        </tbody>
+      </table>
+      {% if previous %}<a href="{% url 'writing-entry' previous.pk %}">View previous review →</a>{% else %}<p>Review a revised version to compare these measures.</p>{% endif %}
+      <small>Counts describe your draft. They do not measure writing quality.</small>
+    {% endif %}
+  </section>
+  <section class="panel write-box">
+    {% if report %}
+      <h2>Writing feedback</h2>
+      <p>Local rules check a limited set of patterns. Consider each suggestion in context.</p>
+      {% if report.ai %}
+        <details open><summary>AI-assisted review</summary>
+          <p>Check AI suggestions against your intended meaning and the source material.</p>
+          {% include "writing/feedback.html" with evaluation=report.ai %}
+        </details>
+        <h3>Local review</h3>
+      {% endif %}
+      {% include "writing/feedback.html" with evaluation=report %}
+      <details><summary>Worked example</summary><p>{{ task.revision }}</p></details>
+    {% else %}
+      <h2>Draft saved</h2><p>Open a copy and choose Get feedback when you are ready for a review.</p>
+    {% endif %}
+    <a class="primary" href="{% url 'writing-task' task.slug %}?version={{ entry.pk }}">{% if report %}Revise{% else %}Continue writing{% endif %} →</a>
+  </section>
+</div>
+{% endblock %}

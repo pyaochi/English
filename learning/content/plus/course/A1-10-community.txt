@@ -1,0 +1,170 @@
+a1-centre-entry|At the community centre|Visitor, member or guest?|reading
+Read an entry notice and choose the correct way to enter a club.
+The sign says “Members: show your club card. Guests: come with a member and write your name in the book. First visit without a member? Ask at the welcome desk for a free day pass. Day passes end at 5 pm.”
+A member belongs to the club. A guest visits with a member here. A pass is a paper or card that lets you enter. A day pass is for a short visit. Without means the other person is not with you. Look for the line that describes you before you act.
+I belong to the club. I show my card.|I’m here with a member. I sign the book.|It’s my first visit alone. I ask for a day pass.
+Free means you do not pay. It does not mean you can use a day pass all week. Check the time on the sign.
+Make a card for three visitors: one member, one friend visiting with that member and one new person alone. Tell each person what to do at the door.
+Find your visitor group, follow its instruction and check any time limit on your pass.
+@reference Members: show your club card. Guests: come with a member and write your name in the book. First visit without a member? Ask at the welcome desk for a free day pass. Day passes end at 5 pm.
+Who belongs to the club? [A member/A first-time visitor with no membership]|A member belongs to the club.
+What must a member show? [A club card/A train ticket]|The members line names the card.
+Who comes with a member under the guest rule? [A guest/A person visiting alone]|Guests come with a club member.
+Where does a guest write a name? [In the book/On the floor]|The guest instruction names the book.
+What does a pass let you do here? [Enter the centre/Drive a car]|An entry pass lets you go inside.
+You visit alone for the first time. Where should you go? [The welcome desk/The kitchen]|The first visit line sends you to the desk.
+How much does a first day pass cost? [Nothing/Five pounds]|Free means the visitor pays nothing.
+What does 5 pm tell you about the pass? [When it ends/When the centre opens]|End gives the last time for the pass.
+Can you still use this day pass at 6 pm? [No/Yes]|Six pm comes after the pass ends.
+“Without a member” means a member [is not with you/is beside you as your guide].|Without tells us the person is absent.
+Kim brings a guest. Kim is a member. Which person signs the guest book? [The guest/Kim instead of the guest]|The sign asks guests to write their names.
+What should a new visitor ask for at the desk when alone? [A day pass/A member’s private card]|The desk offers the visitor a day pass.
+Is the time for closing the whole centre on this sign? [No/Yes]|The time applies only to day passes.
+Which word describes a person visiting with a club friend here? [Guest/Owner]|Guest is the label for this visitor.
+Does the notice give a price for a year of membership? [No/Yes]|The only price information is the free day pass.
+
+a1-offer-help|At the community centre|Offering to help someone|speaking
+Offer to do a small job, accept help and turn down help politely.
+A visitor has two heavy bags. You have a free hand. Ask before you take a bag.
+An offer tells someone you can do something for them. “Can I help?” is a general offer. “Shall I carry a bag?” names a job. After shall I, use the plain action word. “Yes, please” accepts help. “No, thanks. I’m OK” says you can do the job yourself.
+Shall I open the door? — Yes, please.|Can I carry that for you? — No, thanks.|I can show you the room if you like.
+“Can I help you?” offers help. “Can you help me?” asks for help. Listen for I or you after can.
+Act out two short talks. Offer to carry a bag in one and find a room in the other. Accept the first offer and refuse the second kindly.
+Name the job after Shall I or Can I. Wait for the person’s answer before you start.
+Which question offers help? [Can I help you?/Can you help me?]|Can I asks about a job for the speaker.
+Shall I [carry/carrying] a bag?|Shall I takes the plain verb carry.
+“Yes, please.” Does the person accept the offer? [Yes/No]|Yes accepts the offer of help.
+Turn down help politely. [No, thanks. I’m OK./Go away now.]|No thanks is a polite refusal.
+“Shall I open the door?” Who offers to open it? [The speaker/The listener]|I names the person making the offer.
+You want a friend to help you. Say [Can you help me?/Can I help you?]|You asks the friend to act.
+A visitor cannot find Room 6. Offer useful help. [Shall I show you the way?/Shall I eat my lunch?]|Showing the way helps find the room.
+“Can I carry that for you?” What is the job? [Carrying something/Buying something]|Carry is the action offered.
+You hear “No, thanks” after offering to take a bag. Should you take it? [No/Yes]|The person has refused the offer.
+“I can help if you like.” Who chooses whether to accept? [The listener/The empty room]|If you like gives the listener a choice.
+Offer to get water: [Shall I get you some water?/Where is my water?]|Shall I get offers to bring a drink.
+Which short line offers help without naming a job? [Can I help?/Shall I move this table?]|Can I help leaves the job open.
+“I can do it myself.” Does the speaker need someone else to do it? [No/Yes]|Myself means the speaker can do the job alone.
+“Yes, please. The small bag.” Which bag should you take? [The small bag/The large bag]|The reply names the bag after accepting.
+You offer to hold the door. Which answer accepts and thanks you? [Yes, thank you./No, thank you.]|Yes accepts and thank you shows thanks.
+
+a1-permission|At the community centre|Asking before you use something|speaking
+Ask for permission, understand a limit and answer a refusal.
+You want to use a computer in a shared room. Someone else is sitting close to it. Find out whether you may use it first.
+Permission means someone says you can do something. Ask “Can I use this?” or “May I use this?” May I sounds more formal. “Go ahead” means yes in this kind of reply. “Sorry, it’s in use” means someone is using it now. “Only for ten minutes” gives a limit.
+May I sit here? — Yes, go ahead.|Can I use this pen? — Sorry, I need it.|Can I take a photo? — Yes, but only outside.
+“Can I use your computer?” asks to work on it. “Can I have your computer?” can sound like a request to take it. Say use when you only need a short time.
+Ask to use a chair, a computer and a pencil. Give one yes answer, one no answer and one answer with a time limit.
+Ask first with Can I or May I. Listen for yes, no and limits such as only or until.
+Which line asks before sitting down? [May I sit here?/I sat here yesterday.]|May I asks for permission.
+“Go ahead” after a request means [yes/no].|Go ahead lets you start.
+“In use” means [someone is using it/it is always free].|The thing is busy now.
+May I [use/using] your phone?|May I takes a plain verb.
+“Only for ten minutes.” Can you use it for half an hour? [No/Yes]|Half an hour is longer than ten minutes.
+Which sounds more formal in a request? [May I come in?/Can I come in?]|May I is usually more formal.
+“Yes, but only outside.” Can you take a photo inside? [No/Yes]|Only outside rules out inside.
+“Sorry, that seat is taken.” Can you use the seat now? [No/Yes]|Taken means somebody has the seat.
+You hear “Sorry, I need it.” Give a polite reply. [OK, thanks anyway./Give it to me now.]|Thanks anyway accepts the person’s answer.
+You need a computer for five minutes. Which request is clearer? [Can I use your computer for five minutes?/Can I have your computer?]|Use and the time make the request clear.
+“You can use it until four.” Which time is too late? [4:30/3:30]|Four thirty is after the limit.
+Which question asks to enter a room? [Can I come in?/Can I go home?]|Come in means enter the room.
+“Can I take one?” — “Yes, just one.” How many may you take? [One/Two]|Just one is the limit.
+Give a friendly yes to “May I look?” [Of course./Sorry, no.]|Of course gives permission here.
+Which word in “Yes, but only today” makes today the limit? [Only/Yes]|Only limits the time allowed.
+
+a1-lost-found|At the community centre|Writing a lost item notice|writing
+Write a notice with an item, a useful detail, a last place and a safe way to return it.
+You leave a blue notebook in the art room. Someone finds it. A short notice can help that person return it to you.
+Lost at the top means you cannot find something. Found means you have something and want to find its owner. Name the item first. Add a detail like a star on the cover. Give the last place you saw it. Ask the finder to leave it at a public desk. You can do this without putting a home address on the notice.
+Lost: blue notebook with a white star.|I last saw it in the art room on Monday.|Please leave it at reception for Pat.
+Use “I lost my notebook” when it is missing. Use “I found a notebook” when you have it and need the owner.
+Write three lines about a missing water bottle. Give its colour, a special mark and the room where you last saw it. Ask the finder to use the centre desk.
+Choose Lost or Found first. Describe the item and say where to take it.
+Your own notebook is missing. Start with [Lost/Found].|Lost means you cannot find your item.
+You pick up someone else’s scarf. Start a notice with [Found/Lost].|Found says you have the item.
+Which detail helps people recognise a notebook? [A white star on the cover/A nice day]|The star is a visible mark.
+Which line gives a last place? [I saw it in the hall./It’s very small.]|In the hall tells us where.
+Which word means the person something belongs to? [Owner/Visitor only]|The owner is the person who owns it.
+“Lost: black bag.” What is missing? [A bag/A notebook]|The item comes after Lost.
+Which line asks the finder to do something? [Please leave it at the desk./It is blue.]|Please leave gives the finder a job.
+Two bottles are red. What extra detail helps? [A yellow sticker/It is red.]|A sticker can show which red bottle is yours.
+“I last saw it on Friday.” What information does Friday give? [The day/The place]|Friday is a day of the week.
+Choose a public place for returning a lost coat. [The centre’s front desk/My private bedroom]|Visitors can reach the public desk.
+“Please leave it for Dan.” Who should receive it? [Dan/Any visitor]|For Dan names the person to receive it.
+“Found: a watch.” Does the writer have the watch? [Yes/No]|Found says the writer has found it.
+Which title tells both the problem and the item? [Lost: green hat/Hello, everybody]|Lost names the problem and hat the item.
+Do you need to print your home address if the desk takes lost items for you? [No/Yes]|The public desk can receive the item.
+Which notice is easier for a finder to use? [Lost: key with red tag. Leave at reception./Lost: something. Thanks.]|The item, mark and return place are clear.
+
+a1-signup|At the community centre|Choosing a free place in a class|reading
+Read a list of places, join a waiting list and choose a class that fits your day.
+The board reads “Monday dance: full. Wednesday dance: 2 places left. Friday singing: 1 place left. All classes 4–5 pm. Sign up at the desk. For a full class, put your name on the waiting list. We call if a place opens.”
+A place here means room for one person in a class. Full means no places are free. Places left tells you how many more people can join. Sign up means give your name to join. A waiting list is a list of people who want a place if someone leaves.
+Two people can still join Wednesday dance.|Monday dance has no places now.|A call may come later if someone leaves.
+“Two places left” means two more people can join. It does not tell you how many people are already in the class.
+Two friends want to dance together. Write the day and time they can choose. Give them a second plan if the class fills before they reach the desk.
+Match the activity and day. Check places left before you sign up. A waiting list is not a place in the class.
+@reference Monday dance: full. Wednesday dance: 2 places left. Friday singing: 1 place left. All classes 4–5 pm. Sign up at the desk. For a full class, put your name on the waiting list. We call if a place opens.
+Which class is full? [Monday dance/Wednesday dance]|Full comes after Monday dance.
+How many people can still join Friday singing? [One/Two]|The board says one place left.
+What activity meets on Wednesday? [Dance/Singing]|Wednesday is beside dance on the board.
+Where do you sign up? [At the desk/At the bus stop]|The board gives the desk for joining.
+What does full mean here? [No places left/No people in the class]|Full means no more people can join now.
+Two friends want the same dance class now. Which day has room? [Wednesday/Monday]|Wednesday has two places left.
+All classes start at [4 pm/5 pm].|Four is the first time given.
+How long is each class? [One hour/Two hours]|Four to five is one hour.
+Can two new singers both get places right now? [No/Yes]|Only one singing place is left.
+You want Monday dance. Where can your name go now? [The waiting list/The list of people with places today]|A full class has a waiting list.
+Does a waiting list give you a place for sure? [No/Yes]|A place must open before you can join.
+How will the centre contact you if a place opens? [By phone/By postcard]|We call means the centre phones you.
+One person joins Wednesday dance. How many places are left then? [One/Three]|One of the two places is taken.
+Does the notice tell you the total number of dancers in Monday’s class? [No/Yes]|Full gives no exact number of dancers.
+Which day offers singing rather than dance? [Friday/Wednesday]|Friday is the only singing day listed.
+
+a1-where-event|At the community centre|Following room changes on an event day|reading
+Use a new notice to correct a printed programme without changing other details.
+The programme says “10 am: Music in Hall A. 11 am: Painting in Room 2. Noon: Lunch in the garden.” A new sign says “Painting moves to Room 5. Same time. Lunch is inside Hall B because of rain. Music as usual.”
+A programme is a list of events with times and places. An event is something people come to see or do. Moves to gives a new place here. Same time means the starting time stays the same. As usual means follow the old plan. Keep the details that the new sign does not change.
+Painting is now in Room 5 at eleven.|Lunch stays at noon but moves inside.|The music event is still in Hall A.
+Do not read Room 5 as five o’clock. The sign says same time, so keep eleven as the time for painting.
+Write the final programme in three lines. Put the time first, the activity second and the right room last. Explain the lunch change to a friend.
+Read the original plan and the update together. Change only the details named in the update.
+@reference The programme says “10 am: Music in Hall A. 11 am: Painting in Room 2. Noon: Lunch in the garden.” A new sign says “Painting moves to Room 5. Same time. Lunch is inside Hall B because of rain. Music as usual.”
+What does a programme give you here? [Events, times and places/Only food prices]|The programme lists activities with times and places.
+Which event is first? [Music/Painting]|Ten am comes before eleven am.
+Where was painting on the old plan? [Room 2/Room 5]|The programme gives Room 2 before the change.
+What does same time mean? [The hour stays the same/The hour changes too]|Same means there is no time change.
+Why does lunch move inside? [Rain/Loud music]|Because of rain gives the reason.
+Which room should painters go to now? [Room 5/Room 2]|The new sign replaces Room 2 with Room 5.
+What time does painting start after the change? [11 am/5 pm]|Same time keeps the old eleven o’clock start.
+Where do you go for lunch now? [Hall B/The garden]|The new sign says inside Hall B.
+What was the first lunch place? [The garden/Hall A]|The programme lists the garden before the rain change.
+Is lunch still at noon? [Yes/No]|Only the lunch place changes.
+“Music as usual.” Which room do musicians use? [Hall A/Hall B]|The music plan stays the same.
+How many events change place? [Two/Three]|Painting and lunch move. Music stays.
+Which event comes between music and lunch? [Painting/A dance class]|Painting is at eleven between ten and noon.
+Which new detail is about a place, not a time? [Room 5/11 am]|Room names the place to go.
+Which message gives the final plan for lunch? [Meet in Hall B at noon./Meet in the garden at ten.]|Hall B is new and noon stays the same.
+
+a1-goodbye|At the community centre|Ending a visit and saying goodbye|speaking
+End a short conversation, thank a host and choose a goodbye for the next meeting.
+Your first day at a new club is over. Your bus leaves soon. You want to leave in a friendly way and tell the host when you will come back.
+A host is the person who welcomes you. “I have to go” tells the host you need to leave. Add a short reason if you like. “Thanks for having me” thanks the person for the visit. Say “See you on Friday” for a known day. “See you soon” gives no exact date. “Take care” is a warm goodbye.
+I have to go. My bus is here.|Thanks for having me. — You’re welcome.|See you next week! — Take care!
+“See you yesterday” cannot be a plan to meet again. Choose a future time like tomorrow or next week. “Good evening” usually starts a visit; “Good night” can end it.
+Act out the end of an evening at the club. Give a reason to leave, thank the host and mention your next visit. Then play the host and reply.
+Signal that you are leaving, thank the person and say goodbye. Give a day only when you know it.
+Who welcomes people to a visit? [The host/The bus driver outside]|The host welcomes the visitors.
+“I have to go.” Does the speaker need to leave? [Yes/No]|Have to go means need to leave.
+Thank the person who invited you. [Thanks for having me./What is your name?]|Thanks for having me is for a visit.
+Which goodbye gives an exact day of the week? [See you on Friday./See you soon.]|Friday gives a named day.
+“Take care!” at the door is [a friendly goodbye/a request for the price].|Take care wishes the other person well.
+You meet again the day after today. Say [See you tomorrow./See you yesterday.]|Tomorrow is the day after today.
+“See you soon.” Do you know the exact time from this line? [No/Yes]|Soon does not give a time.
+You leave late in the evening. Choose a goodbye. [Good night./Good morning.]|Good night can end an evening visit.
+Complete “I have to [go/going] now.”|To takes the plain verb go here.
+Which line gives a reason to leave? [My train leaves in five minutes./Your garden looks nice.]|A train leaving soon gives a reason to go.
+The guest says “Thanks for having me.” Reply as the host. [You’re welcome./Where am I?]|You’re welcome replies to the guest’s thanks.
+“See you next week.” Is the meeting in the past? [No/Yes]|Next week is in the future.
+Choose the correct day phrase. [See you on Monday./See you at Monday.]|Use on before the day name.
+You have no plan for another meeting. Which goodbye makes no promise of a date? [Take care!/See you at ten tomorrow.]|Take care gives no meeting time.
+Which short conversation ends a visit? [I have to go. Thanks! — Bye!/Come in. — Hello!]|Go and bye show the visit is over.

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ title }}</h1>
+<p>{{ completed }} {% if series == 'course' %}mastered{% else %}attempted{% endif %} · {{ remaining }} remaining in this selection</p>
+<p class="intro">Independent practice · {{ page.paginator.count }} results. Levels are suggested starting points. The <a style="display:inline" href="/path/">learning path</a> controls CEFR progression.</p>
+<div class="filters">{% for k,label in series_list.items %}<a href="{% url 'workshop-list' k %}" {% if series == k %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</div>
+<form class="finder">
+  <input name="q" maxlength="100" aria-label="Topic" placeholder="Search topics or objectives" value="{{ q }}">
+  <select name="level" aria-label="Level"><option value="">All levels</option>{% for l in levels %}<option {% if level == l %}selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+  <button class="primary">Search</button>
+</form>
+<div class="guide-grid">
+{% for row in page %}
+  <a class="panel guide-card {{ row.lesson.skill }}" href="{% url 'study-set' row.lesson.key %}">
+    <small>{{ row.test.level_id }} · {{ row.lesson.unit.module.title }}</small>
+    <h3>{{ row.lesson.title }}</h3><p>{{ row.objective }}</p>
+    <strong>{% if row.lesson.key in done %}✓ Review{% elif row.test_id in attempted %}Try again{% else %}Open{% endif %} →</strong>
+  </a>
+{% empty %}<p>No matching workshops. Try another level or topic.</p>{% endfor %}
+</div>
+<div class="actions">
+{% if page.has_previous %}<a href="{% querystring page=page.previous_page_number %}">Previous</a>{% endif %}
+{{ page.number }} / {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="{% querystring page=page.next_page_number %}">Next</a>{% endif %}
+</div>
+{% endblock %}

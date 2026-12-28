@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<div class="exam-links"><a href="{% url 'examcenter' %}?category={{ category.key }}#papers">{% include 'icon.html' with icon='arrow-left' %} {{ category.title }} papers</a><a href="{% url 'examcenter-history' %}">History</a><a href="{% url 'examcenter-report' %}">Report</a></div>
+<section class="hero exam-cover paper-cover">
+  <div class="badge">{% include 'icon.html' with icon=category.icon %} {{ category.title }}{% if paper.level_id %} &middot; {{ paper.level_id }}{% endif %}</div>
+  <h1>{{ paper.title }}</h1>
+  <p>{{ paper.description }}</p>
+  <div class="meter"><span>{{ paper.size }} question{{ paper.size|pluralize }}</span><span>&middot;</span><span>{{ paper.duration_minutes }} minutes</span><span>&middot;</span><span>{{ paper.pass_percent }}% to pass</span></div>
+</section>
+
+<div class="paper-layout">
+  <section class="panel paper-start">
+    <h2>Before you begin</h2>
+    <ul class="exam-rules">
+      <li>Questions are drawn at random for every attempt and each attempt is different.</li>
+      <li>The countdown starts as soon as you press start. The server enforces the deadline even if you close the page.</li>
+      <li>Answers are saved automatically during the attempt. When time runs out, the saved answers are graded.</li>
+      <li>You can submit early. After submission the answers are locked and the review opens immediately.</li>
+      <li>Objective answers are graded directly. Extended writing receives a transparent local rubric score that is practice feedback, not a certified band.</li>
+    </ul>
+    <form method="post" action="{% url 'examcenter-start' paper.slug %}" class="start-form">
+      {% csrf_token %}
+      <button class="primary" type="submit">{% include 'icon.html' with icon='clock' %} Start timed exam</button>
+      <small>{% if paper.category.key == 'placement' %}You will receive a suggested starting level. This simulation does not replace the official placement test.{% else %}Passing a practice paper gives one-time XP and does not award CEFR credit.{% endif %}</small>
+    </form>
+    {% if official %}
+      <div class="notice official-note">
+        <strong>Need official credit?</strong>
+        {% for label, href in official %}<a href="{{ href }}">{{ label }}</a>{% if not forloop.last %} &middot; {% endif %}{% endfor %}
+      </div>
+    {% endif %}
+  </section>
+
+  <section class="panel paper-blueprint">
+    <h2>Paper blueprint</h2>
+    <p class="muted">Each attempt samples unique questions from this composition:</p>
+    <div class="table-wrap">
+      <table class="exam-table">
+        <thead><tr><th scope="col">Section</th><th scope="col">Questions</th><th scope="col">Bank pool</th></tr></thead>
+        <tbody>
+          {% for row in rows %}<tr><td>{{ row.label }}</td><td>{{ row.need }}</td><td>{{ row.pool }} available</td></tr>{% endfor %}
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td>{{ paper.size }}</td><td>{% if task_count %}{{ task_count }} writing task{{ task_count|pluralize }} worth 5 points each{% else %}1 point per question{% endif %}</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+</div>
+
+<section class="exam-section">
+  <div class="section-heading"><h2>Your attempts on this paper</h2>{% if best != None %}<small>Best {{ best }}%</small>{% endif %}</div>
+  {% if attempts %}
+    <div class="list">
+      {% for run in attempts %}
+        <div class="panel row exam-attempt">
+          <div><strong>{{ run.started_at|date:"M j, Y H:i" }}</strong><small>{% if run.reason == 'timeout' %}Time expired{% else %}Submitted{% endif %} &middot; {{ run.score }}/{{ run.max_score }} points</small></div>
+          <span class="result-chip {% if run.passed %}pass{% else %}fail{% endif %}">{{ run.pct }}%</span>
+          <a class="text-link" href="{% url 'examcenter-review' run.token %}">Review answers</a>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}<div class="panel empty-state"><p>No submitted attempts for this paper yet.</p></div>{% endif %}
+</section>
+
+{% if others or siblings %}
+<section class="exam-section">
+  <div class="section-heading"><h2>Other papers in {{ category.title }}</h2></div>
+  <div class="sibling-grid">
+    {% for other in others %}
+      <a class="panel sibling" href="{% url 'examcenter-paper' other.slug %}"><strong>{{ other.size }} questions</strong><small>{{ other.title }}</small></a>
+    {% empty %}
+      {% for other in siblings %}
+        <a class="panel sibling" href="{% url 'examcenter-paper' other.slug %}"><strong>{% if other.level_id %}{{ other.level_id }} &middot; {% endif %}{{ other.size }} questions</strong><small>{{ other.title }}</small></a>
+      {% endfor %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

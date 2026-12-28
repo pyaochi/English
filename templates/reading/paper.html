@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/reading.css">
+<div class="read-links"><a href="{% url 'reading' %}?level={{ paper.exam.level_id }}">← {{ paper.exam.level_id }} reading</a>
+  {% if score != None %}<a href="{% url 'reading-paper' paper.slug %}">Try again →</a>{% endif %}
+</div>
+<h1>{{ paper.exam.title }}</h1>
+<p class="intro">{{ paper.genre }} · {{ paper.passage|wordcount }} words · {{ paper.get_length_display }} assessment · {{ items|length }} questions</p>
+{% if score != None %}
+  <div class="notice" role="status"><h2>{{ score }} / {{ items|length }} correct</h2>Compare your answers with the evidence in the passage.</div>
+{% else %}
+  <details class="panel reference read-tip"><summary>Reading strategy · {{ paper.skill }}</summary><p>{{ tip.0 }}</p><p>{{ tip.1 }}</p></details>
+{% endif %}
+{% if attempts %}<div class="read-links"><span>Recent scores</span>
+  {% for id, mark in attempts %}<a href="{% url 'reading-review' paper.slug id %}">{{ mark }}/{{ items|length }} ↗</a>{% endfor %}
+</div>{% endif %}
+{% if error %}<p role="alert" class="notice">{{ error }}</p>{% endif %}
+<div class="read-layout">
+  <article class="panel read-text" id="passage" tabindex="0" aria-label="Reading passage">
+    <div class="read-links"><h2>Passage</h2><a href="#questions">Questions ↓</a></div>
+    {% for letter, text in paragraphs %}<p><b>{{ letter }}</b> {{ text }}</p>{% endfor %}
+  </article>
+  <section class="panel read-questions" id="questions">
+    <h2>{% if score != None %}Answer review{% else %}Questions{% endif %}</h2>
+    {% if score == None %}
+      <details class="read-help"><summary>How to answer</summary>
+        <p>True or False checks facts. Yes or No checks a writer’s or speaker’s views. Choose Not Given only when the text neither confirms nor contradicts the claim.</p>
+        <p>Match a heading to the whole paragraph. For matching information, choose the letter containing the specific detail. Copy written answers from the passage.</p>
+      </details>
+    {% endif %}
+    <form method="post">
+      {% if score == None %}{% csrf_token %}{% endif %}
+      {% for item in items %}
+        <fieldset class="answers">
+          <legend><small>{{ item.position }} · {{ item.label }}</small>{{ item.question.prompt }}</legend>
+          {% if score != None %}
+            <div class="read-feedback">
+              <strong>{% if item.correct %}✓ Correct{% else %}✗ Incorrect{% endif %} · {{ item.response }}</strong>
+              {% if item.typed %}<p><b>Accepted:</b> {{ item.key }}</p>{% endif %}
+              {% if item.judgement or item.typed %}
+                <p>{{ item.question.explanation }}</p>
+              {% endif %}
+              {% if not item.typed %}
+                {% for option in item.options %}
+                  <p class="{% if option.correct %}right{% endif %}"><b>{% if option.correct %}✓{% else %}✗{% endif %} {{ option.text }}</b> — {{ option.match_text }}</p>
+                {% endfor %}
+              {% endif %}
+            </div>
+          {% elif item.typed %}
+            <label for="answer-{{ item.pk }}">Copy up to {{ item.limit }} word{{ item.limit|pluralize }} or a number.</label>
+            <input id="answer-{{ item.pk }}" type="text" required maxlength="150" name="{{ item.pk }}" autocomplete="off" value="{{ item.value }}">
+          {% elif item.question.kind == "match" %}
+            <select required name="{{ item.pk }}" aria-label="Match for question {{ item.position }}">
+              <option value="">Choose {% if item.section == "heading" %}a heading{% else %}a paragraph{% endif %}</option>
+              {% for option in item.options %}<option value="{{ option.pk }}" {% if item.value == option.pk|stringformat:"s" %}selected{% endif %}>{{ option.text }}</option>{% endfor %}
+            </select>
+          {% else %}
+            {% for option in item.options %}
+              <label><input type="radio" required name="{{ item.pk }}" value="{{ option.pk }}" {% if item.value == option.pk|stringformat:"s" %}checked{% endif %}>{{ option.text }}</label>
+            {% endfor %}
+          {% endif %}
+          <a class="return-text" href="#passage">↑ Passage</a>
+        </fieldset>
+      {% endfor %}
+      {% if score == None %}<button class="primary">Check answers</button>
+      {% else %}<a class="primary" href="{% url 'reading-paper' paper.slug %}">Try again</a>{% endif %}
+    </form>
+  </section>
+</div>
+{% endblock %}

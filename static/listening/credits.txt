@@ -1,0 +1,22 @@
+English Mastery listening practice
+
+These original practice scripts were synthesised with Piper, separated
+by pauses and encoded as MP3. No original corpus recording is presented
+as a lesson. The resulting practice audio is available under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+American English: LJ Speech, Keith Ito and Linda Johnson, public domain.
+https://keithito.com/LJ-Speech-Dataset/
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium
+
+Scottish English: Alba speech corpus, Cassia Valentini-Botinhao and
+Junichi Yamagishi, 2019, University of Edinburgh. CC BY 4.0.
+https://hdl.handle.net/10283/3270
+https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alba/medium
+
+Northern English: OpenSLR 83. Copyright 2018, 2019 Google, Inc.
+Demirsahin, Kjartansson, Gutkin and Rivera. CC BY-SA 4.0.
+https://www.openslr.org/83/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/northern_english_male/medium

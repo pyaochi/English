@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block content %}
+{% if active == "settings" %}
+  <section class="panel article">
+    <h1>Settings</h1>
+    <h2>Account</h2>
+    <p>{% if user.is_authenticated %}Signed in as {{ user.username }}{% else %}Guest progress lasts for this browser session until it expires. Create an account to keep it.{% endif %}</p>
+    <div class="actions">{% include "actions.html" %}</div>
+    <a href="/profile/">Edit profile and daily goal</a>
+    <a href="/quests/#hearts">Manage optional hearts</a>
+    <h2>Appearance</h2>
+    <button class="primary theme">Switch light / dark theme</button>
+  </section>
+{% else %}
+  <h1>{% if active == "progress" %}Progress and Achievements{% else %}{{ title }}{% endif %}</h1>
+  <p class="intro">
+    {% if planned %}{{ planned }}
+    {% elif skill %}{{ skill.description }}.
+    {% elif active == "progress" %}{{ overall_count }} of {{ overall_total }} lessons complete · {{ xp }} XP · {{ streak }} day streak
+    {% elif active == "practice" %}Choose a lesson to practice or review.
+    {% elif active == "library" %}Open a topic to read the key idea and example.
+    {% else %}Follow the lessons in course order or choose a topic to review.{% endif %}
+  </p>
+  {% if active == "progress" %}
+    {% if user.is_authenticated %}<a href="/insights/">Learning insights and recommendations →</a>{% endif %}
+    <section class="notice">Today: {{ today_xp }} / {{ goal }} XP. Keep your streak with a new lesson, a first exam pass, a successful daily word challenge or a scheduled recall.</section>
+    {% include "missions.html" %}
+    {% include "skills.html" %}
+    {% include "awards.html" %}
+    <h2 class="section-heading">All lessons</h2>
+  {% endif %}
+  {% if active == "exams" or active == "ielts" %}
+    {% if active == "exams" %}<div class="actions exam-links"><a href="/exam-center/">Open the Examination Center</a><a href="/assessment/placement/">Placement test</a><a href="/path/">Checkpoints and level exams</a></div>{% endif %}
+    <section class="panel block">
+      <h3>Result history</h3>
+      {% for result in history %}
+        <details class="reference">
+          <summary>{{ result.attempt.exam.title }} · {{ result.graded_at|date }} · {{ result.score }}/{{ result.maximum }}</summary>
+          <p>{{ result.attempt.exam.get_kind_display }} · {{ result.feedback|default:"No written feedback." }}</p>
+          {% if result.ielts %}{% include 'bands.html' with assessment=result.ielts %}{% endif %}
+        </details>
+      {% empty %}<p>No graded results yet. Try a practice lesson below.</p>{% endfor %}
+      <div class="actions">
+        {% if history.has_previous %}<a href="{% querystring result=history.previous_page_number %}">Newer</a>{% endif %}
+        {% if history.has_next %}<a href="{% querystring result=history.next_page_number %}">Older</a>{% endif %}
+      </div>
+    </section>
+    <h2 class="section-heading">Practice lessons</h2>
+  {% endif %}
+  {% if active == "tutor" %}
+    <section class="panel article">
+      <h2>Ask an English question</h2>
+      {% if not tutor_enabled %}
+        <p>AI answers are unavailable until the server administrator configures the tutor. Guided lessons are available below.</p>
+      {% elif not user.is_authenticated %}
+        <a href="/login/">Sign in to ask a question</a>
+      {% else %}
+        <form method="post" action="{% url 'ask-tutor' %}">{% csrf_token %}
+          <label for="question">Ask about grammar, vocabulary or usage. Leave out personal information.</label>
+          <textarea id="question" name="question" rows="4" maxlength="1500" required style="width:100%;font:inherit;color:inherit;background:var(--bg)"></textarea>
+          <label><input type="checkbox" required name="consent" value="yes"> Send only this question to OpenAI and save the exchange to my account. Provider retention and charges may apply.</label>
+          <p>Each question starts a new conversation. AI answers can contain errors.</p>
+          <button class="primary">Ask tutor</button>
+        </form>
+      {% endif %}
+    </section>
+  {% endif %}
+  {% if chats %}
+    <h2 class="section-heading">Recent conversations</h2>
+    {% for chat in chats %}
+      <details class="panel reference" style="overflow-wrap:anywhere" {% if forloop.first %}open{% endif %}><summary>{{ chat.title }}</summary>
+        {% for entry in chat.messages.all %}<p><b>{{ entry.get_role_display }}:</b> {{ entry.content }}</p>{% endfor %}
+      </details>
+    {% endfor %}
+    <h2 class="section-heading">Guided practice</h2>
+  {% endif %}
+  {% if active == "library" %}<div class="actions" style="flex-wrap:wrap"><a href="/writing/">Writing center →</a><a href="/speaking/">Speaking center →</a><a href="/listening/">Listening center →</a></div>{% endif %}
+  {% if active == "library" and user.is_authenticated %}
+    <div class="actions" style="flex-wrap:wrap"><a href="/library/">Path lessons</a><a href="/grammar/">Grammar reference</a><a href="/vocabulary/">Vocabulary center</a><a href="/reading/">Reading center</a><a href="?saved=1">My bookmarks</a></div>
+  {% elif active == "library" %}
+    <div class="actions" style="flex-wrap:wrap"><a href="/grammar/">Grammar reference →</a><a href="/vocabulary/">Vocabulary center →</a><a href="/reading/">Reading center →</a></div>
+  {% endif %}
+  <div class="actions"><a href="/workshops/course/">In-depth lessons and skill archives →</a></div>
+  <div class="list">
+    {% for item in collection %}
+        {% if active == "library" %}
+          <details class="panel reference"><summary>{{ item.get_skill_display }} · {{ item.title }}</summary><p>{{ item.concept }}</p><blockquote>{{ item.example }}</blockquote>{% if item.key in locked %}<a href="/path/?level={{ item.unit.module.course.level_id }}#unit-{{ item.unit_id }}">See prerequisites</a>{% else %}<a href="/study/{{ item.key }}/">Practice</a>{% endif %}</details>
+        {% else %}
+          <a class="panel row {{ item.skill }}" href="{% if item.key in locked %}/path/?level={{ item.unit.module.course.level_id }}#unit-{{ item.unit_id }}{% else %}/study/{{ item.key }}/{% endif %}">
+            <div class="tile">{% include 'icon.html' with icon=item.icon %}</div>
+            <div><small>{{ item.unit.module.course.level_id }} · {{ item.get_skill_display }}</small><h3>{{ item.title }}</h3></div>
+            <strong>{% if item.key in done %}✓ Review{% elif item.key in locked %}Locked{% else %}Start{% endif %}</strong>{% include 'icon.html' with icon='chevron-right' %}
+          </a>
+        {% endif %}
+    {% empty %}
+      <p>{% if saved %}Bookmark a lesson from its study page to see it here.{% else %}No published lessons yet.{% endif %}</p>
+    {% endfor %}
+    {% if collection.has_other_pages %}
+      <div class="actions">
+        {% if collection.has_previous %}<a href="{% querystring page=collection.previous_page_number %}">Previous</a>{% endif %}
+        {{ collection.number }} / {{ collection.paginator.num_pages }}
+        {% if collection.has_next %}<a href="{% querystring page=collection.next_page_number %}">Next</a>{% endif %}
+      </div>
+    {% endif %}
+  </div>
+{% endif %}
+{% endblock %}

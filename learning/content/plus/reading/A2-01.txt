@@ -1,0 +1,10 @@
+seed-share|Community news|A library for seeds|Sequence and purpose
+Follow borrowing instructions and distinguish a request from a rule.
+Read a notice for people who want to grow vegetables.
+At Mill Lane Library you can now borrow seeds as well as books. Choose up to three small packets and write the names of the plants in our green book. You can plant the seeds at home. At the end of summer, please save some seeds from your best plants and bring them back in a paper envelope. Other readers can grow them next year. If nothing grows, don’t worry. You can still use the service again. On Tuesdays a gardener visits from two to four to answer questions.
+up to: no more than\npacket: a small bag or container\nenvelope: a flat paper cover
+Choose the best answer for a new visitor.
+What is the most a visitor can take at once?|Three packets~Two packets~Four packets|up to three small packets|Up to includes three and any smaller number.
+What should visitors record in the green book?|Plant names~Their addresses~The date of each visit|write the names of the plants|The instructions specify plants. They do not request personal details.
+Why does the library ask for seeds back?|To share with future visitors~To sell them to a gardener~To count the packets in summer|Other readers can grow them next year.|Seeds from one reader’s plants become the next reader’s starting point.
+Can someone borrow again if their plants fail?|Yes~Only after paying~Only on a Tuesday|If nothing grows, don’t worry. You can still use the service again.|Returning seeds is a request. A failed crop does not end access.

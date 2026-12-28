@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 260">
+ <defs>
+  <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#70f0d6"/><stop offset="1" stop-color="#20c8bb"/></linearGradient>
+  <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eceeff"/></linearGradient>
+  <path id="star" d="M0-15Q2-2 14 0 2 2 0 15-2 2-14 0-2-2 0-15" fill="#ffe46a"/>
+ </defs>
+ <ellipse cx="216" cy="227" rx="129" ry="12" fill="#48229b" opacity=".32"/>
+ <circle cx="209" cy="130" r="125" fill="#fff" opacity=".07"/>
+ <g transform="translate(60 82) rotate(-19)">
+  <rect width="130" height="151" rx="17" fill="#40279d" opacity=".35" y="7"/>
+  <rect width="130" height="151" rx="17" fill="#ffb442"/>
+  <rect width="130" height="143" rx="17" fill="#ffdb6b"/>
+  <path d="M22 40H94M22 58H101M22 76H97M22 94H85" stroke="#fff3c4" stroke-width="8" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(218 33) rotate(18)">
+  <rect width="143" height="164" rx="17" y="8" fill="#129baf"/>
+  <rect width="143" height="164" rx="17" fill="url(#mint)"/>
+  <path d="M25 84H115M25 104H95M25 124H105" stroke="#adffee" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="103" cy="39" r="24" fill="#fff"/>
+  <path d="m92 39 8 8 14-17" fill="none" stroke="#18b49e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <g transform="translate(131 51) rotate(5)">
+  <rect width="157" height="165" rx="18" y="9" fill="#a5aef6"/>
+  <rect width="157" height="165" rx="18" y="5" fill="#d5dcff"/>
+  <rect width="157" height="165" rx="18" fill="url(#paper)"/>
+  <text x="78" y="97" fill="#6441d7" text-anchor="middle" font-size="72" font-family="Georgia,serif" font-weight="bold">Aa</text>
+  <path d="M36 122H121M53 138H104" stroke="#c3befa" stroke-width="7" stroke-linecap="round"/>
+ </g>
+ <use href="#star" x="65" y="47"/><use href="#star" x="358" y="165"/><use href="#star" transform="translate(309 27) scale(.6)"/>
+ <path d="M31 146h14m-7-7v14m320-70h16m-8-8v16" stroke="white" stroke-width="3" stroke-linecap="round"/>
+ <g fill="white" opacity=".65"><circle cx="87" cy="220" r="4"/><circle cx="166" cy="25" r="3"/><circle cx="331" cy="209" r="4"/></g>
+</svg>

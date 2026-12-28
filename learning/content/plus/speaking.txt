@@ -1,0 +1,63 @@
+A1|lip-sounds|101|repeat|A van or a fan?
+For /f/ and /v/, rest your top teeth lightly on your lower lip. Let air out. For /v/, add a buzz in your throat.
+Put a finger on your throat. Hold each sound for a moment, then say the whole word. Compare the first sounds on your own recording. Transcript matches alone cannot check the buzz.
+fan~Air without a buzz|van~Add voice|very fine~Change from voiced to unvoiced
+Repeat the word with the quiet beginning.|fan|Keep air moving. Avoid closing both lips as you would for p.
+Now repeat the word for a vehicle.|van|Feel the buzz before the vowel starts.
+Say both words clearly in a short line.|The fan is in the van.|Slow down at fan and van. Keep the vowel the same.
+
+A2|returns|102|talk|Returning a lamp
+Explain a fault at a shop. Begin with the item and the problem, then say when you bought it. Use could for a polite request.
+You bought a lamp yesterday. It switches off after a minute. Ask for a replacement and agree on a collection time.
+It keeps switching off.~Describe the fault|Could I exchange it?~Ask politely|Would Friday be possible?~Suggest a day
+Hello. What seems to be the problem?|I bought this lamp yesterday. It switches off after a minute.|Use bought for the purchase and the present simple for the repeated fault.
+Do you have your receipt, and would you like your money back?|Yes, here it is. Could I have another lamp instead?|Answer both parts. Instead signals a different choice.
+We can order one for Friday. When can you collect it?|I can come after four on Friday. What time do you close?|Give a time and ask a question to check the arrangement.
+
+B1|volunteer|103|talk|An interview at a food bank
+Use one real or imagined experience to support a claim about a skill. Explain your own contribution and connect it to the work on offer.
+You are applying for a Saturday volunteer shift. Prepare one example of organising something and one question about training.
+I helped to organise a sale.~Give context|My part was to check the list.~Identify your role|How does training work?~Ask a follow-up
+What interests you about helping here on Saturdays?|I work during the week, but I have Saturdays free. I would like to help people in my neighbourhood.|Connect your availability to a reason for choosing this role.
+Tell me about a time you had to organise supplies.|At our school fair, I counted the drinks and made a list. We noticed a shortage early and bought more before the gates opened.|Finish with the result of your action.
+If someone asked for an item you could not find, what would you do?|I would check with the shift leader and offer an alternative if possible. Do new volunteers learn where everything is kept?|Use would for the imagined situation. End with a practical training question.
+
+B2|quiet-zone|104|talk|Chairing a library discussion
+Summarise competing positions in terms both speakers could accept. Ask a neutral question before proposing a time-limited compromise.
+Group study is disturbing readers. Chair a short meeting between students and staff. Separate the need to talk from the question of where to do it.
+Let me check that I have this right.~Clarify|Could we hear from the evening staff?~Invite another perspective|Shall we try it for a fortnight?~Propose a trial
+We need to rehearse our presentations, and the library is the only place open after six. How would you summarise our concern?|You need somewhere to practise aloud after classes, and the opening hours leave you with very few options. Is that fair?|Reflect the constraint without endorsing a particular solution.
+The librarian says that complaints have doubled. What would you ask before making a decision?|When and where do most complaints arise? If they cluster around one table, moving it might help.|Ask for information that could change your recommendation.
+We have one small room free after seven. Can you propose a trial and a way to judge it?|For two weeks, groups could book that room after seven. Let’s compare complaint numbers and ask groups whether they could get a slot.|Include a measure for each side of the dispute.
+
+C1|grant-pitch|105|talk|Presenting a pilot to a funding panel
+Give a concise proposal, anticipate an objection and distinguish a promising result from a reliable forecast. Signal the limits of the data before an audience has to ask.
+Your mentoring pilot involved twenty volunteers. Sixteen attended every session. Pitch a second phase without implying that attendance demonstrates improved attainment.
+Our immediate request is modest.~State scope|Attendance tells us about uptake.~Define the measure|We would reconsider if…~Set a stopping rule
+You have thirty seconds. What did the pilot establish, and what are you asking us to fund?|Sixteen of twenty volunteers attended every session. That suggests we can sustain interest among volunteers. We are seeking funding to test whether this translates into better reading outcomes.|State the denominator and narrow the claim to the group actually observed.
+Isn’t your sample biased towards people who already enjoy reading?|That is a serious possibility. We would recruit through several classes and record initial reading habits so we could compare participation across groups.|Acknowledge the mechanism of bias and describe a practical response.
+What evidence would persuade you to abandon the scheme?|If reading gains were no greater than in a comparable group receiving ordinary support, I would pause expansion and examine whether the mentoring time could be used more effectively.|Give a decision rule that relates to the educational objective.
+
+C2|radio-correction|106|talk|Correcting a loaded question on air
+Resist a disputed premise without sounding evasive. Identify the inference you contest, concede the verifiable part and offer a formulation a listener could repeat accurately.
+You represent a museum that has temporarily removed a disputed label pending translation checks. Respond to a sceptical interviewer. Keep each reply under forty seconds.
+That question assumes a motive.~Identify the premise|The chronology matters here.~Reframe precisely|Let me be more exact.~Repair your own wording
+When did the museum decide that visitors could no longer be trusted with uncomfortable facts?|We did remove the label on Tuesday. The question assumes that we did so to shield visitors from its contents. What we are checking is whether the translation actually supports the claim printed there.|Give the date before challenging the attribution of motive.
+So you admit that the original account was false?|I would distinguish an unresolved translation from a demonstrated error. Two readings remain possible, and we have asked independent translators to explain what turns on the difference.|Avoid replacing the interviewer’s certainty with an equally unsupported denial.
+What can you promise listeners who suspect the label will quietly disappear?|By Friday we will publish the original text and both proposed readings. I cannot promise agreement by then, but visitors will be able to see exactly where the disagreement lies.|Make a verifiable commitment and delimit what remains outside your control.
+
+B1|lost-direction|107|talk|Helping a visitor who missed a turn
+Use short groups of words to give directions, check a landmark and repair a misunderstanding.
+A visitor is at the fountain. The bookshop is across the square beside the post office. The bus stop is behind the bookshop. Guide the visitor without pointing.
+Can you see the fountain?~Check the starting point|Across the square~Stress the direction|Behind it, not beside it~Correct one detail
+I can see a fountain and a café. Am I in the right place?|Yes, you are. Stay by the fountain and look across the square. Can you see the post office on the other side?|Pause after confirming the starting point. Give the listener a moment to look.
+I see the post office. Is the bus stop next to it?|The bookshop is next to the post office. The bus stop is behind the bookshop. Walk round the side of the shop.|Stress bookshop in the first sentence and behind in the second to separate the two locations.
+I think I understand. Can you give me the whole route once more?|Cross the square towards the post office. Find the bookshop beside it, then walk round the bookshop to the bus stop at the back.|Use a small pause between each action and finish with the destination.
+
+B2|shared-desk|108|talk|Negotiating shared office hours
+Respond to a competing need and make a conditional offer. Use contrastive stress to distinguish the days and times of a booking.
+You need a private room for interviews on Tuesday morning and Thursday afternoon. A colleague needs the same room on Tuesday from eleven. Your last Tuesday interview could move online.
+I can move the last interview.~Offer flexibility|Only if we finish by eleven.~State a condition|Let me read that back.~Confirm the agreement
+Could I take the room for the whole of Tuesday morning?|I have two interviews that need to be private. Could you tell me what time your meeting actually starts? I may be able to move the last interview online.|Explain the constraint in one sentence and invite a precise answer before making a promise.
+We need to set up at eleven. Would that work if we left Thursday free?|Yes, provided I can use the room until ten fifty on Tuesday. That gives me time for the first two interviews and leaves you ten minutes before setup.|Put the strongest stress on fifty. State the handover time separately from the start of setup.
+So I have Tuesday afternoon and you have Thursday morning. Is that right?|Almost. You can have the room from eleven on Tuesday, and I need Thursday afternoon. Shall I update the calendar now so we both have the same times?|Use a gentle opening, then stress eleven and afternoon to repair both errors.

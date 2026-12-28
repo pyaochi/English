@@ -1,0 +1,6 @@
+<fieldset class="answers">
+  <legend>{% if question.prompt == "___" %}Choose the correctly written sentence.{% else %}{{ question.prompt }}{% endif %}</legend>
+  {% for answer in question.options %}
+    <label><input required type="radio" name="{{ name }}" value="{{ answer.pk }}">{{ answer.text }}</label>
+  {% endfor %}
+</fieldset>

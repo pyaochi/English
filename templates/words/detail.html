@@ -1,0 +1,37 @@
+{% extends "words/base.html" %}
+{% block words %}
+<article class="panel article guide-body word-detail">
+  <a href="/vocabulary/">← Vocabulary center</a>
+  <div>
+    <small>{{ word.level }} · {{ word.part_of_speech }}</small>
+    <h1>{{ word.term }}</h1>
+    <div class="sound-row"><span>/{{ word.ipa }}/ · {{ word.pronunciation }}</span>
+      <button data-say="{{ word.term }}">{% include "icon.html" with icon="volume-2" %} Listen</button>
+    </div>
+    <p>{{ word.definition }}</p>
+  </div>
+  <form method="post" class="study-modes">{% csrf_token %}
+    <button name="action" value="saved" aria-pressed="{{ state.saved|yesno:'true,false' }}">{% if state.saved %}✓ In notebook{% else %}+ Notebook{% endif %}</button>
+    <button name="action" value="favorite" aria-pressed="{{ state.favorite|yesno:'true,false' }}">{% if state.favorite %}★ Favorited{% else %}☆ Favorite{% endif %}</button>
+    <button name="action" value="difficult" aria-pressed="{{ state.difficult|yesno:'true,false' }}">{% if state.difficult %}✓ Difficult{% else %}Mark difficult{% endif %}</button>
+  </form>
+  <section><h2>Examples</h2><ul><li>{{ word.example }}</li><li>{{ word.second_example }}</li></ul></section>
+  <div class="word-pair">
+    <div><b>Synonyms</b><p>{{ word.synonyms }}</p></div>
+    <div><b>Antonyms &amp; contrasts</b><p>{{ word.antonyms }}</p></div>
+  </div>
+  <section><h2>Usage</h2><p>{{ word.usage }}</p></section>
+  {% if word.related_forms %}<p><b>Related forms:</b> {{ word.related_forms }}</p>{% endif %}
+  {% if word.collocations %}<p><b>Common combinations:</b> {{ word.collocations }}</p>{% endif %}
+  {% if word.mistake %}<p><b>Watch out:</b> {{ word.mistake }}</p>{% endif %}
+  {% if state.attempts %}<p>Practice since tracking began: {{ state.attempts }} attempts · {{ state.mistakes }} missed. Forgotten at {{ state.lapses }} of {{ state.delayed_reviews }} scheduled reviews.</p>{% endif %}
+  <div class="filters">{% for group in word.collections.all %}<a href="/vocabulary/?collection={{ group.slug }}">{{ group.name }}</a>{% endfor %}</div>
+  <form method="post" class="notes">{% csrf_token %}
+    <label for="note">My vocabulary notebook</label>
+    <textarea id="note" name="note" rows="4" maxlength="3000" placeholder="Write your own sentence or a memory tip…">{{ state.note }}</textarea>
+    <div class="actions"><button name="action" value="note">Save note</button><a href="/vocabulary/?list=saved">Open notebook</a></div>
+  </form>
+  {% if state.due %}<p>Next review: {{ state.due|date }} · Stage {{ state.stage }}</p>{% endif %}
+  {% if not user.is_authenticated %}<small>Create an account to keep these words across devices.</small>{% endif %}
+</article>
+{% endblock %}

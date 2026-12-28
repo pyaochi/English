@@ -1,0 +1,40 @@
+.grammar-cover h1{margin:14px 0 8px}
+.grammar-cover .meter{margin-bottom:0}
+.grammar-cover:after{width:38%;right:2%}
+.finder,.filters{display:flex;gap:10px;flex-wrap:wrap}
+.finder{margin:24px 0 16px}
+.finder input,.finder select,.filters a{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--edge);padding:12px 15px;border-radius:12px;min-width:0}
+.finder input{flex:1 1 220px}
+.filters a{padding:6px 15px;font-size:13px;font-weight:700;border-radius:20px}
+.filters a:hover,.filters [aria-current]{color:var(--brand);border-color:var(--brand);background:var(--tint)}
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.guide-card{display:block;padding:20px;overflow-wrap:anywhere}
+.guide-card:hover{border-color:var(--color);transform:translateY(-2px)}
+.guide-card small{font-size:12px;font-weight:650;margin-right:auto}
+.guide-card .tag{font-weight:800;background:var(--soft);color:#202b4d;font-size:13px;padding:6px 10px;border-radius:9px}
+.guide-card svg{color:var(--color);width:18px}
+.guide-card h3{margin:16px 0 8px}
+.guide-card p{color:var(--muted);font-size:14px;line-height:1.6}
+.guide-body{max-width:850px}
+.guide-body h1{margin-top:8px}
+.guide-body h2{margin-bottom:12px}
+.guide-body .actions{flex-wrap:wrap}
+.guide-body .row>svg{margin-left:auto}
+.guide-body li{margin:9px 0}
+.comparison{display:grid;gap:5px;border-left:3px solid var(--edge);padding-left:16px;margin:18px 0}
+.comparison s{color:#bb3751}
+.comparison b{color:#007b58}
+.dark .comparison s{color:#ff9bad}
+.dark .comparison b{color:#63e9c0}
+.comparison p{font-size:15px;margin:0}
+@media(max-width:1150px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .guide-grid{grid-template-columns:1fr}
+  .grammar-cover h1{max-width:70%;font-size:23px}
+  .grammar-cover:after{top:0;bottom:auto;width:34%;height:65%}
+  .grammar-cover p{max-width:100%;font-size:14px}
+  .finder input{flex-basis:100%}
+  .finder select{flex:1}
+  .filters{gap:6px}
+  .filters a{padding:6px 10px}
+}

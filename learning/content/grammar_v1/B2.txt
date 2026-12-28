@@ -1,0 +1,175 @@
+#past-perfect|Tenses|Past perfect simple
+Make the earlier of two past events explicit.
+Had plus the past participle looks back from a past reference point.
+The past perfect locates a situation before another past moment. The later event is often in the simple past. When before or after already makes the sequence obvious, two simple past forms may suffice.\nUse the perfect to clarify a flashback, a prior state or the cause of a past outcome. Do not use it simply because an event happened a long time ago.
+When we arrived, the train had left.|She recognized the song she had heard in Rome.|I had never flown before that trip.
+Describe a missed connection. Explain what had already happened when you reached the platform.
+By noon the team had [finished/finish] the inspection.|Had requires a past participle.
+Before that day I had never [driven/drove] alone.|Driven is the participle, drove the simple past.
+I realized I [had lost/have lost] my ticket the previous day.|Losing precedes a past realization.
+“He had left when I called” places his departure [before my call/after my call].|Had left looks back from the call.
+Had she [seen/saw] him before?|Seen follows had.
+They [had/have] already eaten by the time we arrived.|A past reference point calls for past perfect here.
+The storm had [begun/began] before dawn.|Begin has the participle begun.
+I couldn’t enter because I [had forgotten/have forgotten] my key at home.|The earlier omission explains the past result.
+“I’d finished” means [I had finished/I would finished].|A past participle follows contracted had.
+We had [not heard/not hear] the news.|Not follows had, then the participle.
+By then the lake had [frozen/froze].|Frozen is the participle.
+What [had they/they had] decided by that point?|A direct question inverts had and the subject.
+The earlier event in “I wore the coat I had bought” is [buying/wearing].|The perfect marks the earlier purchase.
+She had [been/being] a teacher before moving.|The participle of be is been.
+By the time I woke, the sun had [risen/rose].|Risen is the past participle of rise.
+
+#past-perfect-continuous|Tenses|Past perfect continuous
+Explain duration or a visible past result using had been plus ing.
+Look back from a past moment at an earlier activity that continued for some time.
+Had been working can describe an action still in progress at the reference time or one that had just ended. For introduces a duration; since introduces a starting point. A past result often supplies the reference time.\nChoose the past perfect simple for completed quantities or states. Compare “She had cleaned six rooms” with “She had been cleaning for hours.”
+His clothes were wet because he had been cycling.|We had been waiting for ages when help arrived.|Had you been studying long?
+Explain a delay to a manager. State how long the team had been working and what it had completed.
+He had been [running/run] for an hour when he stopped.|The progressive uses the ing form.
+We had [known/been knowing] her for years when she moved.|Know normally expresses a state.
+By dusk they had been hiking [for/since] six hours.|Six hours measures duration.
+She had been teaching [since/for] September.|September identifies the start.
+How long [had you/you had] been driving when it snowed?|Direct questions invert had.
+My eyes hurt because I [had been reading/have been reading] all night before the exam.|The reference point is past.
+“He’d been working” expands to [he had/he would].|Been follows perfect had.
+They had been [planning/planned] the event for weeks.|Planning expresses an active ongoing process.
+“She had been painting” [does not guarantee completion/proves completion].|The progressive focuses on the activity.
+To emphasize a finished total: I [had written/had been writing] exactly ten completed pages by noon.|The simple perfect counts completed products.
+The ground was wet. It had [been raining/being rain].|Had takes been before the ing form.
+We [hadn’t/hasn’t] been waiting long when they came.|All subjects use had for the past perfect.
+By then I had been [living/lived] abroad for a year.|Been living describes ongoing residence.
+The form in “had been sleeping” is [past perfect continuous/present perfect continuous].|Had marks a past perfect, and been sleeping adds progressive aspect.
+Before joining the team, she [had been practising/has been practising] alone for a year.|The year of practice precedes a past event.
+
+#future-continuous|Tenses|Future continuous
+Describe an activity in progress at a future reference time.
+Will be plus an ing form takes the listener inside a future activity.
+The future continuous can describe an anticipated routine or an action spanning a future moment. An exact time helps establish the viewpoint. A question with will you be can ask about existing plans without directly asking for a favour.\nCompare “I’ll call at five”, a decision or promise, with “I’ll be talking to Jo at five”, an expected activity. Neither guarantees completion by five.
+This time tomorrow, we’ll be flying over Spain.|Will you be using the printer later?|I won’t be working tonight.
+Arrange a call across time zones. Explain when you will be travelling and ask when the other person will be working.
+At nine I’ll be [driving/drive] to work.|The progressive requires an ing form after be.
+Will you [be using/using] the car later?|Will needs be before the progressive participle.
+They [will be/will are] waiting outside.|After will, be stays in its base form.
+I won’t [be staying/be stay] long.|Negation does not remove the ing ending.
+At noon tomorrow she will be [giving/gave] a talk.|Giving shows the action in progress.
+“We’ll be eating at seven” [describes an activity at seven/guarantees dinner ends by seven].|The viewpoint is inside the activity.
+What [will you/you will] be doing at eight?|Will precedes the subject in this question.
+He’ll be [travelling/travelled] all day.|Use an active participle for ongoing travel.
+“Will you be joining us?” asks about [expected plans/a past event].|The future progressive enquires about arrangements.
+They will [be playing/been playing] when we arrive.|Use be after will without have.
+I’ll be working while she [sleeps/will sleeps].|A present form expresses future time in this clause.
+“She’ll” means [she will/she had].|The contraction ’ll stands for will.
+At this time next week we [will be moving/were moving].|Next week sets a future viewpoint.
+The future continuous contains [will + be + ing/will + had + participle].|Will combines with progressive be.
+Tomorrow at dawn the crew [will be filming/will filming] outdoors.|Will needs be to form the progressive.
+
+#future-perfect|Tenses|Future perfect simple
+Express completion by a future deadline with will have plus a participle.
+Imagine looking back from a future point at something already finished.
+Use will have plus a past participle for every subject. By means no later than a reference point. In a by the time clause with future meaning, normally use a present form.\nA state or total duration can also be measured up to a future date. Compare “At six I’ll be writing” with “By six I’ll have written the report.”
+By Friday, we’ll have delivered every order.|Will you have finished by noon?|In July I’ll have known her for a decade.
+Set three project deadlines and tell a client what will have been achieved by each date.
+By May she will [have/has] graduated.|Will requires base have even after she.
+They will have [written/wrote] the report by then.|Written is the past participle.
+By the time you [arrive/will arrive], I’ll have left.|Use present simple in the time clause.
+We’ll have finished [by/until] noon.|By sets a deadline for completion.
+He will have [taken/took] the test.|Taken follows have.
+[Will you/You will] have eaten by six? Use neutral question order.|Invert will with the subject.
+“By Friday” means [no later than Friday/only after Friday].|By gives the latest point.
+The plane will have [landed/landing] by this time tomorrow.|Landed is the required participle.
+We won’t have [seen/saw] it before then.|Seen follows have.
+“I’ll have read three books by June” stresses [a completed total/an action interrupted in June].|The perfect counts completed books.
+She will have [been/being] here a year by July.|Been is the participle of be.
+By next week the trees will have [grown/grew].|Grown is the participle.
+“I’ll have left” is [future perfect/past perfect].|Will have precedes the participle.
+By then the train will [have gone/has went].|Use base have and the participle gone.
+By the end of this month I’ll have [saved/save] enough.|The perfect construction requires the participle saved.
+
+#future-perfect-continuous|Tenses|Future perfect continuous
+Measure the duration of an activity up to a future point.
+Use will have been plus ing to say how long something will have been happening.
+This form combines a future viewpoint, a look back over an interval and a focus on ongoing activity. Include a duration and a future reference point when possible. The activity may continue beyond that point.\nFor a completed quantity choose future perfect simple. With state verbs such as know, prefer “will have known”. In everyday speech a simpler expression may communicate the same time span.
+By June I’ll have been training for six months.|At noon they’ll have been travelling for twelve hours.|How long will you have been working here by then?
+Plan a marathon training update. State how long you will have been preparing by race day.
+By May we will have been [working/work] here for a year.|The progressive ends in an ing form.
+She will [have been/has been] studying for hours by then.|Will takes base have.
+By July I’ll have been teaching [for/since] ten years.|Ten years is a duration.
+By midnight we’ll have been driving [since/for] dawn.|Dawn gives a starting point.
+By then he will have [been waiting/being waiting] for hours.|Been is the participle after have.
+How long [will they/they will] have been practising by Friday?|Will precedes the subject.
+By June I will have [known/been knowing] Ali for six years.|Know normally takes simple aspect.
+To emphasize duration choose [will have been running for hours/will have finished three races].|The continuous emphasizes time spent.
+By then she won’t [have been/has been] living there long.|Won’t takes the base infinitive have.
+“By May I’ll have been studying for a year” [allows further study/requires study to stop in May].|The reference point does not force an endpoint.
+This time tomorrow we will have been [sailing/sailed] for a week.|Sailing names the ongoing activity.
+By noon I’ll have been [writing/written] for two hours.|The final progressive element is writing.
+“Will have been waiting” looks back from [a future point/a past point].|Will sets the future viewpoint here.
+The auxiliary sequence is [will have been/will been have].|Modal, perfect and progressive auxiliaries occur in this order.
+By next April I will have been [studying/study] here for three years.|The activity extends over the specified three-year period.
+
+#reported-speech|Voice and speech|Direct and indirect speech
+Report statements, requests and questions while adjusting viewpoint.
+Direct speech quotes the words. Indirect speech reports their meaning from a new perspective.
+After a past reporting verb, backshift is common: present becomes past, past may become past perfect, and will becomes would. If a statement remains true, backshift can be optional. Adjust pronouns, place and time expressions to the reporting situation.\nSay can introduce a clause directly; tell usually takes a recipient. Report yes-or-no questions with if or whether and use statement order. Report commands with an object plus a to-infinitive.
+“I’m tired,” Leo said. Leo said he was tired.|She asked whether I knew the way.|They told us not to wait.
+Relay a colleague’s voicemail the next day. Report one question and one request, changing today to the previous day where needed.
+She told [me that/that] the train was late.|Tell in this speech pattern requires a recipient.
+He asked where [I lived/did I live].|Indirect questions use statement order.
+He [said/told] that he was ready.|Say can introduce a clause without an object.
+She asked [whether/that] I could swim.|Whether introduces a reported yes-or-no question.
+“Sit down.” He told me [to sit/sit] down.|Tell plus object takes a to-infinitive.
+“Don’t go.” She asked us [not to go/to don’t go].|Negate the infinitive with not.
+Backshift “I will help”: Jo said she [would help/will helped].|Will normally shifts to would.
+Backshift “I can swim”: He said he [could swim/could swam].|Can shifts to could plus base verb.
+“Where are you?” Ana asked me where [I was/was I].|Use statement order after where.
+In a later report, yesterday can become [the day before/the day after].|Yesterday points backwards from the original speech.
+He said [to me/me] that it was late.|Say introduces a recipient with to.
+An exact quotation normally uses [quotation marks/only parentheses].|Quotation marks identify direct speech.
+“I’m leaving,” said Kim. Kim said [she was leaving/I am left]. Kim uses she.|Change the pronoun to match Kim and backshift the progressive.
+If a reported fact is still true, backshift [can be optional/is always forbidden].|The reporter may retain the present or backshift.
+“Have you paid?” Jo asked me [if I had paid/had I paid].|A reported yes-or-no question takes if or whether and statement order.
+
+#gerunds|Verb patterns|Gerunds and infinitives
+Choose an ing clause, a to-infinitive or a bare infinitive after another expression.
+The first verb or preposition often determines the form of the next verb.
+Traditional grammar calls an ing form used in a noun-like role a gerund. Enjoy, avoid and suggest take ing complements. Decide, hope and plan normally take a to-infinitive. Modal auxiliaries and active make or let take a bare infinitive.\nAfter a preposition, including to in look forward to, use an ing form. Some verbs change meaning: stop smoking means quit; stop to smoke explains why another activity stopped. Remember doing recalls the past; remember to do concerns a duty.
+Swimming helps me relax.|We decided to leave.|I remember locking the gate.
+Write a habit plan with one activity you enjoy, one you want to stop and one duty you must remember.
+I enjoy [reading/to read] on trains.|Enjoy normally takes an ing complement.
+We look forward to [meeting/meet] you.|To here is a preposition.
+She decided [to leave/leaving] early.|Decide takes a to-infinitive.
+Avoid [touching/to touch] the glass.|Avoid takes an ing form.
+Let him [speak/to speak].|Active let takes a bare infinitive.
+They made us [wait/to wait].|Active make plus an object takes a bare infinitive.
+I hope [to visit/visiting] soon.|Hope takes a to-infinitive here.
+Thanks for [helping/help] us.|After for, the verb takes ing.
+He stopped [smoking/to smoke] permanently for his health.|Stop plus ing means cease the activity.
+She paused her walk [to answer/answering to] the phone.|The infinitive expresses purpose.
+Remember [to pay/paying] tomorrow’s bill before it’s due.|An outstanding duty takes a to-infinitive.
+I remember [seeing/to see] the eclipse as a child.|An actual memory takes ing.
+We considered [moving/to move] abroad.|Consider takes an ing complement.
+You must [listen/to listen].|A core modal takes a bare infinitive.
+They suggested [taking/to take] the train.|Suggest takes an ing complement rather than a direct to-infinitive.
+
+#relative-clauses|Sentences|Defining and non-defining relative clauses
+Identify a noun or add supplementary information with a relative clause.
+A defining clause narrows the reference. A non-defining clause adds information about an already identified noun.
+Use who for people, which for things and whose for possession. That can introduce many defining relatives. A defining object relative can omit the pronoun, but a subject relative normally cannot.\nSet supplementary relatives off with commas. Do not use that or omit the relative pronoun in these clauses in standard English. Which can also refer to an entire preceding situation.
+The keys I lost were found.|My sister, who lives in York, is visiting.|He missed the bus, which annoyed him.
+Introduce two colleagues with similar names. Identify one by their role, then add a separate detail with commas.
+My only brother, [who/that] works abroad, is visiting.|Supplementary relatives normally exclude that.
+The woman [whose/who’s] car broke down called.|Whose marks possession; who’s contracts who is or who has.
+The book [that/what] I borrowed was short.|That can refer to an explicit noun antecedent.
+The students [who/whose] passed received certificates.|Who is the subject of passed.
+“The film I saw” omits [an object relative/a subject relative].|I is the subject; the film is the object.
+The device, [which/that] is new, failed.|Use which in this supplementary relative.
+“People who smoke” refers to [a subset of people/every person].|The clause restricts the group.
+The town [where/whose] I grew up is small.|Where expresses location.
+The person to [whom/that] I wrote replied.|A fronted preposition can take formal whom.
+The car [that broke down/broke down yesterday it] was red.|The relative subject cannot simply disappear.
+She won, [which/who] surprised us.|Which refers to the whole outcome.
+“My father, who is retired, travels” gives [extra information/a choice between fathers].|Commas mark a supplementary clause.
+The artist [whose/which] work sold is here.|The work belongs to the artist.
+“The pen that I bought” can become [the pen I bought/the pen bought I].|Remove the object relative without reversing subject and verb.
+The year [when/whose] we met was unusually wet.|When introduces a relative clause about time.

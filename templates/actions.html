@@ -1,0 +1,6 @@
+{% if user.is_authenticated %}
+  <form method="post" action="/logout/">{% csrf_token %}<button>Sign out</button></form>
+{% else %}
+  <a href="/register/">Create account</a>
+  <a href="/login/">Sign in</a>
+{% endif %}

@@ -1,0 +1,10 @@
+keys|Workplace handovers|Closing the community centre|Order and exceptions
+Identify the order of jobs and the exception to a normal closing routine.
+Listen to a colleague explaining what to do at the end of a shift.
+Thanks for covering my shift tonight. Most people leave the building at eight, but the choir has permission to stay an extra half hour. While they’re singing, you can put the chairs away in the small hall. Leave the chairs in the main hall alone. A training group needs them first thing tomorrow. When the choir has gone, check the back door before you turn off the lights. I usually put the keys in the office drawer. Tonight, though, the manager is collecting them from you at the front entrance. If she’s late, call her rather than leaving the keys outside.
+cover a shift: work in someone else’s place\nchoir: a group of singers\nfirst thing: early at the start of the day
+Choose the plan for tonight. Some usual arrangements have changed.
+When is the choir expected to finish?|Half past eight~Eight o’clock~Half past seven|at eight, but the choir has permission to stay an extra half hour|Add thirty minutes to the ordinary departure time.
+Why should the main hall chairs stay in place?|Another group will use them in the morning.~They are broken.~The small hall has no space.|A training group needs them first thing tomorrow.|The next users need those chairs early. Only the small hall needs clearing.
+What should happen immediately before the lights go off?|Check the back door.~Meet the manager outside.~Move the main hall chairs.|check the back door before you turn off the lights|Before identifies the required order of the two closing tasks.
+What should the listener do if the manager has not arrived?|Phone her.~Leave the keys outside.~Put the keys in the usual drawer.|If she’s late, call her rather than leaving the keys outside.|The speaker gives a special arrangement for tonight which replaces the normal drawer routine.

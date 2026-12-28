@@ -1,0 +1,91 @@
+{% extends "mock/base.html" %}
+{% block mock %}
+<script defer src="/static/mock.js"></script>
+<noscript>Enable JavaScript for timed playback, autosave and the interview.</noscript>
+{% if run.mode == "full" %}
+<div class="m-steps">{% for key,time in durations.items %}<span {% if key == stage %}aria-current="step"{% endif %}>{% if key in run.results %}✓ {% endif %}{{ key|title }}</span>{% endfor %}</div>
+{% endif %}
+{% if not run.started %}
+<section class="panel m-box m-intro">
+  <small>Form 01 · {{ test }} · {{ minutes }} minutes</small>
+  <h1>{{ stage|title }} instructions</h1>
+  {% if stage == "listening" %}
+  <p>Use headphones. Check your volume before starting. The four recordings play once in sequence, with time to preview and check questions. The last two minutes are for checking answers.</p>
+  <audio controls preload="metadata" src="/static/listening/day.mp3" aria-label="Volume check"></audio>
+  <p>Answer all 40 questions directly on screen. Choose one option or use no more than two words and/or a number. Do not repeat units already printed. Select Enable audio immediately if prompted. The clock continues during interruptions.</p>
+  {% elif stage == "reading" %}
+  <p>Read three sections and answer all 40 questions. Use only the information in the text. For gaps and short answers use no more than two words and/or a number from the text.</p>
+  <p>True/False concerns factual information. Yes/No concerns the writer’s views. Choose Not Given if the text neither supports nor contradicts a statement. Paragraph letters may be used more than once. There is no extra transfer time.</p>
+  {% elif stage == "writing" %}
+  <p>Complete both tasks in connected prose. Allow about 20 minutes for your {% if track == "academic" %}report{% else %}letter{% endif %} of at least 150 words and about 40 minutes for your essay of at least 250 words. Task 2 carries twice the weight of Task 1.</p>
+  <p>Use your own words without external help. Check the live word counts and leave time to proofread. Local estimates use limited language and topic checks. Optional AI review is available to signed-in users when configured.</p>
+  {% else %}
+  <p>Answer aloud in English. Use a nickname. The interviewer advances automatically: 4½ minutes for the interview, 1 minute to prepare and 2 to speak plus a follow-up, then 5 minutes for discussion.</p>
+  <p>Use headphones. Choose dictation if supported (your browser may send speech to its recognition service), or type a transcript. Only the text is saved to your attempt. Without a transcript the local score is zero. You can also record locally and download a WAV before leaving. Recording ends when you stop or time expires.</p>
+  <p>Review your delivery after the interview. Text alone cannot measure pronunciation. Optional AI audio review requires a signed-in account, a configured provider and a recording you explicitly upload.</p>
+  {% endif %}
+  <p>Each skill has its own server deadline. Reloading preserves saved answers and elapsed time. Submit to lock this skill. At expiry only saved responses count. {% if run.mode == "full" %}The next skill begins when you start it on its instructions page. For exam conditions, proceed without breaks.{% endif %}</p>
+  <form method="post">{% csrf_token %}<input type="hidden" name="stage" value="{{ stage }}"><button class="primary" name="action" value="begin">Start {{ stage }} · {{ minutes }} min</button></form>
+</section>
+{% else %}
+<form method="post" id="sim" data-stage="{{ stage }}" data-minutes="{{ minutes }}" data-left="{{ remaining|floatformat:'0u' }}">
+  {% csrf_token %}<input type="hidden" name="stage" value="{{ stage }}">
+  <div class="panel m-box m-bar">
+    <div class="m-line"><h1>{{ stage|title }}</h1><small id="saved" role="status">Autosave ready</small><b id="time" role="timer">--:--</b></div>
+    {% if stage == "listening" %}
+    {{ times|json_script:"durations" }}
+    <div class="m-line"><span id="playing">Preparing audio…</span><button class="m-link" type="button" id="enable">Enable audio</button>
+    <label>Volume <input id="volume" type="range" min="0" max="1" step=".05" value="1"></label></div>
+    {% endif %}
+    {% if stage != "speaking" %}
+    <div class="m-line m-tabs">
+      {% for section in sections %}<button type="button" data-tab="{{ forloop.counter }}">{% if stage == "writing" %}Task{% else %}Part{% endif %} {{ forloop.counter }}</button>{% endfor %}
+      <button type="button" id="sheet-toggle" aria-expanded="false">Answer sheet</button>
+    </div>
+    <div id="sheet" hidden>
+      {% for section in sections %}{% for item in section.items %}<button type="button" data-jump="{{ item.number }}" data-part="{{ forloop.parentloop.counter }}">{{ item.number }}</button>{% endfor %}{% endfor %}
+      <small>Filled numbers have answers. Select a number to edit.</small>
+    </div>
+    {% endif %}
+  </div>
+  {% if stage == "speaking" %}
+  <div class="panel m-box m-line">
+    <button type="button" class="m-link" id="hear">Hear question</button>
+    <button type="button" class="m-link" hidden id="dictate">Start dictation</button>
+    <button type="button" class="m-link" hidden id="record">Record locally</button>
+    <a hidden id="download" download="interview.wav">Download WAV</a>
+    <audio hidden controls id="replay"></audio>
+    <small id="mic" role="status">Type or dictate each answer. Stop recording to replay or download before leaving.</small>
+  </div>
+  {% endif %}
+  {% for section in sections %}
+  <section class="m-section {% if section.passage %}m-reading{% endif %}" data-section="{{ forloop.counter }}" {% if not forloop.first %}hidden{% endif %}>
+    {% if section.passage %}<article class="panel m-box"><h2>{{ section.title }}</h2>{{ section.passage|linebreaks }}</article>{% endif %}
+    <div class="panel m-box m-fields">
+      {% if stage == "listening" %}
+      <h2>{{ section.title }}</h2><p>Choose one option or write up to two words and/or a number. Speaker names may be reused.</p>
+      {% if forloop.counter == 2 %}<div class="m-map"><b>A</b><span>Clock tower ↑ N</span><b>B</b><b>C</b><span>Crossing</span><b>D</b><b>E</b><span>Main gate</span><b>F</b></div>{% endif %}
+      {% elif stage == "reading" %}<p>Choose one option or use up to two words and/or a number from the passage.</p>{% endif %}
+      {% for item in section.items %}
+      <div class="m-item" id="item{{ item.number }}" {% if item.part %}data-start="{{ item.start }}" data-duration="{{ item.duration }}" data-prep="{{ item.prep }}" hidden{% endif %}>
+        {% if item.part %}<small>Part {{ item.part }} · {{ item.title }}</small><h2 class="turn"></h2>{% else %}<small>{{ item.kind|default:section.title }}</small>{% endif %}
+        <label for="a{{ item.number }}"><span>{{ item.number }}.</span> <b>{{ item.prompt }}</b></label>
+        {% if item.table %}{% include "mock/table.html" with table=item.table %}{% endif %}
+        {% if item.minimum or item.part %}
+        {% if item.prep %}<textarea rows="3" aria-label="Preparation notes" placeholder="Private planning notes · not saved"></textarea>{% endif %}
+        <textarea id="a{{ item.number }}" rows="{% if item.part %}6{% else %}16{% endif %}" name="{{ item.number }}" maxlength="12000" spellcheck="false" placeholder="{% if item.part %}Transcript{% else %}Write at least {{ item.minimum }} words{% endif %}">{{ item.value }}</textarea>
+        <small class="word-total"></small>
+        {% elif item.options %}
+        <select id="a{{ item.number }}" name="{{ item.number }}"><option value="">Select…</option>{% for option in item.options %}<option {% if item.value == option %}selected{% endif %}>{{ option }}</option>{% endfor %}</select>
+        {% else %}
+        <input id="a{{ item.number }}" type="text" autocomplete="off" spellcheck="false" maxlength="100" name="{{ item.number }}" value="{{ item.value }}">
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+  <div class="m-line m-end"><b id="answered"></b><button type="button" id="next" class="m-link" hidden>Next part →</button><button class="primary" name="action" value="finish">Submit {{ stage }}</button></div>
+</form>
+{% endif %}
+{% endblock %}

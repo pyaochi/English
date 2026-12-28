@@ -1,0 +1,10 @@
+{% for change in evaluation.changes %}
+  <div class="revision">
+    <small>Original</small><p>{{ change.before }}</p>
+    <small>Suggested revision</small><p><b>{{ change.after }}</b></p>
+    <p>{{ change.why }}</p>
+  </div>
+{% endfor %}
+{% for name, comment in evaluation.areas.items %}
+  <h3>{{ name }}</h3><p>{{ comment }}</p>
+{% endfor %}

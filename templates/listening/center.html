@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="/static/listening.css">
+<section class="hero grammar-cover listen-cover">
+  <div class="badge">{% include 'icon.html' with icon='headphones' %} A1 – C2 · Audio practice</div>
+  <h1>Listening Comprehension Center</h1>
+  <a href="/workshops/listening/" class="primary">Listening archive →</a>
+  <p>Listen for meaning, catch the details and replay the evidence.</p>
+  <div class="meter"><progress value="{{ attempted }}" max="{{ total|default:1 }}" aria-label="Listening progress"></progress>{{ attempted }} / {{ total }} attempted</div>
+</section>
+<form class="finder listen-search" role="search">
+  <input name="q" type="search" value="{{ query }}" maxlength="100" aria-label="Search recordings" placeholder="Search recordings or topics…">
+  <input type="hidden" name="level" value="{{ level }}">
+  <select name="accent" aria-label="Accent">
+    <option value="">All accents</option>
+    {% for name in accents %}<option {% if name == accent %}selected{% endif %}>{{ name }}</option>{% endfor %}
+  </select>
+  <button class="primary">Search</button>
+</form>
+<div class="filters">
+  <a href="{% querystring level=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+  {% for code in levels %}<a href="{% querystring level=code %}" {% if level == code %}aria-current="page"{% endif %}>{{ code }}</a>{% endfor %}
+</div>
+<div class="section-heading"><h2>{{ tracks|length }} recording{{ tracks|length|pluralize }}</h2>
+  {% if query or level or accent %}<a href="{% url 'listening' %}">Clear filters</a>{% else %}<a href="{% url 'listening-lessons' %}">Path lessons →</a>{% endif %}
+</div>
+<div class="guide-grid">
+  {% for t in tracks %}
+    <a class="panel guide-card listening sound-card" href="{% url 'listening-track' t.slug %}">
+      <div class="between"><span class="tag">{{ t.exam.level_id }}</span><small>{{ t.genre }}</small>{% include 'icon.html' with icon='headphones' %}</div>
+      <h3>{{ t.exam.title }}</h3>
+      <p>{{ t.accents }}</p>
+      <div class="listen-meta">{% include 'icon.html' with icon='play' %} {{ t.duration }} <span>{% if t.best != None %}Best {{ t.best }}/5{% else %}5 questions{% endif %}</span></div>
+    </a>
+  {% empty %}<p>No matching recordings. Try a different level or accent.</p>{% endfor %}
+</div>
+{% include "listening/credits.html" %}
+{% endblock %}

@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<script src="/static/examcenter.js" defer></script>
+<div class="exam-topbar panel">
+  <div><small>{{ paper.category.title }}{% if paper.level_id %} &middot; {{ paper.level_id }}{% endif %} &middot; {{ paper.pass_percent }}% to pass</small><h1>{{ paper.title }}</h1></div>
+  <div class="exam-clock" id="exam-timer" data-remaining="{{ remaining }}" aria-live="off">
+    {% include 'icon.html' with icon='clock' %}<span id="timer-display" role="timer" aria-label="Time remaining">--:--</span>
+  </div>
+</div>
+<div class="notice exam-tip"><strong>Exam in progress.</strong> The timer cannot be paused. Answers save automatically; at zero the saved answers are submitted and graded. <span id="save-status" role="status">Not saved yet</span> &middot; <span id="progress-text">0 of {{ question_count }} answered</span></div>
+
+<div class="run-layout">
+  <form method="post" action="{{ submit_url }}" id="exam-form" class="exam-form" data-save-url="{{ autosave_url }}" novalidate>
+    {% csrf_token %}
+    <div class="panel question-nav" role="navigation" aria-label="Question navigation">
+      <h2>Questions</h2>
+      <div class="nav-grid">
+        {% for q in questions %}<button type="button" class="nav-dot" data-goto="q-{{ q.position }}" aria-label="Go to question {{ q.position }}">{{ q.position }}</button>{% endfor %}
+      </div>
+      <small>Numbers turn blue once a question has an answer.</small>
+      <button type="submit" class="primary" id="exam-submit">Submit exam</button>
+      <small>You can submit early. Unanswered questions score zero and cannot be changed afterwards.</small>
+    </div>
+
+    <div class="question-list">
+      {% for q in questions %}
+        <fieldset class="panel exam-q" id="q-{{ q.position }}" data-pos="{{ q.position }}">
+          <legend class="sr-only">Question {{ q.position }}</legend>
+          <div class="q-head"><span class="q-num">{{ q.position }}</span><span class="tag">{{ q.label }}</span><small>{{ q.snap.level }} &middot; {{ q.snap.points }} point{{ q.snap.points|pluralize }}</small></div>
+
+          {% if q.snap.passage and not q.passage_anchor %}
+            <details class="exam-passage" data-passage-for="{{ q.position }}" open>
+              <summary>Reading passage</summary>
+              <div class="passage-text">{{ q.snap.passage|linebreaks }}</div>
+            </details>
+          {% elif q.passage_anchor %}
+            <p class="exam-ref">{% include 'icon.html' with icon='book-open' %} This question uses the <a href="#q-{{ q.passage_anchor }}" data-jump="q-{{ q.passage_anchor }}">reading passage at question {{ q.passage_anchor }}</a>.</p>
+          {% endif %}
+
+          {% if q.snap.audio_url and not q.audio_anchor %}
+            <div class="exam-audio-wrap">
+              <label for="audio-{{ q.position }}">Listen to the recording</label>
+              <audio id="audio-{{ q.position }}" controls preload="none" src="{{ q.recording }}" class="exam-audio"></audio>
+              <small>You may replay the recording as often as you need during the exam.</small>
+            </div>
+          {% elif q.audio_anchor %}
+            <p class="exam-ref">{% include 'icon.html' with icon='headphones' %} This question uses the <a href="#q-{{ q.audio_anchor }}" data-jump="q-{{ q.audio_anchor }}">recording at question {{ q.audio_anchor }}</a>.</p>
+          {% endif %}
+
+          <p class="exam-prompt">{{ q.snap.prompt }}</p>
+
+          {% if q.snap.input == 'choice' %}
+            <div class="exam-options">
+              {% for option in q.option_rows %}
+                <label class="exam-option"><input type="radio" name="q{{ q.position }}" value="{{ option.index }}" {% if option.checked %}checked{% endif %}><span>{{ option.text }}</span></label>
+              {% endfor %}
+            </div>
+          {% elif q.snap.input == 'match' %}
+            <div class="exam-match">
+              {% for part in q.part_rows %}
+                <label class="exam-match-row"><span>{{ part.label }}</span>
+                  <select name="{{ part.name }}">
+                    <option value="">Choose a match</option>
+                    {% for option in part.options %}<option value="{{ option.index }}" {% if option.selected %}selected{% endif %}>{{ option.text }}</option>{% endfor %}
+                  </select>
+                </label>
+              {% endfor %}
+            </div>
+          {% elif q.snap.format == 'arrange' %}
+            <div class="word-bank" aria-label="Word bank">
+              {% for word in q.words %}<button type="button" class="word-chip" data-word="{{ word.word }}" data-target="q{{ q.position }}" data-index="{{ word.index }}">{{ word.word }}</button>{% endfor %}
+            </div>
+            <label for="q{{ q.position }}">Your sentence</label>
+            <div class="arrange-row">
+              <input id="q{{ q.position }}" type="text" name="q{{ q.position }}" value="{{ q.text }}" autocomplete="off" spellcheck="false" placeholder="Tap the words in order, or type the sentence">
+              <button type="button" class="secondary" data-clear-words="q{{ q.position }}">Clear</button>
+            </div>
+          {% elif q.snap.format == 'writing' %}
+            <p class="exam-note"><strong>Aim for about {{ q.snap.rubric.min_words }} words.</strong> This task is worth {{ q.snap.points }} points on a local rubric checking length, mechanics, organisation, vocabulary variety and sentence development. It is practice feedback, not a certified band score.</p>
+            <label for="q{{ q.position }}">Your response</label>
+            <textarea id="q{{ q.position }}" name="q{{ q.position }}" rows="14" maxlength="12000" class="writing-input" data-writing="q{{ q.position }}" data-target="{{ q.snap.rubric.min_words }}" placeholder="Plan, then write your answer here&hellip;">{{ q.text }}</textarea>
+            <small class="word-count" data-count-for="q{{ q.position }}">0 words</small>
+          {% elif q.snap.format == 'correction' %}
+            <label for="q{{ q.position }}">Corrected sentence</label>
+            <textarea id="q{{ q.position }}" name="q{{ q.position }}" rows="2" maxlength="600" autocomplete="off" placeholder="Write the whole corrected sentence">{{ q.text }}</textarea>
+          {% else %}
+            <label for="q{{ q.position }}">{% if q.snap.format == 'gap' %}Fill in the blank{% else %}Your answer{% endif %}</label>
+            <input id="q{{ q.position }}" type="text" name="q{{ q.position }}" value="{{ q.text }}" maxlength="600" autocomplete="off" spellcheck="false" placeholder="Type your answer">
+          {% endif %}
+        </fieldset>
+      {% endfor %}
+      <div class="question-footer">
+        <button type="submit" class="primary">Submit exam</button>
+        <small>Submitting locks this attempt. The review and score appear straight away.</small>
+      </div>
+    </div>
+  </form>
+</div>
+{% endblock %}

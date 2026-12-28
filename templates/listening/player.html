@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="/static/listening.css">
+<script src="/static/listening.js" defer></script>
+<div class="listen-links"><a href="{% url 'listening' %}?level={{ track.exam.level_id }}">← {{ track.exam.level_id }} listening</a>
+{% if score != None %}<a href="{% url 'listening-track' track.slug %}">Try again →</a>{% endif %}</div>
+<h1>{{ track.exam.title }}</h1>
+<p class="intro">{{ track.genre }} · {{ track.accents }} · Synthesized speech</p>
+{% if score != None %}<div class="notice" role="status"><h2>{{ score }} / {{ items|length }} correct</h2>Replay each clue and compare it with your answer.</div>{% endif %}
+{% if attempts %}<div class="listen-links">Recent scores
+  {% for id, mark in attempts %}<a href="{% url 'listening-review' track.slug id %}">{{ mark }}/{{ items|length }} ↗</a>{% endfor %}
+</div>{% endif %}
+<div class="listening-layout">
+  <section class="panel listen-player" id="player">
+    <h2>{% include 'icon.html' with icon='headphones' %} Listen</h2>
+    <p>{{ track.strategy }}</p>
+    <audio id="track" preload="none" aria-label="{{ track.exam.title }}" data-src="/static/listening/{{ track.slug }}.mp3" hidden></audio>
+    <div class="listen-tools" hidden>
+      <button type="button" data-start="0">↺ Replay</button>
+      <button type="button" id="rewind">−5 seconds</button>
+      <label>Speed <select id="speed">
+        <option value="0.5">0.5×</option><option value="0.75">0.75×</option>
+        <option value="1" selected>1×</option><option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option><option value="2">2×</option>
+      </select></label>
+    </div>
+    <p id="audio-status" role="status"></p>
+    <noscript><audio controls src="/static/listening/{{ track.slug }}.mp3"></audio></noscript>
+    <details id="transcript" {% if score != None %}open{% endif %}>
+      <summary>Transcript · {{ track.cues|length }} segments</summary>
+      <div class="cue-list">
+        {% for cue in track.cues %}
+          <div class="cue" data-time="{{ cue.start }}">
+            <button type="button" data-start="{{ cue.start }}" hidden aria-label="Play from {{ cue.time }}">▶ {{ cue.time }}</button>
+            <small>{{ cue.speaker }} · {{ cue.accent }}</small>
+            <p>{{ cue.text }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </details>
+  </section>
+  <section class="panel listening-test">
+    <h2>{% if score != None %}Answer review{% else %}Listening check{% endif %}</h2>
+    {% if error %}<p class="notice" role="alert">{{ error }}</p>{% endif %}
+    {% if score == None %}<p>Try the questions before opening the transcript. Use words from the recording or digits for numbers.</p>{% endif %}
+    <form method="post">
+      {% if score == None %}{% csrf_token %}{% endif %}
+      {% for item in items %}
+        <fieldset class="answers">
+          <legend><small>{{ item.position }} · {{ item.label }}</small>{{ item.question.prompt }}</legend>
+          {% if score != None %}
+            <strong>{% if item.correct %}✓ Correct{% else %}✗ Incorrect{% endif %} · {{ item.response }}</strong>
+            <p><b>Answer:</b> {{ item.key }}</p>
+            <p>{{ item.question.explanation }}</p>
+            <button type="button" hidden data-start="{{ item.start }}">{% include 'icon.html' with icon='play' %} Replay evidence · {{ item.time }}</button>
+          {% elif item.typed %}
+            <label for="q{{ item.pk }}">Up to {{ item.limit }} word{{ item.limit|pluralize }} or a number</label>
+            <input id="q{{ item.pk }}" type="text" required name="{{ item.pk }}" value="{{ item.value }}" maxlength="150" autocomplete="off">
+          {% elif item.section == 'match' %}
+            <select name="{{ item.pk }}" required aria-label="{{ item.question.prompt }}">
+              <option value="">Choose a match</option>
+              {% for a in item.options %}<option value="{{ a.pk }}" {% if item.value == a.pk|stringformat:"s" %}selected{% endif %}>{{ a.text }}</option>{% endfor %}
+            </select>
+          {% else %}
+            {% for a in item.options %}<label><input required type="radio" name="{{ item.pk }}" value="{{ a.pk }}" {% if item.value == a.pk|stringformat:"s" %}checked{% endif %}>{{ a.text }}</label>{% endfor %}
+          {% endif %}
+          <a class="listen-top" href="#player">↑ Audio</a>
+        </fieldset>
+      {% endfor %}
+      {% if score == None %}<button class="primary">Check answers</button>{% else %}<a class="primary" href="{% url 'listening-track' track.slug %}">Try again</a>{% endif %}
+    </form>
+  </section>
+</div>
+{% include "listening/credits.html" %}
+{% endblock %}

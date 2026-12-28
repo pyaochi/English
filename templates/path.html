@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="between path-title">
+  <div><h1>Learning path</h1><p class="intro">Build your English from A1 to C2, one step at a time.</p></div>
+  <a class="primary" href="/assessment/placement/">{% include 'icon.html' with icon='target' %} Placement test</a>
+</div>
+<div class="level-picker" aria-label="CEFR levels">
+  {% for code, entry in levels.items %}
+    <a href="?level={{ code }}" {% if code == level.code %}aria-current="page"{% endif %}>
+      <strong>{{ code }}{% if entry.mastered %} ✓{% endif %}</strong><span>{{ entry.name }}</span>
+    </a>
+  {% endfor %}
+</div>
+<section class="path-cover">
+  <div class="badge">{% include "icon.html" with icon="graduation-cap" %} {{ level }}{% if level.mastered %} · Mastered{% endif %}</div>
+  <h2>{{ level.units.0.module.course.title }}</h2>
+  <div class="meter"><progress value="{{ level.percent }}" max="100" aria-label="Level lessons completed"></progress>{{ level.completed }} / {{ level.total }} lessons</div>
+  <div class="actions">
+    {% if level.mastered %}
+      <a class="primary" href="#unit-{{ level.units.0.pk }}">Review level</a>
+    {% elif level == active_level %}
+      {% if next_exam %}
+        <a class="primary" href="/assessment/{{ next_exam.path_key }}/">{% if next_exam.checkpoint_id %}Take checkpoint{% else %}Take level exam{% endif %} →</a>
+      {% elif next_node %}
+        <a class="primary" href="/study/{{ next_node.key }}/">{% if not level.completed %}Start {{ level.code }}{% else %}Continue{% endif %} {% include "icon.html" with icon="arrow-right" %}</a>
+      {% endif %}
+    {% else %}<a class="primary" href="?level={{ active_level.code }}">Go to {{ active_level.code }}</a>{% endif %}
+    {% if not level.ready %}<a href="/assessment/{{ level.exam_key }}/">Challenge {{ level.code }} →</a>{% endif %}
+  </div>
+</section>
+<div class="actions"><a href="/workshops/course/?level={{ level.code }}">In-depth {{ level.code }} lessons and mastery checks →</a></div>
+<details class="rules">
+  <summary>How to unlock lessons and skip levels</summary>
+  <p>Start with <a href="/study/grammar/">A1 Beginner</a> or take the placement test. Answer each lesson’s quick check correctly, then pass the unit checkpoint with at least 80%. Finish a level by scoring 80% on its exam. A challenge uses the same exam and lets you skip that level and earlier ones. Skipped lessons stay available for practice and earn XP only when completed.</p>
+</details>
+{% for unit in level.units %}
+  {% ifchanged unit.module_id %}
+    <div class="section-heading module-title">
+      <h2>{{ unit.module.title }}</h2><small>Module {{ unit.module.position }}</small>
+    </div>
+  {% endifchanged %}
+  <section class="panel unit-map" id="unit-{{ unit.pk }}">
+    <div class="between"><h3>Unit {{ unit.number }} · {{ unit.title }}</h3><small>{% if unit.passed %}🏆 {% endif %}{{ unit.completed }} / {{ unit.nodes|length }}</small></div>
+    <progress class="unit-bar" value="{{ unit.completed }}" max="{{ unit.nodes|length }}" aria-label="Unit {{ unit.number }} lessons"></progress>
+    <div class="trail">
+      {% for node in unit.nodes %}
+        <a class="step {{ node.skill }} {% if node.locked %}locked{% elif node.done %}passed{% elif node == next_node %}current{% endif %}" href="{% if node.locked %}#requirements-{{ unit.pk }}{% else %}/study/{{ node.key }}/{% endif %}">
+          <span class="stone">
+            {% if node.done %}{% include "icon.html" with icon="check" %}
+            {% elif node.locked %}<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 15v2"/></svg>
+            {% else %}{% include "icon.html" with icon=node.icon %}{% endif %}
+          </span>
+          <span><small>{% if node.done %}Completed{% elif node.locked %}Locked{% elif node.skipped %}Review{% elif node == next_node %}Up next{% else %}{{ node.get_skill_display }}{% endif %}</small>{{ node.title }}</span>
+        </a>
+      {% endfor %}
+    </div>
+    {% if unit.exam %}
+      <div class="gate" id="requirements-{{ unit.pk }}">
+        {% include "icon.html" with icon="award" %}
+        <div><b>Unit checkpoint{% if not unit.passed %} · +20 XP{% endif %}</b><small>{% if unit.passed %}Passed{% elif unit.skipped %}Level credit earned{% elif unit.ready %}Score 80% to unlock the next step{% else %}Complete the previous steps and all {{ unit.nodes|length }} lessons to unlock{% endif %}</small></div>
+        {% if unit.ready or unit.passed or unit.skipped %}<a href="/assessment/{{ unit.exam.path_key }}/">{% if unit.passed %}Retake{% else %}Start{% endif %} →</a>
+        {% elif next_exam %}<a href="/assessment/{{ next_exam.path_key }}/">Go to next step →</a>
+        {% elif next_node %}<a href="/study/{{ next_node.key }}/">Go to next step →</a>{% endif %}
+      </div>
+    {% endif %}
+  </section>
+{% endfor %}
+<section class="panel gate final-gate">
+  {% include "icon.html" with icon="graduation-cap" %}
+  <div><h3>{{ level.code }} level examination</h3><small>10 questions · 80% required · Unlimited attempts</small></div>
+  <a class="primary" href="/assessment/{{ level.exam_key }}/">{% if level.mastered %}Retake{% elif level.ready %}Take exam{% else %}Challenge {{ level.code }}{% endif %} →</a>
+</section>
+{% endblock %}

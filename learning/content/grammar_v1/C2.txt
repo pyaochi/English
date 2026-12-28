@@ -1,0 +1,87 @@
+#subjunctive|Advanced structures|Mandative subjunctive and irrealis were
+Distinguish a recommendation or hypothetical stance from a factual assertion.
+Some formal clauses use a plain verb to express what is demanded rather than what actually happens.
+After demand, insist, recommend or essential, a mandative that-clause may use a plain form for every subject: he leave, it be, she not attend. British English also commonly uses should plus a plain form. An indicative form can instead convey a factual assertion, particularly with insist.\nIrrealis were marks hypothetical distance in formal if, wish and as if clauses. Contrast “If she was there” when investigating an actual past event with “If she were here” when imagining a contrary present.
+The panel recommends that he be reinstated.|They insist that she not disclose the figures.|I wish it were simpler.
+Draft a formal recommendation for a committee. Then report a factual claim with insist and explain how the verb form changes the meaning.
+Use the mandative subjunctive: They require that he [submit/submits] proof.|The subjunctive uses the base verb even with he.
+Use formal irrealis: If I [were/am] in your position, I would appeal.|Were signals a remote present condition.
+It is vital that the record [be/to be] corrected.|The mandative passive begins with plain be.
+They demanded that she [not attend/does not attends].|Negate the plain form directly with not.
+“He insists that she is innocent” most naturally [asserts a fact/demands a change].|The indicative presents the proposition as true.
+In the should alternative: They recommend that he should [stay/stays].|Should takes the base verb.
+“I wish she were here” normally implies [she is absent/she is certainly present].|Irrealis presents a counterfactual wish.
+The board requested that each member [vote/to vote].|A mandative that-clause can take plain vote.
+Formal inversion of “If I were asked” is [Were I asked/Was I ask].|Front were and remove if.
+They proposed that the rule [be abolished/be abolish].|A passive needs a past participle after be.
+“If he was there yesterday, the camera will show it” treats attendance as [an open factual question/an impossible present wish].|Was refers to possible actual past attendance.
+It is essential that no one [be/is being to be] excluded.|The plain passive is be excluded.
+The judge ordered that the clerk [leave/leaving] immediately.|The mandative clause takes a plain verb.
+“They insist that he resign” normally reports [a demand/an observation that he resigns regularly].|The plain form marks the requested action.
+Were it not for her help, we [would fail/would have fail] now.|The unreal present condition has a present consequence.
+
+#clefts|Advanced structures|Clefts and information focus
+Control contrast and presupposition with it-clefts and wh-clefts.
+A cleft divides a message into two clauses to put one part in focus.
+An it-cleft uses it + be + focused element + relative-like clause. It commonly presents the remaining proposition as background and corrects or contrasts the focused element. A wh-cleft starts with a fused relative such as “what we need”, then identifies its value after be.\nKeep agreement inside the background clause tied to the relevant subject. In a do-cleft the focused action often uses a bare infinitive. Clefts can sound emphatic or corrective, so consider whether the background assumption is justified.
+It was Mira who approved the budget.|What we need is more time.|What he did was apologize.
+Correct a meeting record that names the wrong person and the wrong day. Write one cleft for each correction.
+It was the auditors who [were/was] consulted.|The plural auditors supply the understood subject of were.
+What she did was [resign/resigned] immediately.|A do-cleft can use a bare infinitive after was.
+“It was on Friday that we met” focuses on [time/the people].|On Friday occupies the focus position.
+“It was Lee who called” backgrounds [someone called/nobody called].|The cleft treats a call as given.
+“What I need is rest” is [a wh-cleft/a direct question].|What I need functions as the subject.
+It [was/were] the twins who won.|The introductory subject it takes singular was.
+“It was the key that I lost” contrasts [the object/the time].|The key is the focused object.
+What we [need/do we need] is a plan.|The fused relative uses statement order.
+“What surprised us was the cost” identifies [the source of surprise/the person paying].|The focus follows was.
+It was Ana [who/whose] found the error.|Who is the subject of found.
+To correct a location choose [It was in Rome that we met./It was Jo who met us.]|In Rome is the location in focus.
+“What I did was wait” emphasizes [the action/the date].|Wait gives the action performed.
+“It was not cost but timing that mattered” highlights [a contrast between factors/a passive agent].|The two focus candidates are opposed.
+“It was Eva who objected” can sound [corrective/like a neutral yes-or-no question].|The focused name can replace a mistaken alternative.
+“It was because of rain that we left” foregrounds [the cause/the destination].|The causal phrase occupies the focus position.
+
+#ellipsis|Advanced structures|Ellipsis, substitution and parallelism
+Remove repeated material while preserving the intended comparison and reference.
+Ellipsis leaves recoverable words unspoken. Substitution uses a shorter expression in their place.
+Verb phrase ellipsis often leaves an auxiliary behind: “I can, too.” When no auxiliary is present in a simple tense, do can carry agreement and tense. Gapping can omit a repeated verb in a parallel coordinate clause.\nOne and ones replace countable nominal material; so and not can replace propositions. A shortened comparison can conceal two readings. Restore the missing verb or object when the distinction affects the argument.
+Ana plays chess and Rui does too.|I ordered tea; Jo, coffee.|She trusts Pat more than I do.
+Edit a comparison in a performance review. Write both possible expansions of “Alex supports Kim more than Jo” before choosing the intended one.
+Mia works here and Rob [does/do] too.|The remaining auxiliary agrees with singular Rob.
+Of the six chairs, I prefer the two green [ones/one].|Ones substitutes for a plural count noun.
+“He can swim and I can too” omits [swim/he].|The second can licenses omission of the verb phrase.
+“I ordered soup; Ali, bread” omits [ordered/bread].|The shared verb is recoverable from the first clause.
+She left early and so [did I/I did too].|Additive so triggers inversion here.
+He hasn’t finished and neither [have we/we have].|Neither introduces an inverted negative addition.
+Will it work? I hope [so/one].|So replaces the positive proposition.
+Is it cancelled? I hope [not/no it].|Not stands for the negative alternative.
+The red pen is cheaper than the blue [one/ones].|One replaces singular pen.
+“I admire Kim more than Lee does” compares [two admirers/two objects of my admiration].|Does supplies Lee’s act of admiring.
+“I admire Kim more than I admire Lee” compares [two objects/two admirers].|The repeated subject removes ambiguity.
+She bought a ticket and he [did/does yesterday] too.|Did preserves the past tense.
+Choose parallel forms: She likes hiking, cycling and [swimming/to swim].|Coordinate comparable ing forms.
+“I would help if I could” omits [help after could/the subject of would].|Could licenses a recoverable verb phrase.
+If two readings matter, [restore the missing clause/delete more context].|Explicit wording resolves structural ambiguity.
+
+#scope|Advanced structures|Negation, scope and qualification
+Preserve logical force when moving negatives, quantifiers and focus adverbs.
+Scope is the part of a statement affected by a word like not, only or necessarily.
+“Not all” denies a universal claim; it does not require that none qualify. “No” excludes every member. “Not necessarily” denies inevitability, while “necessarily not” places necessity over a negative proposition.\nOnly can associate with different constituents depending on position and spoken stress. In careful writing, put it next to the intended focus. Distinguish permission not to act from a ban. Where “all … not” invites ambiguity, rewrite it explicitly.
+Not every application succeeded.|Only Jo signed the letter.|Jo signed only the letter.
+Edit a policy announcement. Make clear whether attendance is optional, forbidden or required for just one group.
+To deny unanimity: [Not everyone agreed./Everyone agreed.]|Not everyone guarantees at least one dissenter without specifying how many.
+To make attendance optional: [You need not attend./You must not attend.]|Need not removes an obligation; must not prohibits.
+“No reports were filed” means [zero were filed/some were filed].|No excludes all reports.
+“Not all reports were filed” entails [at least one was not filed/none were filed].|Negating all does not specify the exact number.
+“Only Sam called” restricts [the caller/the time].|Only stands directly before the subject.
+“Sam called only Lee” restricts [the recipient/the caller].|Lee is the focused object.
+“Not necessarily true” means [possibly false/necessarily false].|Truth is not guaranteed.
+“It is impossible that P” rules out [P/only certainty about P].|Impossibility excludes the proposition itself.
+“At most five” permits [five/six].|The upper bound includes five.
+“Fewer than five” permits [four/five].|The upper bound is strict.
+“At least one” [allows several/requires exactly one].|A minimum leaves larger quantities open.
+“Not both passed” permits [one passing/both passing].|Negation excludes joint success.
+“Neither passed” means [both failed to pass/exactly one passed].|Neither excludes each alternative.
+“You may leave” grants [permission/an obligation].|Deontic may permits without requiring.
+To exclude every exception choose [No entries qualify./Not every entry qualifies.]|No is stronger than not every.

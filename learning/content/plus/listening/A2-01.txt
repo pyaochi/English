@@ -1,0 +1,10 @@
+art-class|Course updates|An outdoor art class|Reasons and instructions
+Follow instructions about equipment, money and a change of venue.
+Listen to an art teacher explaining Saturday’s class.
+For our next class, we’re going to draw the old bridge. The sports club needs our usual room on Saturday, so we’ll meet outside the museum instead. We can see the whole bridge from there. I’ll bring paper for everyone. You just need a pencil and something to sit on. The class is free, but bring two pounds if you want a hot drink from the museum café. If it rains, we’ll draw inside the museum.
+usual: normal for this group\ninstead: in place of another plan\nwhole: all of something
+Choose the teacher’s instructions, including the plan for rain.
+Why is the usual classroom unavailable?|Another group needs it.~The windows are broken.~The teacher has lost the key.|The sports club needs our usual room on Saturday|The sports club is using the space, so the art group must move.
+Which drawing supply will the teacher provide?|Paper~Pencils~Paint|I’ll bring paper for everyone.|The teacher provides paper. Students bring their own pencils.
+What is the optional charge of two pounds for?|A hot drink~The class~A museum ticket|bring two pounds if you want a hot drink|If you want makes the purchase optional. The class itself costs nothing.
+What will the group do in wet weather?|Draw inside the museum~Go to the sports club~Cancel the lesson|If it rains, we’ll draw inside the museum.|The activity continues in a different place when it rains.

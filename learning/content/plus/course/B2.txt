@@ -1,0 +1,71 @@
+project-regrets|Evidence and alternatives|Past choices with present consequences
+Choose a mixed conditional by locating the condition and the result in time.
+A client turned down a grant last year. The team now lacks equipment. To imagine a different present, change the earlier decision.
+A counterfactual invites the reader to imagine a situation at odds with the facts. Use if plus past perfect for an unreal earlier event and would plus a plain verb for its present consequence. Reverse the time relationship when a lasting characteristic explains a past outcome: if plus past form, then would have plus participle. Could stresses ability or opportunity; might leaves the outcome less certain.
+If we had applied, we would have funding now.|If I were less cautious, I would have accepted yesterday.|If you had trained, you might be ready today.
+Would have funding now contains the ordinary verb have and a noun. In would have applied, have helps to form a past result.
+Write two sentences for a project review. Change a past choice to explain the situation now. Then change a permanent feature of the team to explain a past choice.
+Place a date above each clause before choosing its verb. The two dates do not have to match.
+If we had kept the site, we [would own/would have owned] it now. Express current ownership.|Now requires a present consequence, so use would own.
+If I were taller, I would have [reached/reach] that shelf yesterday.|The past result needs a participle after have.
+If she had [taken/took] the post, she would live abroad now.|Taken follows had in a past perfect condition.
+If I knew the language, I [would have translated/will translate] the letter last night.|Last night fixes the imagined result in the past.
+Which modal explicitly signals a tentative possibility? [might/must]|Might leaves the proposed consequence uncertain.
+Rewrite an unreal past cause: If the engineer [had noticed/notices] the crack last year, the bridge would still be open.|A missed opportunity last year calls for past perfect.
+If we had not moved, we would still [be/been] neighbours.|Would takes a plain verb for a present state.
+Which is the present effect? “If I had slept, I would feel better now.” [Feeling better/Sleeping]|The word now attaches to the imagined improvement.
+Our map is inaccurate. If it [were/had been made] accurate now, I could rely on it now. Describe its current state.|Were imagines a present property. The other form describes a prior change.
+Had you [told/tell] me earlier, I could help now.|Inverted had still requires a participle.
+If they had saved the files, we could [recover/recovered] them today.|Could introduces the plain verb recover.
+In “I would have a job now”, have is [a main verb/a perfect auxiliary].|A job is a noun phrase. Have means possess here.
+If I weren’t afraid of flying, I would have [flown/flew] to Rome in May.|The past consequence needs the participle flown.
+Which condition is earlier? [If she had resigned yesterday/If she resigned tomorrow]|Yesterday fixes the first imagined event before the present.
+The key was lost yesterday. If it had not [been lost/be lost], we could get in now.|A past perfect passive needs had been plus lost.
+
+attribution|Evidence and alternatives|Reporting a claim without endorsing it
+Move between an impersonal report and a personal reporting passive while preserving time.
+A newspaper knows what investigators allege but cannot yet verify it. Grammar can identify that distance.
+In an impersonal passive, it occupies the subject position and a that-clause carries the report. A personal passive raises the reported subject and uses an infinitive. Use to be for a simultaneous state, to be doing for a continuing action and to have done for an earlier event. The reporting verb marks the source’s stance; it does not guarantee the claim.
+It is believed that the ship is safe.|The ship is believed to be safe.|The ship is reported to have left before dawn.
+The ship is said that it left mixes two patterns. Use It is said that the ship left or The ship is said to have left.
+Draft two headlines for an unconfirmed discovery. Distinguish what the researchers are doing now from what they found last month.
+Keep the reporting time separate from the reported event. Use a perfect infinitive for an earlier event.
+It is [believed/believing] that the painting is genuine.|The impersonal passive requires a past participle.
+The painting is thought [to be/that be] genuine.|A raised subject takes the infinitive pattern.
+The cyclists are said to [have crossed/crossing] the border yesterday.|A past event before a present report takes a perfect infinitive.
+The children [are/is] understood to be safe.|The reporting verb agrees with the plural subject.
+Which word signals an unproven accusation? [alleged/verified]|Alleged attributes a claim without establishing it.
+The sample is believed to have [been contaminated/be contaminated] during transport.|The earlier event affects the sample, requiring a perfect passive infinitive.
+It [was/were] reported that several flights had landed.|The grammatical subject is singular it, despite the plural flights.
+The river is said to be [rising/risen] as we speak.|The ongoing intransitive change takes the progressive form rising.
+Which places the sale before the report? [is thought to have sold/is thought to be selling]|Have sold marks an earlier completed transaction.
+The results were [expected/expect] to arrive on Friday.|Were introduces a passive participle.
+The architect is understood [to have designed/to designing] the hall in 1980.|An earlier completed design needs to have designed.
+Choose the impersonal opening. [It is claimed that/They are claimed that] the route is shorter.|Dummy it introduces a report expressed as a that-clause.
+The devices are reported to [be working/working] normally at present.|The progressive infinitive requires be before working.
+Does “is rumoured to” establish truth? [No/Yes]|Rumour identifies a weak source of information.
+Researchers are believed to have [found/find] a link.|A perfect infinitive ends with a participle, here found.
+
+focusing|Presenting a case|Putting the correction in focus
+Use it-clefts and what-clefts to correct a listener’s assumption.
+Someone credits the manager with an idea proposed by the trainees. A cleft can put the correction where the listener expects a contrast.
+A cleft divides one message into two parts. In an it-cleft put the focus after be and follow it with a relative clause. In a what-cleft put the known issue first and the new answer after be. A cleft often treats part of the information as shared; check that the listener actually accepts it.
+It was the trainees who proposed the change.|What we need is a trial.|It was on Friday that the trial began.
+Avoid What we need it is a trial. The whole what-clause already acts as the subject, so it is redundant.
+Correct three details in a meeting summary: the person, the date and the reason. Write one it-cleft for each and read the focus aloud.
+Use an it-cleft to spotlight a contrast. Use a what-clause to name the issue before presenting the answer.
+It was [Maya/who Maya] who called.|The focused name follows was directly.
+[What/Which] we lack is time.|What means the thing that and introduces the whole subject.
+It was in July [that/whose] the fair opened.|That links the focused time to the remaining clause.
+What they did was [cancel/cancelled] the trip.|The do construction permits a plain infinitive after was.
+It was the twins who [were/was] late.|Who represents the plural twins in the relative clause.
+Focus the location: It was [in the library/the librarian] that we met.|In the library names the meeting place.
+What concerns me [is/it is] the delay.|The what-clause already supplies a subject.
+It was because of rain [that/which it] we stopped.|That introduces the clause following a focused reason.
+What I want is [to leave/leave to] early.|A goal after want can be expressed with a to-infinitive.
+Which detail is contrasted in “It was yesterday that Jo paid”? [The date/The payer]|Yesterday occupies the focus position after was.
+It [was/were] the two juniors who objected.|The initial it controls was. The later clause has its own subject.
+What surprised us was [how/how did] quickly she replied.|An embedded clause uses statement order without did.
+It was Leo who [sent/he sent] the email.|Who already acts as the subject of sent.
+What the team needs is [a break/a break it].|The noun phrase completes the clause without another pronoun.
+What does “It was Pat who leaked the news” normally take for granted? [Someone leaked it./Pat denied it.]|The relative clause frames the leak as shared information. The name supplies the correction.

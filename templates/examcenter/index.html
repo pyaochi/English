@@ -1,0 +1,99 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<section class="hero exam-cover">
+  <div class="badge">{% include 'icon.html' with icon='clipboard-list' %} English Examination &amp; Assessment Center</div>
+  <h1>Explore {{ categories|length }} exam categories</h1>
+  <p>Randomised papers from {{ bank_count }} unique questions, a server-enforced timer, instant grading and explained answers.</p>
+  <div class="meter">{% if best != None %}<progress value="{{ best }}" max="100" aria-label="Best score"></progress>{% endif %}{{ attempt_count }} completed attempt{{ attempt_count|pluralize }}{% if best != None %} &middot; best {{ best }}%{% endif %}</div>
+  <div class="actions exam-cover-links"><a class="primary" href="#categories">Choose a category {% include 'icon.html' with icon='chevron-down' %}</a><a class="ghost-light" href="{% url 'examcenter-history' %}">Exam history</a><a class="ghost-light" href="{% url 'examcenter-report' %}">Performance report</a></div>
+</section>
+
+<div class="exam-stats">
+  <div class="panel"><small>Categories</small><strong>{{ categories|length }}</strong></div>
+  <div class="panel"><small>Ready papers</small><strong>{{ paper_count }}</strong></div>
+  <div class="panel"><small>Bank questions</small><strong>{{ bank_count }}</strong></div>
+  <div class="panel"><small>Your completed attempts</small><strong>{{ attempt_count }}</strong></div>
+</div>
+
+<section id="categories" class="exam-section">
+  <div class="section-heading"><h2>Assessment categories</h2></div>
+  <div class="cat-grid">
+    {% for category in categories %}
+      <a class="panel cat-card {% if selected == category.key %}current{% endif %}" href="?category={{ category.key }}#papers">
+        <span class="tile">{% include 'icon.html' with icon=category.icon %}</span>
+        <div><h3>{{ category.title }}</h3><p>{{ category.description|truncatechars:92 }}</p></div>
+        <span class="cat-count">{{ category.paper_count }} paper{{ category.paper_count|pluralize }}{% if category.paper_count %}{% else %}: official only{% endif %}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if current %}
+<section id="papers" class="exam-section">
+  <div class="section-heading">
+    <h2>{{ current.title }} papers</h2>
+    <a href="{% url 'examcenter' %}#categories">Clear category</a>
+  </div>
+  <p class="intro">{{ current.description }}</p>
+  {% if official %}
+    <div class="notice official-note">
+      <strong>Official assessment:</strong>
+      {% for label, href in official %}<a href="{{ href }}">{{ label }}</a>{% if not forloop.last %} &middot; {% endif %}{% endfor %}
+      <span>Simulations here give practice feedback only; they never award CEFR credit or unlock the next unit.</span>
+    </div>
+  {% endif %}
+  {% if current.key in level_categories %}
+    <div class="filters">
+      <a href="{% querystring level=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+      {% for code in levels %}<a href="{% querystring level=code %}" {% if code == level %}aria-current="page"{% endif %}>{{ code }}</a>{% endfor %}
+    </div>
+  {% endif %}
+  <div class="paper-grid">
+    {% for paper in papers %}
+      <a class="panel paper-card" href="{% url 'examcenter-paper' paper.slug %}">
+        <div class="between"><span class="tag">{% if paper.level_id %}{{ paper.level_id }}{% else %}All levels{% endif %}</span><small>{{ paper.size }} question{{ paper.size|pluralize }}</small></div>
+        <h3>{{ paper.title }}</h3>
+        <p>{{ paper.description|truncatechars:110 }}</p>
+        <div class="paper-meta"><span>{% include 'icon.html' with icon='clock' %} {{ paper.duration_minutes }} min</span><span>{{ paper.pass_percent }}% to pass</span>{% include 'icon.html' with icon='chevron-right' %}</div>
+      </a>
+    {% empty %}<div class="panel empty-state"><p>{% if current.key == 'module' %}Module assessments are completed through the official Learning Path checkpoints, so there are no practice papers in this category.{% elif level %}No papers are available for this level yet.{% else %}No papers are available in this category yet.{% endif %}</p>{% if current.key == 'module' %}<a class="primary" href="/path/">Open the Learning Path</a>{% endif %}</div>{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="exam-section">
+  <div class="section-heading"><h2>Recent attempts</h2><a href="{% url 'examcenter-history' %}">Full history {% include 'icon.html' with icon='arrow-right' %}</a></div>
+  {% if recent %}
+    <div class="list">
+      {% for run in recent %}
+        <div class="panel row exam-attempt">
+          <span class="tile">{% include 'icon.html' with icon=run.paper.category.icon %}</span>
+          <div><strong>{{ run.paper.title }}</strong><small>{{ run.started_at|date:"M j, Y H:i" }} &middot; {{ run.paper.category.title }}</small></div>
+          {% if run.submitted_at %}
+            <span class="result-chip {% if run.passed %}pass{% else %}fail{% endif %}">{{ run.pct }}%</span>
+            <a class="text-link" href="{% url 'examcenter-review' run.token %}">Review</a>
+          {% else %}
+            <span class="result-chip">In progress</span>
+            <a class="text-link" href="{% url 'examcenter-run' run.token %}">Continue</a>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="panel empty-state"><p>No attempts yet. Pick a short 5-question paper to see how the center works, or open a full category above.</p></div>
+  {% endif %}
+</section>
+
+<section class="exam-section">
+  <div class="section-heading"><h2>Official CEFR assessments</h2></div>
+  <div class="panel official-panel">
+    <p>The center keeps official pathway exams separate from practice papers. Use the official routes when you need placement, unit checkpoints, level exams or mastery credit:</p>
+    <div class="actions official-links">
+      <a href="/assessment/placement/">Official placement test</a>
+      <a href="/path/">Learning Path checkpoints and level exams</a>
+      {% for code in levels %}<a href="/assessment/{{ code|lower }}/">{{ code }} mastery exam</a>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

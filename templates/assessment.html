@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="article panel assessment">
+  <a href="/path/">← Learning Path</a>
+  <h1>{{ exam.title }}</h1>
+  {% if result %}
+    <h2>{{ result.score }} / {{ items|length }} correct</h2>
+    <div class="notice" role="status">{{ result.feedback }}{% if result.cleared %} Credit through {{ result.cleared }}.{% endif %}</div>
+    <div class="actions"><a href="/path/">See my path →</a><a href="">Retake</a></div>
+    {% if result.score < items|length %}<a href="/quests/review/">Practice missed answers →</a>{% endif %}
+    <h2>Answer review</h2>
+    {% for item in items %}
+      <div class="review">
+        <b>{{ forloop.counter }}. {{ item.question.prompt }}</b>
+        <p>{% if item.selected.correct %}✓{% else %}✗{% endif %} {{ item.selected.text }}</p>
+        {% if not item.selected.correct %}<p>Correct answer: <strong>{{ item.solution.text }}</strong></p>{% endif %}
+        {% if item.question.explanation %}<p>{{ item.question.explanation }}</p>{% endif %}
+      </div>
+    {% endfor %}
+    <a class="primary" href="/path/">Continue learning →</a>
+  {% else %}
+    <p>{{ items|length }} questions · Choose one answer per question.
+      {% if exam.kind == "placement" %}Start at A1. Each consecutive section with all three answers correct gives you credit for that level. This short screening estimates a starting point, not a certified CEFR level.
+      {% else %}Score at least 80% to pass. {% if exam.kind == "mastery" %}A pass gives credit for this level and all earlier levels.{% endif %} You may retry without losing progress.{% endif %}
+    </p>
+    {% if error %}<div class="notice" role="alert">{{ error }}</div>{% endif %}
+    <form method="post">{% csrf_token %}
+      {% for item in items %}
+        {% ifchanged item.section %}<h2>{{ item.section }}</h2>{% endifchanged %}
+        <div class="exam-item">
+          <small>Question {{ forloop.counter }} of {{ items|length }}</small>
+          {% if item.question.passage %}<blockquote>{{ item.question.passage }}</blockquote>{% endif %}
+          {% include "options.html" with name=item.pk question=item.question %}
+        </div>
+      {% endfor %}
+      <button class="primary">Submit answers {% include "icon.html" with icon="check" %}</button>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

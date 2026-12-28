@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<div class="exam-links"><a href="{% url 'examcenter' %}">{% include 'icon.html' with icon='arrow-left' %} Examination Center</a><a href="{% url 'examcenter-history' %}">Exam history</a></div>
+<section class="hero exam-cover small-cover">
+  <div class="badge">{% include 'icon.html' with icon='chart-no-axes-column' %} Performance report</div>
+  <h1>{{ attempts }} attempt{{ attempts|pluralize }} analysed.</h1>
+  <p>{% if finished %}{{ finished }} graded attempt{{ finished|pluralize }}. Averages include every point, and extended writing stays out of objective skill accuracy.{% else %}Complete a timed paper and your scores, strengths and weak areas will appear here.{% endif %}</p>
+</section>
+
+<div class="exam-stats report-stats">
+  <div class="panel"><small>Average score</small><strong>{% if average != None %}{{ average }}%{% else %}&mdash;{% endif %}</strong></div>
+  <div class="panel"><small>Best score</small><strong>{% if best != None %}{{ best }}%{% else %}&mdash;{% endif %}</strong></div>
+  <div class="panel"><small>Pass rate</small><strong>{% if pass_rate != None %}{{ pass_rate }}%{% else %}&mdash;{% endif %}</strong></div>
+  <div class="panel"><small>Time in exams</small><strong>{{ study_minutes }} min</strong></div>
+</div>
+
+{% if finished %}
+  {% if weakest %}
+    <section class="exam-section">
+      <div class="section-heading"><h2>Priority practice areas</h2><small>Lowest objective accuracy first</small></div>
+      <div class="weak-grid">
+        {% for name, cell in weakest %}
+          <div class="panel weak-card"><small>Objective accuracy</small><h3>{{ cell.label }}</h3><strong>{{ cell.pct }}%</strong><span class="bar"><i style="width:{{ cell.pct }}%"></i></span><small>{{ cell.points }} of {{ cell.possible }} points across {{ cell.attempts }} question{{ cell.attempts|pluralize }}</small></div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  <div class="report-grid">
+    <section class="panel report-panel">
+      <h2>By category</h2>
+      <div class="table-wrap">
+        <table class="exam-table">
+          <thead><tr><th scope="col">Category</th><th scope="col">Attempts</th><th scope="col">Average</th><th scope="col">Best</th><th scope="col">Passed</th></tr></thead>
+          <tbody>
+            {% for key, cell in categories %}
+              <tr><td><a href="{% url 'examcenter' %}?category={{ key }}#papers">{{ cell.title }}</a></td><td>{{ cell.attempts }}</td><td>{{ cell.pct }}%</td><td>{{ cell.best }}%</td><td>{{ cell.passed }}/{{ cell.attempts }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel report-panel">
+      <h2>Objective accuracy by skill</h2>
+      <div class="skill-bars">
+        {% for name, cell in skills %}
+          <div class="skill-row"><div class="between"><strong>{{ cell.label }}</strong><span>{{ cell.pct }}%</span></div><span class="bar"><i style="width:{{ cell.pct }}%"></i></span><small>{{ cell.points }}/{{ cell.possible }} points &middot; {{ cell.attempts }} question{{ cell.attempts|pluralize }}</small></div>
+        {% empty %}<p class="muted">No objective answers graded yet.</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="panel report-panel">
+      <h2>Accuracy by question format</h2>
+      <div class="table-wrap">
+        <table class="exam-table">
+          <thead><tr><th scope="col">Format</th><th scope="col">Questions</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead>
+          <tbody>
+            {% for name, cell in formats %}<tr><td>{{ cell.label }}</td><td>{{ cell.attempts }}</td><td>{{ cell.points }}/{{ cell.possible }}</td><td>{{ cell.pct }}%</td></tr>{% empty %}<tr><td colspan="4">No objective answers graded yet.</td></tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">Extended writing tasks are scored with a local rubric and shown in each review, not in this objective accuracy table.</p>
+    </section>
+
+    <section class="panel report-panel">
+      <h2>Recent trend</h2>
+      <div class="trend-list">
+        {% for point in trend %}
+          <a class="trend-row" href="{% url 'examcenter-review' point.run.token %}">
+            <span class="trend-label"><strong>{{ point.run.paper.title }}</strong><small>{{ point.run.submitted_at|date:"M j, Y" }}</small></span>
+            <span class="bar"><i style="width:{{ point.pct }}%" class="{% if point.run.passed %}good{% else %}low{% endif %}"></i></span>
+            <strong>{{ point.pct }}%</strong>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+{% else %}
+  <div class="panel empty-state"><p>No graded attempts yet. Your report is built only from your own submitted papers and never mixes in other students' results.</p><div class="actions"><a class="primary" href="{% url 'examcenter' %}#categories">Start an exam</a></div></div>
+{% endif %}
+{% endblock %}

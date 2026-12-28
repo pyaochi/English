@@ -1,0 +1,11 @@
+cat-note|101|A note for the cat sitter|35
+Give a helper clear instructions. Say where the food is before you say how much to give. Put one action in each short sentence.
+Your neighbour Jo is looking after your cat. Write a note naming the cat, saying where the food is and giving a feeding time. Ask Jo to check the water.
+Hi Jo,\n[Cat and food location]\n[Time and action]\n[Water request]\n[Thanks and name]
+bowl, shelf, food, fresh water, in the morning
+Use is for a location. Start instructions with a plain verb such as give or put. Please makes a request polite.
+“Please gives her water” → “Please give her water.” Use the plain verb in an instruction, even when the cat is female.
+Hi Jo,\nMy cat is called Pip. Her food is on the kitchen shelf. Please give her one bowl at six this evening. Check her water too.\nThank you for your help!\nAna
+Pip introduces the cat before her is used. The shelf tells Jo where to look. One bowl and six this evening answer separate questions about amount and time.
+The cat, food location, time and water request are clear.|Instructions start with plain verbs.|The reader can follow the steps in order.|A greeting and thanks suit a friendly note.
+cat food water bowl shelf give

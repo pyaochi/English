@@ -1,0 +1,42 @@
+.write{overflow-wrap:anywhere}
+.write-links,.write .actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.write-links a,.write-box a:not(.primary),.write-box button:not(.primary),.write .guide-card strong{color:var(--brand);font-size:14px;font-weight:750}
+.write-cover{background:linear-gradient(113deg,#9f361c,#c64b21 65%,#ed8230)}
+.write-cover:after{background-image:url(writing.svg);width:32%}
+.write-cover h1,.write-cover p{max-width:66%}
+.write-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;padding:18px 8px;text-align:center;font-size:14px;color:var(--muted)}
+.write-stats div{padding:0 8px}
+.write-stats div+div{border-left:1px solid var(--edge)}
+.write-stats b{display:block;color:var(--ink);font-size:24px}
+.write .guide-card strong{display:block;margin-top:18px}
+.workbench{display:grid;grid-template-columns:1fr 1.12fr;gap:18px;align-items:start;margin-top:24px}
+.write-box{min-width:0;padding:clamp(16px,2.3vw,32px)}
+.write-box p{line-height:1.75;margin:10px 0 20px}
+.write-box h3{margin-top:24px}
+.write-box .notice h3,.write-box .notice p:last-child{margin:0}
+.write-box details,.version{border-top:1px solid var(--edge);padding:16px 0}
+.write-box summary{font-weight:750;color:var(--brand)}
+.write-box summary:after{content:"+";margin-left:auto}
+.write-box details[open]>summary:after{content:"−"}
+.write-box .manuscript,.write-box textarea{font:18px/1.75 Georgia,serif;white-space:pre-wrap}
+.write-box .notes textarea{background:var(--paper);max-height:65vh;min-height:220px}
+.write-box .primary{margin:14px 0;width:fit-content}
+.write-box .actions{justify-content:flex-start;gap:20px}
+.write-box [hidden]{display:none}
+.write-box small{display:block;font-size:13px;margin:6px 0}
+.write-box .notes p,.version p{color:var(--muted);font-size:14px}
+.version{justify-content:space-between;margin-top:12px}
+.version p{margin:0}
+.revision{padding:14px 16px;background:var(--tint);margin-top:16px;border-radius:12px}
+.revision p{margin:4px 0 12px}
+.write-box table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+.write-box th,.write-box td{text-align:left;border-bottom:1px solid var(--edge);padding:10px 4px}
+@media(max-width:850px){
+ .write .finder input{flex:1 1 130px}
+ .workbench{grid-template-columns:100%}
+ .write-stats{font-size:12px}
+ .write-cover h1{max-width:100%}
+ .write-cover:after{top:auto;bottom:6%;height:36%;width:28%}
+ .write-cover .meter{max-width:70%;flex-wrap:wrap}
+ .write .finder select{max-width:100%}
+}

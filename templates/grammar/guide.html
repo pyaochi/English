@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="article panel guide-body">
+  <div class="between">
+    <a href="/grammar/">← Grammar library</a>
+    {% if user.is_authenticated %}
+      <form class="actions" method="post" action="{% url 'personal' lesson.key %}">{% csrf_token %}
+        {% if bookmarked %}<button name="action" value="unbookmark">Remove bookmark</button>{% else %}<button name="action" value="bookmark">Bookmark</button>{% endif %}
+      </form>
+    {% endif %}
+  </div>
+  <div><small>{{ lesson.unit.module.course.level }} · {{ guide.topic }}{% if lesson.key in done %} · ✓ Completed{% endif %}</small>
+    <h1>{{ lesson.title }}</h1>
+    <p><b>Learning objective:</b> {{ guide.objective }}</p>
+  </div>
+  <div class="actions"><a href="#practice">Practice ↓</a><a href="quiz/">Short quiz</a><a href="assessment/">Full assessment</a></div>
+  <blockquote>{{ lesson.concept }}</blockquote>
+  <section><h2>How it works</h2>{{ guide.detail|linebreaks }}</section>
+  <section><h2>Examples</h2><ul>{% for example in examples %}<li>{{ example }}</li>{% endfor %}</ul></section>
+  <section><h2>Use it in real life</h2><p>{{ lesson.task }}</p></section>
+  <section id="practice"><h2>Guided practice</h2>
+    <form method="post" action="#practice">{% csrf_token %}
+      {% for question in questions %}
+        {% include "options.html" with name=question.pk %}
+        {% if checked %}<div class="notice"><b>{% if question.right %}Correct!{% else %}Try again.{% endif %} {{ question.good }}</b><br>{{ question.explanation }}</div>{% endif %}
+      {% endfor %}
+      <button class="primary">Check answers</button>
+    </form>
+  </section>
+  <section><h2>Common mistakes</h2>
+    {% for q in questions %}
+      <div class="comparison"><s>✗ {{ q.bad }}</s><b>✓ {{ q.good }}</b><p>{{ q.explanation }}</p></div>
+    {% endfor %}
+  </section>
+  {% if guide.independent %}
+    <section><h2>Independent exercise</h2>
+      <p>{{ guide.independent }}</p>
+      <details><summary>Check your work</summary><p>{{ guide.solution }}</p></details>
+    </section>
+    <section><h2>Remember</h2><p>{{ guide.summary }}</p></section>
+  {% endif %}
+  <h2>Test your understanding</h2>
+  <a class="row panel grammar" href="quiz/"><div class="tile">{% include "icon.html" with icon="target" %}</div><div><h3>Short quiz</h3><small>3 questions · Feedback after submission</small></div>{% include "icon.html" with icon="chevron-right" %}</a>
+  <a class="row panel vocabulary" href="assessment/"><div class="tile">{% include "icon.html" with icon="award" %}</div><div><h3>Full assessment</h3><small>Mastery checkpoint · 10 questions · Score 80% to complete this lesson</small></div>{% include "icon.html" with icon="chevron-right" %}</a>
+  {% if scores %}<h3>Recent attempts</h3>{% for result in scores %}<p>{% if result.attempt.exam_id == guide.quiz_id %}Quiz{% else %}Assessment{% endif %} · {{ result.graded_at|date }} · {{ result.score }} / {{ result.maximum }}</p>{% endfor %}{% endif %}
+</article>
+{% endblock %}

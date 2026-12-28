@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero grammar-cover">
+  <div class="badge">{% include "icon.html" with icon="book-open-text" %} A1 – C2 · Reference library</div>
+  <h1>Grammar Learning Center</h1>
+  <a href="/workshops/course/" class="primary">In-depth lessons →</a>
+  <p>Explore a rule, try it in context and check your understanding.</p>
+  <div class="meter"><progress value="{{ mastered }}" max="{{ total|default:1 }}" aria-label="Grammar progress"></progress>{{ mastered }} / {{ total }} completed</div>
+</section>
+<form class="finder" role="search">
+  <input type="search" name="q" placeholder="Search rules, examples or topics…" value="{{ query }}" maxlength="120" aria-label="Search grammar">
+  <select name="topic" aria-label="Topic">
+    <option value="">All topics</option>
+    {% for t in topics %}<option {% if t == topic %}selected{% endif %}>{{ t }}</option>{% endfor %}
+  </select>
+  <input type="hidden" name="level" value="{{ level }}">
+  <button class="primary">Search</button>
+</form>
+<div class="filters">
+  <a href="{% querystring level=None page=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+  {% for l in levels %}<a href="{% querystring level=l.pk page=None %}" title="{{ l }}" {% if level == l.pk %}aria-current="page"{% endif %}>{{ l.pk }}</a>{% endfor %}
+</div>
+<div class="section-heading">
+  <h2>{{ guides.paginator.count }} lesson{{ guides.paginator.count|pluralize }}</h2>
+  {% if query or topic or level %}<a href="/grammar/">Clear filters</a>{% else %}<a href="/path/">Learning path →</a>{% endif %}
+</div>
+<div class="guide-grid">
+  {% for g in guides %}
+    <a href="{% url 'guide' g.lesson.key %}" class="panel guide-card {% cycle 'grammar' 'vocabulary' 'reading' 'writing' 'speaking' 'listening' %}">
+      <div class="between">
+        <span class="tag">{{ g.lesson.unit.module.course.level_id }}</span>
+        <small>{{ g.topic }}</small>
+        {% if g.lesson.key in done %}{% include 'icon.html' with icon="circle-check-big" %}{% else %}{% include 'icon.html' with icon="chevron-right" %}{% endif %}
+      </div>
+      <h3>{{ g.lesson.title }}</h3>
+      <p>{{ g.objective }}</p>
+    </a>
+  {% empty %}<p>No matching lessons. Try a shorter search or clear the filters.</p>{% endfor %}
+</div>
+{% if guides.has_other_pages %}
+<div class="section-heading">
+  {% if guides.has_previous %}<a href="{% querystring page=guides.previous_page_number %}">← Previous</a>{% endif %}
+  <small>Page {{ guides.number }} of {{ guides.paginator.num_pages }}</small>
+  {% if guides.has_next %}<a href="{% querystring page=guides.next_page_number %}">Next →</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

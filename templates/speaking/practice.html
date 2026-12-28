@@ -1,0 +1,87 @@
+{% extends "speaking/base.html" %}
+{% block session %}
+<div class="voice-links"><a href="{% url 'speaking' %}">← Speaking center</a>
+  {% if turns %}<a href="{% url 'speaking-task' lesson.slug %}">New session →</a>{% endif %}
+</div>
+<h1>{{ lesson.title }}</h1>
+<p class="intro">{{ lesson.level_id }} · {% if lesson.repeat %}Pronunciation drill{% else %}Guided conversation{% endif %} · {{ turns|length }} of {{ total }} turns complete</p>
+<div class="voice-settings">
+  <label>Voice <select id="voice-lang"><option value="en-GB">British English</option><option value="en-US">American English</option></select></label>
+  <label>Speed <select id="voice-rate"><option value="0.9">Normal</option><option value="0.68">Slow</option><option value="1.1">Fast</option></select></label>
+  <button type="button" id="voice-quiet" hidden>Stop audio</button>
+  <small role="status" id="voice-alert"></small>
+</div>
+<div class="voice-columns">
+  <article class="panel voice-box">
+    <h2>Technique</h2><p>{{ lesson.focus }}</p>
+    <p>{{ lesson.practice }}</p>
+    <h3>Listen &amp; practise</h3>
+    <div class="voice-samples {% if lesson.slug == 'alphabet' %}letters-grid{% endif %}">
+      {% for phrase, hint in lesson.examples %}
+        <button type="button" data-say="{{ phrase }}" {% if lesson.slug == 'alphabet' %}data-letter{% endif %}>
+          {% include "icon.html" with icon="volume-2" %}<span>{{ phrase }}<small>{{ hint }}</small></span>
+        </button>
+      {% endfor %}
+    </div>
+    <small>Voice availability and accent depend on your device. IPA examples follow common British pronunciations.</small>
+    {% if previous %}
+      <details><summary>Recent sessions</summary>
+        {% for s in previous %}<a class="session-link" href="{% url 'speaking-session' lesson.slug s.token %}">{{ s.turns|length }}/{{ total }} · {{ s.turns.0.text|truncatechars:45 }} →</a>{% endfor %}
+      </details>
+    {% endif %}
+  </article>
+  <section class="panel voice-box" id="practice">
+    {% if latest %}
+      <h2>{% if current %}Turn {{ turns|length }} review{% else %}Session complete{% endif %}</h2>
+      {% include "speaking/feedback.html" with turn=latest %}
+    {% endif %}
+    {% if current %}
+      <div class="voice-prompt">
+        <small>Turn {{ number }} of {{ total }}</small>
+        <h2>{{ question }}</h2>
+        {% if lesson.repeat %}<p class="voice-model">{{ current.model }}</p>{% endif %}
+        <button type="button" data-say="{% if lesson.repeat %}{{ current.model }}{% else %}{{ question }}{% endif %}">{% include 'icon.html' with icon='volume-2' %} Listen {% if lesson.repeat %}to model{% else %}to question{% endif %}</button>
+      </div>
+      {% if not lesson.repeat %}
+        <details><summary>Example from the lesson</summary><p>{{ current.model }}</p>
+          <button type="button" data-say="{{ current.model }}">Listen to example</button></details>
+      {% endif %}
+      <form method="post" class="notes" id="voice-form">
+        {% csrf_token %}<input type="hidden" name="turn" value="{{ turns|length }}">
+        <div class="recorder">
+          <div class="voice-buttons">
+            <button type="button" id="record" disabled>{% include "icon.html" with icon="mic" %} Record</button>
+            <button type="button" id="dictate" disabled>Dictate</button>
+            <button type="button" id="stop" hidden>Stop</button>
+            <output id="clock" hidden>0:00</output>
+          </div>
+          <p id="mic-status" role="status">Type your response if the microphone is unavailable.</p>
+          <audio id="playback" controls hidden></audio>
+          <button type="button" id="discard" hidden>Delete recording</button>
+          <small>Record for up to 90 seconds and replay before submitting. Recordings stay in this page and disappear when you leave or submit.</small>
+          <small id="dictation-info">Dictate is a separate take that appends text. Your browser may send audio to its speech service. Check the transcript before submitting.</small>
+        </div>
+        <label for="voice-text">Your response</label>
+        <textarea id="voice-text" name="text" required maxlength="2000" rows="4" placeholder="Dictate or type what you said…"></textarea>
+        <small>Only submitted text is saved in your session or account. Text checks cannot assess accent, stress or pitch.</small>
+        <button class="primary" name="mode" value="local">Check response →</button>
+        {% if available %}
+          <details><summary>AI conversation</summary>
+            <p>Send the current answer, earlier turns in this session and lesson context to OpenAI for tailored feedback{% if number < total %} and a follow-up question{% endif %}. Omit private details. AI suggestions can be wrong.</p>
+            <button name="mode" value="ai">Send to OpenAI →</button>
+          </details>
+        {% elif not lesson.repeat %}
+          <small>Guided mode uses prepared questions and local language checks. AI conversation requires a configured service and sign-in.</small>
+        {% endif %}
+      </form>
+    {% else %}
+      <p>You finished all {{ total }} turns. Try again using one suggestion from your feedback.</p>
+      <a class="primary" href="{% url 'speaking-task' lesson.slug %}">Practise again →</a>
+    {% endif %}
+    {% for turn in turns %}
+      {% if not forloop.last %}<details><summary>Review turn {{ forloop.counter }}</summary>{% include "speaking/feedback.html" %}</details>{% endif %}
+    {% endfor %}
+  </section>
+</div>
+<script src="/static/speaking.js" defer></script>
+{% endblock %}

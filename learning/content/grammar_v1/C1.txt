@@ -1,0 +1,87 @@
+#unreal-past|Modals and conditionals|Third and mixed conditionals
+Match an unreal condition and its consequence to their actual time frames.
+The third conditional imagines a different past. Mixed conditionals link an unreal situation at one time to an outcome at another.
+Use if plus past perfect with would, could or might have plus past participle for an unrealized past consequence. Would typically presents an expected consequence; might leaves it open. In formal writing, invert had and omit if.\nA past choice can explain a present state: if I had trained, I would be fitter now. A continuing characteristic can explain a missed past opportunity: if I were less shy, I would have spoken. Match each clause to its own time.
+Had I known, I would have stayed.|If we had saved more, we could afford it now.|If I spoke Japanese, I could have translated yesterday.
+Write a project retrospective. Contrast one missed past opportunity with a present consequence that still matters.
+If I [had known/would have knew], I would have called.|Use past perfect in the ordinary unreal past condition.
+Had she left earlier, she would [have arrived/has arrived] on time.|Would selects base have plus a past participle.
+If he had taken the job, he [would be/would have been yesterday] in Rome now.|Now requires a present result.
+If we had booked, we might [have saved/have save] money.|A modal perfect takes a participle.
+[Had/Did] I noticed, I would have intervened.|Formal inversion moves perfect had before the subject.
+If they [had listened/have listened] then, they would know now.|The condition is an unreal past event.
+“I would have helped” refers to [an unrealized past action/a scheduled future event] in a third conditional.|Would have plus participle looks back.
+If she were more patient, she [would have waited/will wait] yesterday.|A continuing trait explains a past result.
+If we’d known then, we’d have stayed. The first ’d means [had/would].|Known is a participle following had.
+In “we’d have stayed”, ’d means [would/had].|Would is followed by base have.
+If I had not missed it, I [could have won/could won].|Could have won describes a lost possibility.
+“Had they asked” is equivalent to [if they had asked/if they ask].|Inversion preserves the past perfect.
+For a less certain result use [might have succeeded/would certainly have succeeded].|Might leaves success open.
+“If I had moved then, I would live there now” is [mixed/zero].|Past condition and present result have different time frames.
+If she had set an alarm, she [might have arrived/might arrived] on time yesterday.|An unreal past possibility uses might have plus a participle.
+
+#modal-perfects|Modals and conditionals|Modal perfects and past deductions
+Distinguish past inference, criticism, unnecessary actions and unrealized possibilities.
+Modal plus have plus past participle lets you judge an earlier situation from a later viewpoint.
+Must have expresses a strong positive inference; can’t have usually rules a possibility out. May, might and could have leave alternatives open. Should have often criticizes a failure but can also describe an expected result.\nNeedn’t have done normally implies that an unnecessary action occurred. Didn’t need to says there was no necessity and leaves actual performance open without more context. Had to expresses past obligation.
+The lights are out. They must have left.|You needn’t have bought food; we had plenty.|The parcel should have arrived by now.
+Explain why a colleague missed a call. Offer one possibility, one deduction and one suggestion about what could have been done differently.
+She must have [forgotten/forgot] the appointment.|Use the past participle after perfect have.
+You should [have/of] checked first.|Should’ve is a contraction of should have.
+I saw him abroad, so he [can’t have been/must have been] at home at that instant.|The evidence rules out his presence at home.
+“She might have left” expresses [possibility/certainty].|Might does not settle the claim.
+“You needn’t have paid” normally implies [you paid/you certainly did not pay].|The payment occurred but was unnecessary.
+“I didn’t need to call” alone [leaves the action open/proves I called].|It negates necessity, not performance.
+Past obligation: we [had to/must have] show ID.|Had to takes the base verb and expresses a requirement.
+They could have [taken/took] another route.|Taken is the participle.
+“You should have warned me!” often expresses [criticism/permission].|It points to a missed duty.
+The train should have arrived by now. This can express [expectation/prohibition].|Should can indicate a likely outcome.
+He may [have been/has been] delayed.|A modal selects base have.
+“Must have misunderstood” expresses [a strong inference/a command to misunderstand].|Must assesses a past explanation here.
+For a possible past cause use [might have failed/might failed].|Past reference requires perfect have.
+Her coat is gone; she must have [left/leaving].|Left is the participle of leave.
+“You could have asked!” can express [reproach/a ban on asking].|The speaker points out a missed opportunity to seek help.
+
+#inversion|Advanced structures|Negative and restrictive inversion
+Use auxiliary–subject inversion after fronted negative and restrictive expressions.
+Fronting a negative expression can put emphasis on a restriction and trigger question-like word order.
+After never, seldom, little in its negative sense or under no circumstances, place the finite auxiliary before the subject. If none is present, insert do, does or did and restore the base verb. Invert be directly.\nWith only after or not until plus a clause, invert the following main clause, not the subordinate clause. A negative subject like nobody does not trigger this rule. Hardly pairs conventionally with when; no sooner with than.
+Never have I seen such care.|Only after he left did I understand.|Not a single person complained.
+Emphasize a safety warning in a formal notice, then rewrite it in neutral subject-first order.
+Rarely [do we see/we see] such patience.|Fronted rarely triggers inversion with do.
+Only when it stopped [did we leave/we left].|Invert the main clause after the time condition.
+Never [has she/she has] complained.|Move the perfect auxiliary before the subject.
+Seldom does he [speak/speaks] first.|Does carries agreement.
+Under no circumstances [may you/you may] enter.|The fronted negative phrase triggers modal inversion.
+No sooner had we sat down [than/when] the alarm rang.|No sooner conventionally pairs with than.
+Hardly had I arrived [when/than] it began.|Hardly normally pairs with when.
+Not until she [arrived/did she arrive] did we begin.|The subordinate time clause keeps ordinary order.
+Only Ben [knew/did Ben know] the answer.|Only modifies the subject, so no inversion occurs.
+Little [did I know/I knew] what awaited me.|Negative little requires do support here.
+At no point [was he/he was] alone.|Invert finite be.
+Nobody [called/did nobody call].|Nobody already serves as the subject.
+Not only [did she win/she won], but she broke the record.|The initial negative expression triggers inversion.
+Only after the review [could we/we could] publish.|Fronting the restrictive adjunct moves could.
+On no account [should visitors/visitors should] touch the exhibits.|A fronted prohibition triggers inversion.
+
+#participles|Advanced structures|Participle clauses and reduced relatives
+Compress related information without creating a dangling modifier.
+Participles can describe a noun or connect circumstances to a main action.
+An ing clause often carries an active meaning; a past participle often has passive or resultative force. Having plus past participle marks an earlier event. In a supplementary opening participle clause without its own subject, the understood subject normally matches the main subject.\nIn reduced relatives, match the participle to the noun it modifies. “People waiting” corresponds to people who are waiting; “forms received” to forms that were received. Do not reduce if it obscures time or agency.
+Having checked the map, we turned east.|Damaged in transit, the bowls were returned.|Applicants living abroad may apply online.
+Shorten a report about a review panel. Keep the reviewer as the subject of both the opening participle and the main clause.
+Walking home, [I noticed the rain/the rain surprised my umbrella].|The main subject should be the walker.
+The documents [signed/signing] by the director are ready.|The documents received the action.
+Having [finished/finish] lunch, we left.|Perfect having requires a participle.
+Passengers [waiting/waited by] outside should enter.|The passengers perform the waiting.
+[Written/Writing] in 1920, the novel reflects its era.|The novel was written by someone.
+Having been [warned/warning] twice, he stopped.|The passive uses been plus past participle.
+“Having left” normally indicates [an earlier action/a future obligation].|Perfect aspect marks anteriority.
+The woman [carrying/carried by] a suitcase waved.|The woman carries the suitcase.
+“Built in 1850, the house…” has [passive/active agent] meaning.|The house was built.
+After reading the file, [we revised our estimates/the estimates seemed wrong].|We can read; estimates cannot.
+The samples [collected/collecting] by staff were frozen.|By staff identifies the agent.
+Not [knowing/known] the address, I called.|I am the one lacking knowledge.
+“Those invited” means those [who were invited/who invited someone].|The participle has passive force.
+[Having lost/Having lose] my ticket, I queued again.|Lost is the past participle.
+“Students applying late” means students [who apply late/who are applied by staff].|The students perform the action.

@@ -1,0 +1,35 @@
+{% extends "mock/base.html" %}
+{% block mock %}
+<section class="m-banner">
+  <small>IELTS {{ track_name }} · Form 01</small>
+  <h1>Full mock examination</h1>
+  <p>Four skills · 2 hours 43 minutes of test time. Review your estimated overall band and compare attempts.</p>
+  <form method="post" action="{% url 'mock-create' track 'full' %}">{% csrf_token %}<button class="primary">Read instructions {% include 'icon.html' with icon='arrow-right' %}</button></form>
+</section>
+<h2>Single-skill examinations</h2>
+<div class="m-cards">
+{% for key,minutes in durations.items %}
+<form method="post" class="panel m-box {{ key }}" action="{% url 'mock-create' track key %}">
+  {% csrf_token %}
+  <div class="m-line"><span class="tile">{% if key == "listening" %}{% include "icon.html" with icon="headphones" %}{% elif key == "reading" %}{% include "icon.html" with icon="book-open" %}{% elif key == "writing" %}{% include "icon.html" with icon="pen-line" %}{% else %}{% include "icon.html" with icon="mic" %}{% endif %}</span><small>{{ minutes }} min</small></div>
+  <h3>{{ key|title }}</h3>
+  <p>{% if key == "listening" %}4 recordings · 40 answers{% elif key == "reading" %}3 sections · 40 answers{% elif key == "writing" %}2 tasks · 150 + 250 words{% else %}3 parts · 17 prompts{% endif %}</p>
+  <button class="m-link">Instructions {% include "icon.html" with icon="arrow-right" %}</button>
+</form>
+{% endfor %}
+</div>
+<p>Full and single-skill routes use the same paper. Reading extends the preparation passages. Retakes repeat the form, so familiarity can affect scores.</p>
+<h2 id="history">Examination history</h2>
+<div class="m-line m-links">
+  <a href="?all=1#history" {% if not mode %}aria-current="page"{% endif %}>All</a>
+  {% for code,label in modes.items %}<a href="?mode={{ code }}#history" {% if mode == code %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+</div>
+{% for item in page %}
+<a class="panel m-box m-line m-entry" href="{% if item.completed %}{% url 'mock-report' item.token %}{% else %}{% url 'mock-run' item.token %}{% endif %}">
+  <div><b>{{ item.mode|title }} · #{{ item.pk }}</b><br><small>{{ item.created|date:"j M Y, H:i" }}</small></div>
+  <strong>{% if item.completed %}{% if item.overall != None %}{{ item.overall|floatformat:1 }} · Review{% else %}Complete ratings{% endif %}{% else %}Continue {{ item.stage }}{% endif %} →</strong>
+</a>
+{% empty %}<p>No examinations in this view.</p>{% endfor %}
+<div class="m-line m-links">{% if page.has_previous %}<a href="{% querystring page=page.previous_page_number %}#history">Newer</a>{% endif %}{% if page.has_next %}<a href="{% querystring page=page.next_page_number %}#history">Older</a>{% endif %}</div>
+{% if not user.is_authenticated %}<p>Guest history stays in this session. Register to transfer it to a new account. Signing in to an existing account switches to its own history.</p>{% endif %}
+{% endblock %}

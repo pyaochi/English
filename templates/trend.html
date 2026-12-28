@@ -1,0 +1,5 @@
+{% if trend.change %}
+  <small>Previous equal period: {{ trend.previous }} ({{ trend.prior_count }} observations) · Change: {{ trend.change }} (percentage points)</small>
+{% elif trend.count or trend.prior_count %}
+  <small>A comparison needs scores in both periods.</small>
+{% endif %}

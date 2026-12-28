@@ -1,0 +1,242 @@
+a2-since-move|New neighbours|How long have you lived here?
+Ask about a situation that began in the past and continues now.
+You moved into a flat in March. It is June and you still live there. Your neighbour wants to know how long this has been your home.
+Use have or has with the past participle, a verb form such as lived or known. Use for with the length of time and since with the starting point. Ask How long have you lived here? If you give the date of a finished move, use the past simple instead: I moved here in March.
+I’ve lived here for three months.|Sara has known Jo since school.|When did you move in? Last May.
+“I live here since March” misses the link to the past. Say “I’ve lived here since March.” Do not use since before a length like three weeks.
+Imagine you still live in a town you moved to exactly two years ago. Write the date of the move. Ask and answer two questions, one about the move and one about the time since then.
+Use since to name the start and for to measure the time. A move is an event; living somewhere can continue.
+We’ve lived upstairs [since/for] January.|January gives the start of the period.
+She’s worked at the café [for/since] six months.|Six months measures a length of time.
+How long [have/are] you known the people next door?|Known needs have to link past and present.
+Dan [has/have] lived here since birth.|One person takes has before lived.
+When did you [move/moved] into this street?|Did carries the past time in this question.
+I’ve had this key [since/for] the day we moved in.|The day of the move is a starting point.
+We [met/have met] our neighbours last Tuesday.|Last Tuesday gives a finished time.
+My aunt has [known/knew] the owner for years.|Use known, the participle, after has.
+“I’ve lived here for a year.” Which question does this answer? [How long have you lived here?/How far is your home?]|A year tells us duration rather than distance.
+The shop has been empty [for/since] a long time.|A long time gives a duration.
+Choose a starting point after since: The twins have shared a room since [2022/four years].|A year on the calendar marks a start.
+Which says the stay continues now? [We’ve been here since Monday./We left on Monday.]|Have been here since Monday connects the stay to now.
+My parents [have/has] owned this house for ten years.|Parents is plural and takes have.
+I [bought/have bought] my first flat in 2018.|The year places the purchase in a finished past period.
+I moved in exactly six weeks ago and still live here. I’ve lived here [for six weeks/since six weeks].|Six weeks gives the length of the stay.
+
+a2-floor-plan|New neighbours|Reading a building directory|reading
+Use a floor list and a separate entrance note to find the right door.
+The directory reads “West door: flats 1–6. East door: flats 7–12. Both sides: ground floor, first two flats; first floor, next two; second floor, last two. Lift at east door only. No inside route between sides. Office: west door, ground floor.”
+A directory is a list that helps you find a person or place. A range like 7–12 includes both end numbers. Find the door first. Then count pairs of flats on that side. Ground floor means street level here. A lift takes you between floors, but it cannot take you across the building.
+Flat 2 is at the west door on the ground floor.|Flats 7 and 8 are the first pair on the east side.|For flat 10, take the east door and go up one floor.
+“First two flats” and “first floor” mean different things. The first pair is at street level. The next pair is one floor above it.
+Draw two columns for the doors and three rows for the floors. Fill in all twelve flat numbers. Write a message explaining how to reach flat 11.
+Choose a side, then a pair of numbers. Check the travel notes before suggesting the lift.
+@reference West door: flats 1–6. East door: flats 7–12. Both sides: ground floor, first two flats; first floor, next two; second floor, last two. Lift at east door only. No inside route between sides. Office: west door, ground floor.
+Which door serves flat 1? [West/East]|One starts the west range.
+Does the west range include flat 6? [Yes/No]|Six is the last number in that range.
+What is the first flat number on the east side? [7/6]|The east list begins at seven.
+How many flats are on each floor on one side? [Two/Four]|Each side has one pair per floor.
+Which entrance has a lift? [East/West]|Only the east door has lift access.
+Where is the office? [West side at street level/East side on the first floor]|The final line gives west door and ground floor.
+Which pair shares the west first floor? [3 and 4/1 and 2]|Three and four follow the ground-floor pair.
+You need flat 8. Should you go upstairs? [No/Yes]|Seven and eight are at street level.
+Which flat is on the east first floor? [9/11]|Nine starts the second east pair.
+Flat 5 is on which floor? [Second/Ground]|Five and six are the last west pair.
+Can you walk indoors from the east lift to flat 4? [No/Yes]|There is no inside route across the building.
+Which flat shares a floor and door with flat 12? [11/6]|Eleven and twelve form the last east pair.
+You enter by the west door for flat 7. What must you change first? [The entrance/The floor only]|Flat seven is on the other side.
+How many flats in total are at street level? [Four/Two]|Two sides each have two ground-floor flats.
+Does the directory give office hours? [No/Yes]|It gives the office location but no times.
+
+a2-keys|New neighbours|Giving instructions for a spare key|writing
+Write a short message that makes clear who keeps a key and when it must come back.
+A friend will water your plants while you are away. There are two keys and only one opens the front door. Your note must help your friend choose the right one.
+A spare key is an extra key. A label is a small piece of paper or plastic with a name or number. In your message, identify the key by its label. Use keep for the time your friend can hold it and give back for the return. When two people are in a sentence, repeat a name if her or him could mean either person.
+Please collect the spare key from Eve.|The one with the blue label opens my front door.|Keep it until Sunday. Give it back to Eve on Monday.
+“Ask May to give her the key” is unclear if two women are waiting. Write “Ask May to give Rosa the key.” Do not put a private door code on a public notice.
+Write a private note to a friend. The spare key has a yellow label and Lee has it. Ask your friend to collect it on Thursday and give it to you on Sunday.
+Identify the key, name the person to collect it from and state the return plan. Use names when a pronoun could confuse the reader.
+What is a spare key? [An extra key/A broken lock]|Spare means extra and ready for use.
+Which detail helps a friend choose between two keys? [A blue label/The size of the garden]|A label can mark one key.
+“Collect it from Eve.” Who has it before collection? [Eve/The friend collecting it]|From names the person holding it first.
+Which verb asks someone to hold the key for a time? [Keep/Throw away]|Keep means continue to have it.
+You borrowed a key. Which instruction ends the loan? [Give it back./Keep it for another week.]|Back shows it goes to an earlier holder.
+“The one with the red label opens the gate.” What does one replace in a note about keys? [Key/Gate]|One stands for one of the keys.
+Write the natural order: Please [give it back/give back it] tomorrow.|Put the short pronoun it before back.
+“Get the key from Jo and take it to Bo.” Who gets the key at the end? [Bo/Jo]|To names the final receiver.
+Which line gives a clear return time? [Return it by six on Monday./Return it later.]|The day and hour give a clear limit.
+“Keep it until Friday.” Is Tuesday of the same week inside that period if you got it on Monday? [Yes/No]|Tuesday comes between Monday and Friday.
+Which note makes the receiver clear when Kim and Eva are waiting? [Give the key to Eva./Give the key to her.]|A name tells the reader which person.
+The key opens the back door only. Which instruction fits? [Use it at the back./Use it at either door.]|Only limits the key to one door.
+Choose a safe public reminder. [Please contact me about the key./Here is my private door code.]|A private conversation can keep entry details out of public view.
+“Leave the key with the caretaker.” Should you keep it after meeting the caretaker? [No/Yes]|Leave it with someone means they keep it.
+Which closing asks your friend to confirm the return? [Can you message me when you give it back?/What colour are the plants?]|The message tells you the return is complete.
+
+a2-house-rules|New neighbours|Using a shared laundry room|reading
+Connect a booking rule, a time limit and a cleaning instruction to the right part of a visit.
+The door notice says “Book one hour per flat each day. Write your flat number on the sheet. If you are ten minutes late, another resident may use the machine. Take clothes out before your hour ends. Clean the filter after use. Last booking starts at 7 pm.”
+A resident is someone who lives in the building. A booking saves a time for you. Per flat gives one limit to everyone in the same home. A filter catches small pieces of material from clothes. Notice the difference between may, which gives a choice, and an instruction such as clean the filter, which gives a job.
+Two people in one flat share one hour.|For a six o’clock booking, arrive before ten past six.|After the wash, take your clothes out and clean the filter.
+The last booking starts at seven. Seven is not the time when the last hour ends. Look at the verb beside the time.
+Write a plan for a booking from five to six. Say what to write, when to arrive, what to remove and what to clean.
+Check who shares the time, when someone else can use it and what must be done before leaving.
+@reference Book one hour per flat each day. Write your flat number on the sheet. If you are ten minutes late, another resident may use the machine. Take clothes out before your hour ends. Clean the filter after use. Last booking starts at 7 pm.
+Who is a resident here? [A person living in the building/A person passing in the street]|Residents have their homes in the building.
+What goes on the booking sheet? [A flat number/A list of clothes]|Write your flat number is the instruction.
+How much time can one flat book each day? [One hour/One hour for each person]|Per flat gives the whole home one hour.
+Which part catches small pieces from clothes? [The filter/The booking sheet]|The filter collects material during use.
+What time does the last booking begin? [7 pm/8 pm]|Starts at seven gives the beginning.
+Two friends share a flat. Can they each book a separate full hour today? [No/Yes]|They share the same daily limit.
+Your booking starts at 3 pm. At what time does the ten-minute rule first apply? [3:10 pm/3:01 pm]|Ten minutes after three is ten past three.
+You are twelve minutes late. Must another resident take your place? [No/Yes]|May allows another person to use the machine without requiring it.
+Your hour ends at 5 pm. When should your clothes be out? [Before five/At half past five]|Before your hour ends is the limit.
+Which job comes after using the machine? [Clean the filter./Choose a new flat number.]|After use tells you when to clean.
+When does the final one-hour booking finish? [8 pm/7 pm]|Add an hour to the seven o’clock start.
+If five minutes have passed, has the stated late limit been reached? [No/Yes]|Five minutes is less than ten.
+Which action saves your time on the machine? [Making a booking/Leaving a basket on the floor]|The notice asks residents to use the booking sheet.
+Can the same flat book an hour again tomorrow? [Yes/No]|The limit applies separately each day.
+Does the notice give a washing price? [No/Yes]|There is no money amount in the rules.
+
+a2-sound-reply|New neighbours|Responding to a noise complaint|speaking
+Respond calmly to a complaint, check the source and offer a specific change.
+Someone knocks at your door and says the music is keeping a child awake. You want to help without starting an argument.
+A complaint tells you about a problem. Start by showing you heard it: “I’m sorry about the noise.” If you are unsure, check the detail: “Is it the music or the chairs?” Turn down means make a sound quieter. Turn off means stop the sound completely. Use I’ll for a decision you make now. Ask whether the change helps.
+I didn’t know you could hear it downstairs.|I’ll turn the music down now.|Is that better, or can you still hear it?
+“I’ll turn it up” makes the sound louder. Also keep it between the two parts: “I’ll turn it down”, not “I’ll turn down it”.
+Act out a complaint about chairs moving on a hard floor. Check which room is noisy, say what you will change and ask if the noise is better.
+Listen, check what is wrong and name one action. Ask if it worked before ending the conversation.
+Someone says “Your music is too loud.” What is the problem? [Noise/Cold air]|Too loud means there is too much sound.
+Which reply shows you heard the complaint? [I’m sorry about the noise./What a nice day!]|The apology directly names the problem.
+Make the radio quieter but keep it playing. [Turn it down./Turn it off.]|Down reduces sound while off stops it.
+You decide to help now. Say [I’ll move the chair./I moved the chair last year.]|I’ll signals a decision made now.
+Check the result: [Is that better?/What’s your surname?]|Better asks whether the problem has improved.
+The neighbour wants silence. Which action stops the television sound completely? [Turn the television off./Turn the volume up.]|Off stops the television and its sound.
+Choose the right order with a pronoun. [I’ll turn it down./I’ll turn down it.]|The pronoun goes between turn and down.
+“It’s keeping me awake.” What can the neighbour not do? [Sleep/Find the door]|Awake means not asleep.
+Two sounds are coming from your flat. Ask which one is a problem. [Is it the music or the washing machine?/Is your flat big?]|The alternatives help identify the source.
+“I can still hear it.” Has the sound gone completely? [No/Yes]|Still means it continues now.
+“It’s much quieter now.” What changed? [The sound became softer./The sound became louder.]|Quieter means making less sound.
+Which promise includes a clear time? [I’ll stop the work at six./I’ll stop sometime.]|At six says exactly when.
+Someone asks you to stop moving furniture. Choose a useful reply. [I’ll leave the rest until tomorrow./I’ll bring another chair across now.]|Leaving it until tomorrow stops the movement now.
+“Sorry about the noise upstairs.” Where is the noise? [On a higher floor/Under the building]|Upstairs means on a higher floor.
+Your neighbour says “That’s better, thanks.” Which closing fits? [I’m glad that helped./I’ll make it louder again.]|The neighbour confirms that the change helped.
+
+a2-still-yet|Keeping in touch|Still waiting or already home?
+Use still, already and yet to give a short update.
+A visitor is on the way. One friend is waiting at the door and another wants to know if the visitor is inside.
+Still means something continues. Put it after be or before an ordinary action verb: she is still outside; she still lives nearby. Already says something has happened before now, sometimes earlier than expected. Yet often goes at the end of a question or negative sentence about an expected event. Not yet leaves the possibility open.
+I’m still at the station.|The guests have already arrived.|Have you eaten yet? Not yet.
+“I still am outside” can put special stress on am. For a normal update say “I’m still outside”. Put yet at the end in “He hasn’t called yet.”
+Write three updates about a train trip. You are waiting, your friend has bought tickets early and the train has not arrived. Use a different time word in each update.
+Choose still for a continuing situation, already for something done and yet to ask about or wait for an expected change.
+I started waiting an hour ago. I haven’t left the stop and I’m [still/no longer] waiting for the bus to arrive. I’ll wait another minute.|Still shows the wait continues.
+Have the visitors arrived [yet/still]?|Yet can end a question about an expected arrival.
+I’ve [already/yet] paid, so please don’t charge me again.|Already shows payment is complete.
+“Not yet.” Is the expected job finished now? [No/Yes]|Not yet leaves the job unfinished for now.
+Choose the neutral order with be. [Tom is still asleep./Tom still asleep is.]|Still follows is in this update.
+Which update suggests the shop may open later today? [It hasn’t opened yet./It closed for good last week.]|Yet leaves open the possibility of a change.
+Which sentence says a situation continues? [I still work here./I left this job in May.]|Still shows the job continues now.
+“It’s only seven and she’s already here.” What surprises the speaker? [She arrived early./She never arrived.]|Only seven and already suggest an earlier arrival than expected.
+We needed two chairs yesterday. Nothing has changed. We [still need/no longer need] two chairs.|Still shows that the need continues.
+“Has the concert started yet?” Give a short negative answer. [Not yet./Yes, just now.]|Not yet means the start is still expected.
+“They’ve already left.” Are they waiting here now? [No/Yes]|Already left means their departure has happened.
+Which player continues a Friday habit? [Sam still plays on Fridays./Sam used to play on Fridays.]|Still before plays shows the habit continues.
+“Have you had lunch yet?” Choose the reply that means lunch is still to come. [I’m still waiting for my food./I’ve already eaten.]|Still waiting means the food has not arrived.
+“We’re still in the queue.” Have we reached the end and left it? [No/Yes]|Still in the queue means the wait continues.
+Which update tells a friend the job is complete? [I’ve already posted it./I haven’t posted it yet.]|Already posted reports a completed action.
+
+a2-bring-take|Keeping in touch|Bringing things here and taking them there
+Choose bring or take when giving simple instructions from a clear place.
+You are at home. You ask a friend to come to your house with a game. Later you ask your brother to carry a letter away from home to the post office.
+Bring describes movement towards the speaker or a place the speaker treats as the meeting point. Take often describes movement away to another place. In a phone call, imagine where the speaker will be when the person arrives. With here, bring is usually natural. With away from here, take is usually natural.
+I’m in the kitchen. Bring me a spoon, please.|Take these papers away to the office.|I’ll be at the club. Can you bring your guitar?
+“Bring” does not always mean movement towards the place where you stand now. A host can say “Bring a friend to my party” before arriving there.
+Draw your home, a park and a shop. From home ask someone to carry a parcel away to the shop. Then invite them to meet you in the park with a ball.
+Find the speaker’s chosen meeting point. Use bring towards it and take for a trip away from it.
+I’m waiting here. Please [bring/take away] the bag to me.|The bag moves towards the speaker.
+Move the empty plates away from me. Please [take/bring] them away.|Take away moves the plates from this place.
+“Bring your notebook to my class.” Where should the notebook go? [To the class/Away from the class]|The class is the meeting point.
+“Take this box to the garage.” What must move? [The box/The garage]|The box is the object after take.
+Which small word clearly shows movement away? [Away/Here]|Away points out from the current place.
+The teacher stands at her desk. “Please bring your work here.” Who receives it? [The teacher/Someone outside the school]|Here is the teacher’s desk.
+“Please take the rubbish out of this room.” Where should it finish? [Outside the room/At the speaker’s feet inside]|Out of marks movement to the outside.
+You are hosting a picnic tomorrow. “Can you bring a drink?” What place are you thinking of? [The picnic/The guest’s kitchen only]|The future picnic is the shared meeting point.
+She [brings/bring] her own lunch here every day.|She takes brings for a routine.
+Please take this letter [to/at] the post office.|To gives the destination after take.
+Could you [bring/bringing] me my glasses here?|Could you takes the plain verb bring.
+“Don’t take my book away.” Where does the speaker want it? [Here/At another address]|The speaker asks for no movement away.
+The host says “Bring a friend.” May you arrive with another person? [Yes/No]|The invitation includes a friend coming with you.
+Choose the sentence about movement towards the speaker. [Bring it over here./Take it away from here.]|Over here points to the speaker’s place.
+“He took the parcel to town.” What is the present form of took? [Take/Bring]|Took is the past form of take.
+
+a2-make-call|Keeping in touch|Making, missing and returning calls|vocabulary
+Describe an unsuccessful call and arrange another way to contact someone.
+Your phone shows a missed call from the dentist. You call the office, but the line is busy. You need to explain what happened and decide what to do next.
+Make a call means phone someone. Answer a call means pick up when it rings. A missed call is one you did not answer. Call back means phone someone in return. If the line is busy, another call may be using it. Voicemail is a service where you can leave a recorded message. A text is a written phone message.
+I missed your call while I was driving.|I tried to call back, but the line was busy.|I left a voicemail and sent a text.
+“I lost my phone” means you cannot find the phone. “I missed your call” means you did not answer. You can miss a call while the phone is in your pocket.
+Write three lines to the dentist. Say why you missed the call, describe your second attempt and give a good time to phone again.
+Make a call to start it, answer when it rings and call back after a missed call. Use voicemail for sound and text for writing.
+To start a phone conversation, you [make a call/do a call].|Make goes with a phone call.
+Your phone rings and you pick up. You [answer the call/miss the call].|Answer means pick up and respond.
+What does a missed call show? [You did not answer./You talked for an hour.]|A missed call went unanswered.
+“I’ll call you back.” What will I do? [Phone you in return/Buy a new phone]|Back shows a return call.
+Where can you leave a recorded voice message? [Voicemail/A paper receipt]|Voicemail stores a spoken message.
+“The line is busy.” Can you be sure the person is free to talk now? [No/Yes]|A busy line may be in use.
+Which message can you read without playing sound? [A text/A voice recording]|A text is a written message.
+I missed a call [from/at] the dentist.|From identifies the caller.
+“I lost my phone.” What is missing? [The phone itself/Only an answered call]|Lost means the person cannot find the phone.
+You called twice and nobody answered. Which report is accurate? [I tried to reach them twice./We spoke twice.]|Trying to reach someone does not mean you spoke.
+“Please call back after four.” Is 3:30 the requested time? [No/Yes]|Three thirty comes before four.
+Which action lets the office hear your name later? [Leave a voicemail with your name./End the call without speaking.]|The recording keeps the spoken name.
+Write the past of call: I [called/call] the office yesterday.|Yesterday needs the past form called.
+“My phone was silent, so I missed the call.” Why did I miss it? [I heard no ring./I had no number.]|Silent explains why the ring was not heard.
+Someone requests a written reply. What should you send? [A text message/A spoken voicemail]|A text gives the requested written reply.
+
+a2-rsvp|Keeping in touch|Replying to an invitation with a guest|writing
+Confirm who is coming to an event and answer the host’s questions about food and arrival.
+An invitation says “Please reply by Tuesday. Tell us your guest’s name, whether you need a vegetarian meal and what time you expect to arrive on Saturday.”
+A guest here is the person you bring with you. Reply by Tuesday means send the answer on Tuesday or earlier. The event itself is Saturday. Start with thanks. Say who will attend and use both of us if one detail is true for two people. If your meal choices differ, use names to make the order clear. Around six means about six, not an exact promise.
+Thanks for inviting me. I’d love to come with Ali.|Ali needs a vegetarian meal. I don’t.|We expect to arrive around six on Saturday.
+“We need a vegetarian meal” can leave the host unsure how many meals to prepare. Say “One vegetarian meal for Ali, please” or “We both need vegetarian meals.”
+Reply to the invitation in four sentences. Your guest is Pat. You both need vegetarian food and expect to arrive at about seven. Include a thank-you.
+Check the reply date separately from the event date. Give the guest’s name, the number of special meals and an arrival time.
+@reference Please reply by Tuesday. Tell us your guest’s name, whether you need a vegetarian meal and what time you expect to arrive on Saturday.
+Which day is the event? [Saturday/Tuesday]|The host asks about arriving on Saturday.
+What is the last day to reply on time? [Tuesday/Wednesday]|By Tuesday includes Tuesday and earlier days.
+“Your guest’s name” means the name of [the person you bring/the person who cooks for everyone].|Here a guest comes with the invited person.
+“Around six” means [about six/exactly midnight].|Around makes the time approximate.
+Which opening thanks the host? [Thanks for inviting me./Where is my guest?]|The first words express thanks for the invitation.
+If you reply on Monday, are you on time? [Yes/No]|Monday is before the Tuesday limit.
+Which sentence gives the guest’s name? [I’m coming with Rob./I’m coming with someone.]|Rob supplies the name the host requested.
+“We both need vegetarian meals.” How many meals for these two guests? [Two/One]|Both means each of the two people.
+Only Mia needs vegetarian food. Choose [One vegetarian meal for Mia, please./We both need vegetarian meals.]|One and the name make the quantity clear.
+What does the host want to know about time on Saturday? [When you expect to arrive/When you bought your shoes]|The invitation asks about arrival.
+Which line gives an approximate arrival? [We should be there around eight./We will come on Saturday.]|Around eight gives a time without an exact promise.
+“I’ll be there at seven.” Does this line tell the host your food choice? [No/Yes]|It answers the time question only.
+You are coming alone. Which reply makes this clear? [I’m coming on my own./I’m bringing a guest.]|On my own means without another person.
+Which detail is not requested in the invitation? [Your home address/Your guest’s name]|The host asks for a name, meal and arrival time.
+“Please reply by Tuesday.” Which action must happen by then? [Sending the answer/Arriving at the event]|Reply refers to the answer to the invitation.
+
+a2-indirect-message|Keeping in touch|Passing on a request with ask and tell
+Use ask or tell with a person and an action when passing on a short message.
+You meet a neighbour on the stairs. Her son has left his bike by the door. You want her to give him a message.
+Ask someone to do something usually passes on a request. Tell someone to do something often gives an instruction. In both patterns, put the person before to. Use me, him, her, us or them when you replace a name. To stop an action, put not before to: “Ask him not to block the door.”
+Could you ask Leo to move his bike?|The caretaker told us to use the other entrance.|Please tell them not to leave bags here.
+“Tell to Sam to call” has an extra to. Say “Tell Sam to call.” “Say hello to Sam” uses a different pattern because hello is the message.
+Write two messages for a neighbour to pass on. Ask someone to collect a parcel and tell a group not to leave bikes on the stairs. Replace each name with a pronoun.
+Put the person after ask or tell, then use to plus a plain verb. Put not before to for a negative request.
+Please ask Liz [to phone/phone to] the office.|After the person use to plus the action.
+Tell [him/he] to wait outside.|Him is the object after tell.
+“Ask Ben to help.” Who should help? [Ben/The person giving the original message only]|Ben comes before the action to help.
+Tell the children [not to/to not to] run on the stairs.|Not to introduces the action to avoid.
+Which sounds more like a request for a favour? [Ask Jo to help, please./Order Jo to help immediately.]|Ask and please make the request softer.
+The manager told [us/we] to close the gate.|Us is the object form after told.
+Choose the usual instruction. [Tell Sam to come in./Tell to Sam to come in.]|Sam follows tell without a preposition.
+Could you ask her to [bring/brings] a pen?|Use the plain verb after to.
+“I told Leo not to wait.” What should Leo avoid? [Waiting/Leaving promptly]|Not to wait gives a negative instruction.
+Replace “the guests” in “Ask the guests to sit down.” Ask [them/they] to sit down.|Them replaces the object the guests.
+“Mum asked me to call you.” Who must make the call? [I must./Mum must.]|Me identifies the speaker as the person asked.
+Choose the correct past form: Yesterday the guard [told/telled] us to stop.|Tell has the irregular past form told.
+“Please ask Anna to send the photo.” What must Anna send? [The photo/The request itself]|The photo is the object of send.
+Which line passes on a greeting rather than an instruction? [Say hello to Ana./Tell Ana to go home.]|Hello is a greeting for Ana.
+The teacher asked everyone [to listen/listening to] carefully.|Ask everyone takes to plus the plain verb listen.

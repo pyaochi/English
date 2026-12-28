@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/reading.css">
+<section class="hero grammar-cover reading-cover">
+  <div class="badge">{% include 'icon.html' with icon='book-open' %} A1 – C2 · Reading practice</div>
+  <h1>Reading Comprehension Center</h1>
+  <a href="/workshops/reading/" class="primary">Reading archive →</a>
+  <p>Read at your own pace. Find the evidence behind each answer.</p>
+  <div class="meter"><progress value="{{ attempted }}" max="{{ total|default:1 }}" aria-label="Passages attempted"></progress>{{ attempted }} / {{ total }} attempted</div>
+</section>
+<div class="section-heading"><h2>Reading skills</h2><a href="{% url 'reading-lessons' %}">Path lessons →</a></div>
+<div class="skill-bank">
+  {% for skill, tip in skills.items %}
+    <details class="panel reference"><summary>{{ skill }}</summary><p>{{ tip.0 }}</p><p><b>Example:</b> {{ tip.1 }}</p></details>
+  {% endfor %}
+</div>
+<form class="finder" role="search">
+  <input type="search" name="q" value="{{ query }}" maxlength="100" placeholder="Search passages, genres or skills…" aria-label="Search passages">
+  <input type="hidden" name="level" value="{{ level }}">
+  <select name="length" aria-label="Assessment length">
+    <option value="">All lengths</option>
+    {% for size in lengths %}<option value="{{ size }}" {% if length == size %}selected{% endif %}>{{ size|title }}</option>{% endfor %}
+  </select>
+  <button class="primary">Search</button>
+</form>
+<div class="filters">
+  <a href="{% querystring level=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+  {% for code in levels %}<a href="{% querystring level=code %}" {% if code == level %}aria-current="page"{% endif %}>{{ code }}</a>{% endfor %}
+</div>
+<div class="section-heading">
+  <h2>{{ papers|length }} passage{{ papers|length|pluralize }}</h2>
+  {% if level or length or query %}<a href="{% url 'reading' %}">Clear filters</a>{% endif %}
+</div>
+<div class="guide-grid">
+  {% for paper in papers %}
+    <a href="{% url 'reading-paper' paper.slug %}" class="panel guide-card reading">
+      <div class="between"><span class="tag">{{ paper.exam.level_id }}</span><small>{{ paper.genre }}</small>{% include 'icon.html' with icon='chevron-right' %}</div>
+      <h3>{{ paper.exam.title }}</h3>
+      <p>{{ paper.get_length_display }} · {{ paper.passage|wordcount }} words · {{ paper.size }} questions</p>
+      <div class="read-meta">{{ paper.skill }}{% if paper.best != None %}<b>Best {{ paper.best }}/{{ paper.size }}</b>{% endif %}</div>
+    </a>
+  {% empty %}<p>No passages match those filters.</p>{% endfor %}
+</div>
+{% endblock %}

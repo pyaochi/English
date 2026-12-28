@@ -1,0 +1,6 @@
+{% if task.rubric %}
+<details><summary>Self-assessment rubric</summary>
+  <p>For each criterion, give yourself 0 if missing, 1 if partly clear or 2 if clear and accurate. Revise the lowest area first.</p>
+  <ol>{% for criterion in task.rubric %}<li>{{ criterion }}</li>{% endfor %}</ol>
+</details>
+{% endif %}

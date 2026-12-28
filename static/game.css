@@ -1,0 +1,50 @@
+.missions,.quest-grid{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.missions>a{display:block;padding:19px;--fill:var(--brand);transition:transform .2s,border-color .2s}
+.missions>a:hover{border-color:var(--fill);transform:translateY(-3px)}
+.missions .rank-card{display:flex;background:var(--tint);border-color:transparent;padding-left:12px}
+.rank-card div{flex:1;min-width:0}
+.rank-card img{width:34%;max-width:77px}
+.missions>a:nth-child(2){--fill:#11ac87}
+.missions>a:nth-child(3){--fill:#965be5}
+.missions>a:nth-child(4){--fill:#f79d25}
+.missions h3{margin-top:4px;font-size:16px}
+.missions small{font-size:12px;font-weight:700;color:var(--muted)}
+.missions progress,.unit-bar{width:100%;display:block;margin:13px 0 6px;background:var(--edge)}
+.unit-bar{height:6px;--fill:#0da581}
+:is(.missions,.unit-map) progress::-webkit-progress-value{background:var(--fill)}
+:is(.missions,.unit-map) progress::-moz-progress-bar{background:var(--fill)}
+.practice-links{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 26px}
+.practice-links a{padding:10px 14px;background:var(--tint);border-radius:12px;color:var(--brand);font-size:13px;font-weight:750}
+.practice-links a:last-child,.article .heart-link{color:color-mix(in srgb,#f23e69 60%,var(--ink))}
+.quest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.quest-grid>section:target,.quest-history:target{outline:2px solid var(--brand)}
+.quest-grid .primary,.retry button{color:white;margin-top:18px;width:fit-content}
+.quest-grid input{width:18px;height:18px;vertical-align:middle;accent-color:var(--brand)}
+.retry audio,.retry input[type=text]{display:block;width:100%}
+.retry input[type=text]{padding:14px;border:1px solid var(--edge);color:inherit;background:var(--bg);font:inherit;border-radius:10px;margin-top:12px}
+.celebrate{position:relative;background:linear-gradient(115deg,var(--tint),color-mix(in srgb,#14ba82 13%,var(--paper)));padding-left:78px;font-weight:800;overflow-wrap:anywhere}
+.celebrate:before{content:"";background:url(medal.svg) center/contain no-repeat;position:absolute;width:49px;height:54px;top:50%;left:14px;translate:0 -50%}
+.passed:before{border-color:#0da581}
+@media(prefers-reduced-motion:no-preference){
+ .celebrate:before{animation:prize .7s ease-out}
+ .celebrate{animation:reveal .4s ease-out}
+ .current .stone{animation:beacon 2s ease-in-out infinite}
+ .missions progress,.unit-bar,.meter progress,.card progress{animation:fill-in .65s ease-out}
+}
+@keyframes fill-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes prize{0%{transform:scale(.3) rotate(-25deg)}65%{transform:scale(1.15) rotate(9deg)}}
+@keyframes reveal{from{opacity:0;transform:translateY(-8px)}}
+@keyframes beacon{50%{outline-offset:10px;outline-color:color-mix(in srgb,var(--brand) 30%,transparent)}}
+@media(max-width:1190px){.missions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+ .quest-grid{grid-template-columns:100%}
+ .missions{gap:10px}
+ .missions>a,.missions .rank-card{padding:13px}
+ .missions h3{font-size:14px}
+ .missions small{font-size:11px}
+ .missions .rank-card{display:block;position:relative}
+ .rank-card img{position:absolute;right:8px;top:8px;width:24%;height:auto}
+ .practice-links{gap:8px}
+ .practice-links a{font-size:12px;padding:9px}
+}
+@media(max-width:380px){.rank-card img{display:none}}

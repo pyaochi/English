@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="panel article retry">
+  <a href="/quests/">← Challenges</a>
+  <h1>Another try · {{ remaining }} due</h1>
+  <p>{{ exam.title|default:question.exercise.lesson.title }} · {% if card.stage %}Recall {{ card.stage }} of 3{% else %}First correction{% endif %}</p>
+  {% if exam.reading_paper %}<details open><summary>Reading passage</summary>
+    {% for letter, paragraph in paragraphs %}<p><b>{{ letter }}</b> {{ paragraph }}</p>{% endfor %}</details>
+  {% elif exam.listening_track %}<audio controls src="/static/listening/{{ exam.listening_track.slug }}.mp3"></audio>
+  {% elif not exam %}<blockquote>{{ question.exercise.lesson.example }}</blockquote>{% endif %}
+  <details><summary>See your original answer</summary><p>{{ card.response }}</p></details>
+  <form method="post">{% csrf_token %}
+    <input type="hidden" name="question" value="{{ question.pk }}">
+    {% if typed %}<label>{{ question.prompt }}<input type="text" required maxlength="150" name="answer" autocomplete="off"></label>
+    {% else %}{% include "options.html" with name="answer" %}{% endif %}
+    <button class="primary">Check recall</button>
+  </form>
+</article>
+{% endblock %}

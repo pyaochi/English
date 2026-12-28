@@ -1,0 +1,35 @@
+{% extends "writing/base.html" %}
+{% block workshop %}
+<section class="hero grammar-cover write-cover">
+  <div class="badge">A1 – C2 · Guided practice</div>
+  <h1>Writing Development Center</h1>
+  <p>Plan your response, get feedback and revise your work.</p>
+  <div class="meter"><progress value="{{ reviewed }}" max="{{ total|default:1 }}" aria-label="Assignments reviewed"></progress>{{ reviewed }} / {{ total }} reviewed</div>
+</section>
+<div class="write-stats panel">
+  <div><b>{{ reviewed }}</b> Assignments reviewed</div>
+  <div><b>{{ count }}</b> Versions reviewed</div>
+  <div><b>{{ words }}</b> Words across reviews</div>
+</div>
+<form class="finder" role="search">
+  <input name="q" type="search" maxlength="100" value="{{ query }}" aria-label="Search assignments" placeholder="Search lessons, formats or prompts…">
+  <input type="hidden" name="level" value="{{ level }}">
+  <button class="primary">Search</button>
+</form>
+<div class="filters">
+  <a href="{% querystring level=None %}" {% if not level %}aria-current="page"{% endif %}>All levels</a>
+  {% for code in levels %}<a href="{% querystring level=code %}" {% if code == level %}aria-current="page"{% endif %}>{{ code }}</a>{% endfor %}
+</div>
+<div class="section-heading"><h2>Assignments</h2>
+  {% if level or query %}<a href="/writing/">Clear filters</a>{% else %}<a href="{% url 'writing-lessons' %}">Path lessons →</a>{% endif %}
+</div>
+<div class="guide-grid">
+  {% for task in tasks %}
+    <a class="panel guide-card writing" href="{% url 'writing-task' task.slug %}">
+      <div class="between"><span class="tag">{{ task.level_id }}</span><small>~{{ task.target }} words</small>{% include 'icon.html' with icon='pen-line' %}</div>
+      <h3>{{ task.title }}</h3><p>{{ task.prompt|truncatewords:22 }}</p>
+      <strong>{{ task.status|default:"Start writing" }} →</strong>
+    </a>
+  {% empty %}<p>No matching assignments. Try a different search.</p>{% endfor %}
+</div>
+{% endblock %}

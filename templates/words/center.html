@@ -1,0 +1,88 @@
+{% extends "words/base.html" %}
+{% block words %}
+<div class="between word-title">
+  <div><h1>Vocabulary center</h1><p class="intro">Discover new words and practise the ones you want to remember.</p></div>
+  {% if due %}<a class="primary" href="/vocabulary/play/review/">{% include "icon.html" with icon="layers" %} Review {{ due }} due</a>{% endif %}
+</div>
+<section class="hero daily-word">
+  <div class="badge">{% include "icon.html" with icon="sparkles" %} Daily challenge</div>
+  {% if daily %}
+    <h2>{{ daily.score }} / {{ daily.total }} correct</h2>
+    <p>New words arrive at midnight UTC.</p>
+    <a class="primary" href="/vocabulary/play/cards/">Study flashcards →</a>
+  {% else %}
+    <h2>Five words for today</h2>
+    <p>Test your vocabulary with a quiz, spelling and scrambled words.</p>
+    <a class="primary" href="/vocabulary/play/daily/">Start challenge {% include 'icon.html' with icon='arrow-right' %}</a>
+  {% endif %}
+</section>
+<div class="filters shelf">
+  <a href="/vocabulary/" {% if not subset %}aria-current="page"{% endif %}>All words</a>
+  {% for key, label, count in shelves %}
+    <a href="?list={{ key }}" {% if key == subset %}aria-current="page"{% endif %}>{{ label }} <b>{{ count }}</b></a>
+  {% endfor %}
+</div>
+{% if delayed %}<p>Recall at scheduled reviews: <strong>{{ retention }}%</strong> ({{ remembered }} of {{ delayed }}). Includes self-rated cards. Same-day retries are excluded.</p>{% endif %}
+<form class="finder" role="search">
+  <input type="hidden" name="list" value="{{ subset }}">
+  <input name="q" type="search" aria-label="Find words" value="{{ query }}" maxlength="100" placeholder="Search words, meanings or synonyms…">
+  <select name="collection" aria-label="Collection">
+    <option value="">All collections</option>
+    {% for group in collections %}<option value="{{ group.slug }}" {% if group.slug == collection %}selected{% endif %}>{{ group.name }} ({{ group.size }})</option>{% endfor %}
+  </select>
+  <select name="level" aria-label="Vocabulary level">
+    <option value="">All levels</option>
+    {% for code in levels %}<option {% if code == level %}selected{% endif %}>{{ code }}</option>{% endfor %}
+  </select>
+  <button class="primary">Search</button>
+</form>
+<div class="section-heading">
+  <h2>{{ words.paginator.count }} entr{{ words.paginator.count|pluralize:"y,ies" }}</h2>
+  {% if query or collection or subset or level %}<a href="/vocabulary/">Reset filters</a>{% endif %}
+</div>
+{% if words %}
+  <div class="study-modes">
+    {% for key, label in modes %}
+      {% if key != 'match' or words.paginator.count > 1 %}
+        <a href="{% url 'word-start' key %}{% querystring page=None %}">
+          {% if key == "cards" %}{% include "icon.html" with icon="layers" %}
+          {% elif key == "quiz" %}{% include "icon.html" with icon="clipboard-list" %}
+          {% elif key == "match" %}{% include "icon.html" with icon="route" %}
+          {% elif key == "challenge" %}{% include "icon.html" with icon="sparkles" %}
+          {% else %}{% include "icon.html" with icon="pen-line" %}{% endif %}{{ label }}
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endif %}
+<div class="guide-grid">
+  {% for word in words %}
+    <a class="panel guide-card vocabulary" href="{% url 'word' word.pk %}">
+      <div class="between">
+        <span class="tag">{{ word.level_id }}</span><small>{{ word.part_of_speech }}</small>
+        {% if word.state.favorite %}<span class="favorite" aria-label="Favorite">★</span>{% endif %}
+        {% include "icon.html" with icon="chevron-right" %}
+      </div>
+      <h3>{{ word.term }}</h3><small>/{{ word.ipa }}/</small>
+      <p>{{ word.definition }}</p>
+      {% if subset == "saved" and word.state.note %}<p class="memo">{{ word.state.note|truncatechars:120 }}</p>{% endif %}
+    </a>
+  {% endfor %}
+</div>
+{% if not words %}
+  <div class="notice">
+    {% if subset == 'due' %}No reviews due in this list. Study flashcards to schedule a review.
+    {% elif subset == 'saved' %}Open an entry and save a word or write a note to add it here.
+    {% elif subset == 'difficult' %}Words you miss or mark difficult will appear here.
+    {% elif subset == 'favorite' %}Open a word and choose Favorite to add it here.
+    {% else %}No matches. Try another word or collection.{% endif %}
+  </div>
+{% endif %}
+{% if words.has_other_pages %}
+<div class="section-heading">
+  {% if words.has_previous %}<a href="{% querystring page=words.previous_page_number %}">← Previous</a>{% endif %}
+  <small>Page {{ words.number }} of {{ words.paginator.num_pages }}</small>
+  {% if words.has_next %}<a href="{% querystring page=words.next_page_number %}">Next →</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,71 @@
+negative-scope|Interpretation and rhetoric|What a denial leaves open
+Test the scope of a negative by finding a situation compatible with the sentence.
+A minister denies that every inspector objected. A headline claims that no inspector objected. The headline makes a much stronger claim.
+Scope is the stretch of meaning affected by an operator such as not or only. Not every rejects universality while leaving the number of exceptions unspecified. No excludes every positive instance. Distinguish logical entailment, which cannot be cancelled without contradiction, from a conversational suggestion. Some can suggest fewer than all, but some, indeed all is coherent.
+Not all appeals failed. At least one succeeded or remained unresolved.|No appeal failed. This excludes even one failure.|Some files, possibly all, were lost.
+Do not silently strengthen not necessarily false to certainly true. The first expression questions necessity, leaving more than one possibility.
+Edit a headline about a panel of ten. Construct two different voting patterns that satisfy the same weak denial, then write a stronger claim that fits just one.
+Try a counterexample. If a sentence can be true while the proposed paraphrase is false, the paraphrase adds a commitment.
+“Not every witness agreed.” Which is entailed? [At least one did not agree./None agreed.]|A single dissenter defeats unanimity. Others may still agree.
+“No delegate abstained.” Is one abstention compatible? [No/Yes]|No rules out even a single instance.
+“Some, in fact all, accepted.” Is the correction logically coherent? [Yes/No]|Some establishes a lower bound that all satisfies.
+“Not necessarily illegal” leaves illegality [possible/impossible].|Negating necessity does not exclude the possibility itself.
+Which rules out every exception? [All ten complied./Most complied.]|Most permits exceptions. All ten exhausts the stated group.
+“At most four failed.” Could nobody have failed? [Yes/No]|An upper bound does not require a positive count.
+“Fewer than three qualified.” What is the largest possible count? [Two/Three]|Fewer than excludes the boundary itself.
+“Neither proposal passed.” How many of the two passed? [Zero/One]|Neither excludes both candidates individually.
+“Not both bids were accepted.” Could both have failed? [Yes/No]|Rejecting joint acceptance permits zero or one acceptance.
+“Hardly anyone came.” Is a precise attendance given? [No/Yes]|Hardly anyone gives a context-dependent estimate.
+“Only Lee spoke.” Does this exclude Kim speaking in the relevant group? [Yes/No]|Only restricts the set of speakers to Lee.
+“Lee only whispered” with focus on whispered contrasts [ways of speaking/identities of speakers].|The stipulated focus distinguishes whispering from louder alternatives.
+“It is not impossible.” Does this guarantee success? [No/Yes]|Removing impossibility establishes possibility, not certainty.
+“At least six of eight voted.” Could seven have voted? [Yes/No]|Seven exceeds the lower bound without exceeding eight.
+“Not a single complaint was upheld.” Which preserves the claim? [None was upheld./None was submitted.]|The denial concerns outcomes. Complaints may well have been submitted.
+
+ellipsis-edit|Interpretation and rhetoric|Ambiguity after omission
+Recover omitted material and repair ambiguous comparisons without changing their claims.
+“The director trusts Mia more than Alex” leaves two readings open. Alex might be a second person trusted or a second person doing the trusting.
+Ellipsis leaves recoverable material unspoken. In comparative clauses an auxiliary can make the surviving name unmistakably a subject. Repeating the subject and lexical verb can instead secure an object reading. A possessive inside omitted material may keep its original reference or shift to the new subject. Editors call these strict and sloppy readings; neither term evaluates style.
+I trust Mia more than Alex does.|I trust Mia more than I trust Alex.|Ada checked her ticket and Jo did too. Jo may have checked Ada’s ticket or Jo’s own.
+Do not assume that the shortest version is the clearest. A second auxiliary can resolve a subject comparison but leave a possessive reference unresolved.
+Draft a comparison of two reviewers and two articles. Remove repeated words until two readings arise, then restore the minimum wording needed for each reading.
+Reconstruct the missing predicate. Check subject, object and possessive reference before accepting the shorter version.
+“Pat likes art more than Kim does.” Kim is [another admirer/an object of Pat’s affection in the comparison].|Does restores likes art with Kim as subject.
+“Pat likes art more than Pat likes Kim.” Kim is [an object/a second subject].|The repeated Pat fixes the subject of both clauses.
+“I can attend and so can Li.” What is omitted after Li? [Attend/Can]|Can is already overt. The lexical verb is recovered.
+“Rae did not object, nor [did I/I did].”|Nor introduces negative agreement with auxiliary inversion.
+“Sam left and I did too.” Did stands for [left/allowed].|The preceding predicate supplies the interpretation of did.
+“Mara praised her team and Bo did too.” Under the strict reading, Bo praised [Mara’s team/Bo’s own separate team].|The strict reading keeps the original possessive reference.
+Under the shifting reading of “Nia checked her code and Sol did too”, Sol checked [Sol’s code/Nia’s code].|The possessive is interpreted relative to the new subject.
+“They have finished, as [have we/have us].”|The pronoun is the subject of inverted have, requiring we.
+“I would attend if I could.” Recover the omitted verb after could: [attend/attended].|Modal could takes the plain form of the recovered verb.
+“Jo ordered tea; Max, coffee.” What relation is supplied? [Max ordered coffee./Max served coffee.]|The parallel remnants inherit ordered from the first clause.
+“I read more than Maya.” Which addition fixes Maya as subject? [does/to her]|Does makes Maya the subject of an elliptical finite clause.
+“They were invited, but we weren’t.” Which word is recoverable? [invited/inviting]|The second clause repeats the passive structure of the first.
+“If necessary, postpone it.” Expand the opening: [If it is necessary/If necessary is it]|The reduced condition restores ordinary subordinate order.
+“She may have resigned; he certainly has.” Recover after has: [resigned/resign].|The retained perfect auxiliary selects a past participle.
+“Ruth visits Eve more than Dan.” Is Dan’s grammatical role uniquely recoverable? [No/Yes]|Dan can be a rival visitor or another person visited. Repeat the verb to disambiguate.
+
+editorial-stance|Formal judgement|Demands, assertions and hypothetical distance
+Distinguish demanded action from asserted fact in legal and editorial prose.
+“The regulator insists that the company discloses its accounts” can report an assertion about existing practice. A direction to change practice needs a clearer signal.
+In a mandative construction a subordinate clause expresses a desired or required state. The plain subjunctive uses be even for a singular subject and negates with not before the verb. A should construction is another option, especially in British English. An indicative can report an assertion, though dialect and context also permit indicative mandates. Irrealis were marks distance from actuality in a different construction.
+The union insists that the file be released.|The union insists that it is already public.|If it were public, we could inspect it.
+Do not infer a completed action from a demand. The board required that the accounts be checked tells us what was required, not whether a check occurred.
+Write three minutes entries: a disputed finding, an instruction to remedy it and the hypothetical outcome of compliance. Mark the mood in each subordinate clause.
+Separate the type of speech act from the truth of the embedded proposition. Make ambiguous instructions explicit.
+Use the plain subjunctive: It is imperative that each witness [remain/remains] available.|The requested plain form has no third-person s.
+Use a passive mandate: We request that the seal [be broken/is breaking] only in court.|Be plus participle expresses the required passive event.
+“She insists that she was present.” In this account she [asserts past attendance/demands retroactive attendance].|Was locates the disputed fact in the past.
+Negate a plain mandate: They proposed that he [not vote/does not votes].|Mandative not precedes the plain verb without do-support.
+Use irrealis: Were the claim true, it [would undermine/undermined yesterday] the argument now.|The remote condition supports a hypothetical present consequence.
+“They demanded that she resign.” Is resignation entailed? [No/Yes]|A demand can remain unfulfilled.
+Preserve a should mandate: It is essential that the record should [remain/remains] intact.|A modal requires the plain form even with a singular subject.
+The chair recommended that the proposal [be reconsidered/be reconsider].|The proposal receives the action, so the passive needs a participle.
+“If he was there last night, the register will show it.” Attendance is treated as [open to verification/necessarily counterfactual].|The register is presented as evidence to settle an actual past question.
+Use formal hypothetical inversion: [Were the vote tied/Was the vote tie], the chair would decide.|Were replaces if plus irrealis were in this formal pattern.
+The committee’s demand that the fee [be waived/be waiving] went unanswered.|The fee is the object of waive in the active counterpart.
+Mandative perfect passive: They require that the document [have been signed/has being signed] before arrival.|Plain have introduces perfect aspect; been signed supplies passive voice.
+“The ruling requires that nobody enter.” Does nobody trigger enters in this plain subjunctive? [No/Yes]|Plain mandative verbs do not take third-person agreement endings.
+“I wish the record were complete.” What is normally implied? [A perceived gap/A verified complete record]|The wish presents completeness as contrary to the speaker’s understanding.
+Choose a clear direction, rather than a report of habitual conduct. [The clerk must publish the list./The clerk usually publishes the list.]|Must explicitly imposes the duty. Usually describes a pattern without imposing one.

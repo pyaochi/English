@@ -1,0 +1,116 @@
+{% extends "ielts/base.html" %}
+{% block prep %}
+<script defer src="/static/ielts.js"></script>
+<small>{{ track_name }} · {{ skill_key|title }} · {{ task.group }}</small>
+<h1>{{ task.title }}</h1>
+{% if entry %}<p class="notice">{% if review %}Saved review{% if task.sections %} · {{ score }} / 40 correct{% endif %}{% else %}Draft saved · Further saves create new versions{% endif %} · {{ entry.created|date:"j M Y, H:i" }}</p>{% endif %}
+{% if error %}<p role="alert" class="notice">{{ error }}</p>{% endif %}
+{% if not review %}
+<div class="pace panel" hidden>
+  {% include 'icon.html' with icon='clock' %}<strong role="timer">{{ task.minutes }}:00</strong>
+  <button type="button" data-time="{{ task.minutes }}">Start timer</button>
+  {% if skill_key == "speaking" and task.minutes == 2 %}<button type="button" data-time="1">Prepare · 1 min</button>{% endif %}
+  <button type="button" data-reset>Reset</button><small>Optional · No automatic submission</small>
+</div>
+{% endif %}
+{% include "ielts/criteria.html" %}
+<form method="post">
+{% csrf_token %}
+{% if task.sections %}
+<p>Short practice {{ skill_key }} set · One mark per answer. {% if skill_key == "listening" %}Synthesised voices. Try listening once, then replay for study. Match speakers as often as needed. For gaps use up to four words and/or a number from the audio.{% else %}For written answers use up to two words and/or a number from the text. Match paragraph letters as often as needed.{% endif %}</p>
+<div class="trail">{% for section in sections %}<a href="#part{{ forloop.counter }}">Section {{ forloop.counter }}</a>{% endfor %}</div>
+{% for section in sections %}
+<h2 id="part{{ forloop.counter }}">{{ forloop.counter }}. {{ section.title }}</h2>
+<div class="exercise">
+  <section class="panel source">
+    {% if section.track %}
+    <audio controls preload="metadata" aria-label="{{ section.title }}" src="{% if section.track == 'tour' %}/static/willow-field.wav{% else %}/static/listening/{{ section.track }}.mp3{% endif %}"></audio>
+    {% if section.script %}
+    <h3>Willow Field · North ↑</h3>
+    <div class="plan"><b>A</b><span>Pond</span><b>B</b><b>C</b><span>Crossroads</span><b>D</b><b>E</b><span>Path</span><b>F</b></div>
+    <p class="gate">↑ South gate</p>
+    {% endif %}
+    <details><summary>Study transcript</summary>
+      {% if section.script %}{{ section.script|linebreaks }}{% else %}{% for cue in section.cues %}<p><b>{{ cue.speaker }}:</b> {{ cue.text }}</p>{% endfor %}{% endif %}
+    </details>
+    {% else %}{{ section.passage|linebreaks }}{% endif %}
+  </section>
+  <div class="list">
+  {% for q in section.questions %}
+    <section class="panel question">
+      <small>{{ q.kind }}</small>
+      <label for="q{{ q.number }}">{{ q.number }}. {{ q.prompt }}</label>
+      {% if review %}
+        <b class="{% if q.correct %}good{% else %}missed{% endif %}">{% if q.correct %}Correct{% else %}Incorrect{% endif %} · {{ q.given|default:"Unanswered" }}</b>
+        <p>Key: {{ q.accepted|join:" / " }}</p><small>{{ q.why }}</small>
+      {% elif q.options %}
+        <select id="q{{ q.number }}" name="{{ q.number }}"><option value="">Choose an answer</option>
+          {% for option in q.options %}<option {% if q.given == option %}selected{% endif %}>{{ option }}</option>{% endfor %}
+        </select>
+      {% else %}
+        <input type="text" id="q{{ q.number }}" name="{{ q.number }}" maxlength="100" value="{{ q.given }}" autocomplete="off" spellcheck="false">
+      {% endif %}
+    </section>
+  {% endfor %}
+  </div>
+</div>
+{% endfor %}
+{% else %}
+<div class="lesson panel">
+  {% if task.visual %}<p>Summarise the main features and make relevant comparisons.</p>{% endif %}
+  {% if task.target %}<p>Write at least {{ task.target }} words. {% if task.group == "Task 2" %}Give reasons and relevant examples.{% endif %}</p>
+  {% elif task.minutes == 2 %}<p>Cue card · Prepare for one minute, then speak for one to two minutes.</p>{% endif %}
+  <p><b>Strategy:</b> {{ task.tip }}</p>
+  <details><summary>Language example</summary><p>{{ task.example }}</p></details>
+</div>
+{% if task.visual %}{% include "ielts/visual.html" %}{% endif %}
+{% if skill_key == "speaking" and not review %}
+<section class="panel lesson">
+  <h3>Speak and listen back</h3>
+  <p>Record locally or practise aloud. Only your written notes or transcript are saved. Leaving the page discards the audio.</p>
+  <button type="button" id="record" class="primary" hidden>Record answer</button>
+  <audio id="playback" controls hidden></audio><small role="status" id="mic">Recording requires microphone access on HTTPS or localhost.</small>
+</section>
+{% endif %}
+{% for prompt,value in fields %}
+<section class="panel lesson">
+  <label for="text{{ forloop.counter }}">{{ prompt }}</label>
+  {% if review %}{{ value|default:"No response"|linebreaks }}
+  {% else %}
+  <textarea id="text{{ forloop.counter }}" name="{{ forloop.counter }}" maxlength="12000" rows="{% if task.target %}15{% else %}4{% endif %}" placeholder="{% if task.target %}Write your response{% else %}Enter your transcript or self-review notes{% endif %}">{{ value }}</textarea>
+  {% if task.target %}<small id="words"></small>{% endif %}
+  {% endif %}
+</section>
+{% endfor %}
+{% if review %}
+<section class="panel lesson">
+{% if task.target %}
+<h3>{{ words }} words · {% if words < task.target %}Below the minimum{% else %}Minimum reached{% endif %}</h3>
+<p>Local checks can miss errors or flag valid English. Use the criteria above to review coverage and accuracy. No band is assigned.</p>
+{% for label,text in feedback.areas.items %}<p><b>{{ label }}:</b> {{ text }}</p>{% endfor %}
+{% for change in feedback.changes %}<p><s>{{ change.before }}</s> → {{ change.after }}<br>{{ change.why }}</p>{% endfor %}
+{% else %}
+<h3>Self-review</h3><p>Compare your ideas with the criteria above. Choose one sentence to rephrase and repeat the turn without reading. A transcript cannot establish fluency or pronunciation.</p>
+{% endif %}
+</section>
+{% endif %}
+{% if samples %}
+<h2>Compare sample answers</h2>
+{% if skill_key == "speaking" %}<p>Prompt: {{ task.prompts.0 }}</p>{% endif %}
+<p>Illustrative band estimates by English Mastery. {% if skill_key == "speaking" %}These illustrate language features only; actual delivery affects the score.{% endif %}</p>
+{% for band,body,why in samples %}
+<details class="panel reference"><summary>Estimated band {{ band }}</summary>{{ body|linebreaks }}<p><b>What to notice:</b> {{ why }}</p></details>
+{% endfor %}
+{% endif %}
+{% endif %}
+<div class="trail">
+{% if review %}
+<a class="primary" href="{% url 'ielts-practice' track skill_key task.key %}">Practise again</a>
+{% else %}
+<button class="primary" name="action" value="draft">Save draft</button>
+<button class="primary" name="action" value="review">{% if task.sections %}Check answers{% else %}Save and review{% endif %}</button>
+{% endif %}
+<a href="{% url 'ielts-skill' track skill_key %}#history">My practice</a>
+</div>
+</form>
+{% endblock %}

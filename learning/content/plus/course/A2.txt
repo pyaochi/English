@@ -1,0 +1,95 @@
+market-list|Daily decisions|Measuring food at a market
+Ask about quantity and choose a unit for food sold by weight or volume.
+A recipe asks for flour, apples and milk. Decide what you can count before you ask how much to buy.
+A count noun has separate units: an apple, ten apples. A mass noun treats something as a quantity: flour, milk. Use many or a few with plural count nouns. Use much or a little with mass nouns. To count a mass, name a container or unit. Some words change with the meaning: chicken can be an animal or meat.
+How much rice is left?|We need a few onions and a little oil.|Three bottles of water are on the shelf.
+In two bags of rice, bags carries the plural ending. Rice still names the food inside.
+Make a list for a picnic. Include two mass nouns with units. Ask a friend how much or how many to buy.
+Count the things or measure the material. The word after how much or how many tells you which to use.
+How [much/many] flour is in the bowl?|Flour is a material here. Ask about its amount.
+How [many/much] oranges are in a bag?|Oranges are separate fruits in the plural.
+Add a [little/few] butter.|Butter is measured as a mass.
+We need a [few/little] carrots.|Carrots is a plural count noun.
+Two [loaves/loaf] of bread, please.|Loaf changes f to ves in the plural.
+I need three [litres/litre] of milk.|Three counts the units of volume.
+There isn’t [much/many] sugar left.|Sugar names a substance without separate units here.
+There aren’t [many/much] eggs in the fridge.|Eggs are countable and plural.
+We keep three [chickens/chicken] in the garden.|Here the word names living birds, each counted separately.
+The soup contains a little [chicken/chickens].|Here chicken describes meat measured by amount.
+Just one [slice/slices] of cheese for me.|One selects the singular unit slice.
+How many [cups/cup] of tea did you make?|How many introduces a plural count noun.
+There [is/are] some fresh fruit juice.|Juice is a mass noun with singular agreement.
+Can I have [an/a] onion?|Onion begins with a vowel sound and names one item.
+Three jars of jam [cost/costs] six pounds.|Jars is the plural subject. Jam names the contents.
+
+direction-pairs|Daily decisions|Showing a visitor the way
+Distinguish position, destination and movement along a route.
+A visitor asks which door to use. At the door describes a place. Through the door describes movement.
+A preposition connects a place to the rest of a sentence. At treats a place as a point. In puts something inside. Into shows movement to the inside. Across takes you from one side to another, along follows a line and past takes you beyond a point. Between names the points on either side.
+Meet me at the gate.|Walk along the wall and through the arch.|The desk is between the lifts and the stairs.
+Reach already includes the idea of arriving at a place. Say reach the station or get to the station.
+Draw a simple route from your front door to a shop. Give a partner instructions and ask them to mark the turns.
+Choose a place word for a stop and a direction word for a journey. Check the starting and ending points.
+The keys are [in/into] the drawer.|Are describes a fixed position inside.
+Move from outside [into/between] the hall.|Into shows a change from outside to inside.
+Follow the river bank. Walk [along/across] it.|Along follows the line of the bank.
+Go from one side of the road to the other. Walk [across/along] it.|Across connects opposite sides of a surface.
+Stop [at/through] the red light.|At marks the point where movement ends.
+Walk [past/passed] the bakery without stopping.|Past is a preposition. Passed is a past verb.
+The seat is [between/through] two windows.|The windows mark the limits on either side.
+Go [through/above] the tunnel to the exit inside the hill.|Through describes a route inside a space.
+The clock hangs [above/into] the doorway.|Above describes a higher fixed position.
+Leave the building. Step [out of/under] the front entrance.|Out of shows movement from inside to outside.
+How do we get [to/at] the square?|Get takes to before a named destination here.
+When you [reach the bridge/reach to the bridge], turn right.|Reach takes the destination directly as its object.
+The sign is [on/into] the wall.|On describes contact with the surface.
+The bus travels [from/out] Leeds to York.|From pairs with to to mark the start and end.
+Go [up/under] the stairs to a higher floor.|Up tells the visitor to move higher.
+
+shift-change|Plans and routines|What usually happens and what is changing
+Contrast regular work routines with temporary arrangements.
+You usually work at the front desk. This week you are helping in the kitchen. Both sentences describe your present life.
+The present simple presents a fact or repeated activity. Put usually before an ordinary verb but after be. The present continuous uses am, is or are plus an ing form for an activity in progress or a temporary situation. Knowing and owning usually describe states, so prefer simple forms for those meanings.
+I normally drive. Today I am walking.|The office is often busy.|She knows the new chef.
+Do not forget be in a continuous sentence. They working today needs are before working.
+Record a short update for a colleague. Describe your normal job, two changes this week and a fact about the workplace.
+Decide whether the message describes a routine, a state or an activity in progress. Then check the helper.
+Every Friday Sue [checks/check] the stock.|Sue is one person. The routine verb takes s.
+Look! The cook [is cutting/is cut] the bread.|The cook is doing the action right now.
+We [are serving/is serving] lunch now.|We takes are before the ing form.
+Choose the usual neutral order. She [is always/always is] polite.|A frequency adverb normally follows the main verb be.
+I [know/am knowing] the manager well.|Know describes a continuing state in this sense.
+My parents [own/are owning] this café.|Ownership is a state here.
+What [are/do] you making right now?|Making needs a form of be in this question.
+How often [does/is] he visit the warehouse?|Visit is a plain action verb in a routine question.
+For this month only, I am [sharing/share] an office.|Temporary sharing uses am plus the ing form.
+The cleaner usually [comes/come] at six.|The cleaner is a singular third-person subject.
+At this moment the guests [are waiting/are wait] for a table.|Are introduces the ongoing activity waiting.
+He [doesn’t/isn’t] work on Mondays.|The plain verb work needs does not for a routine negative.
+She isn’t [wearing/wears] her uniform today.|Isn’t takes the ing form in this temporary situation.
+Choose the neutral position: We [often eat/eat often] lunch outside.|Often normally comes before eat and does not separate it from lunch.
+The driver is [running/runing] late.|Run doubles its final n before ing.
+
+must-need|Rules and choices|Rules at the swimming pool
+Explain what is necessary, optional, forbidden or simply a good idea.
+A pool notice says you must shower but you do not have to wear a cap. You can choose whether to wear one.
+A modal is a helping verb that changes the meaning of an action. Must expresses a strong requirement. Must not forbids an action. Do not have to and need not remove a requirement. Should normally gives advice. Use a plain verb after must, can or should. Have to changes to has to with she, he or it.
+You must show a ticket.|You needn’t bring a towel. We provide one.|You should drink water after exercise.
+You mustn’t pay means payment is forbidden. To tell a visitor that entry is free, say You don’t have to pay.
+Write two rules, an optional activity and one piece of advice for a club. Ask a partner to sort the statements by meaning.
+Ask first whether the person has a choice. A ban and an optional action have different negatives.
+Running is forbidden. You [mustn’t/needn’t] run.|A ban removes permission. Mustn’t expresses that ban.
+A locker is optional. You [don’t have to/mustn’t] rent one.|An optional service is available but unnecessary.
+You must [bring/to bring] your card.|Must takes a plain verb without to.
+Our coach [has to/have to] sign the form.|The singular subject requires has.
+It is just advice: you [should/must] rest today.|Should gives a recommendation without making a rule.
+Can I [use/using] this lane?|Can is followed by the plain form use.
+She [doesn’t have to/doesn’t has to] book online.|Does carries the subject ending, leaving have unchanged.
+Does everyone [have to/has to] leave now?|After does use the base form have.
+The sign says No diving. Diving is [forbidden/optional].|No before the activity expresses a prohibition.
+You may enter now. The guard is giving [permission/a warning against entry].|May allows the action in this direct statement.
+Visitors needn’t [wait/to wait] outside.|Modal needn’t takes a plain verb.
+He [can/cans] swim a kilometre.|Can has the same form for every subject.
+The deep pool is closed. You [cannot/need not] use it until Monday. Express a ban.|Cannot denies permission. Need not would leave a choice.
+It’s compulsory. All swimmers [must/might] register.|Must expresses the stated requirement. Might suggests possibility.
+Should we [call/called] a lifeguard?|Use the plain form call after the modal and subject.

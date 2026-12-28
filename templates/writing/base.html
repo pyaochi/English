@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="/static/writing.css">
+<div class="write">
+  <div class="write-links">
+    <a href="{% url 'writing' %}">{% include 'icon.html' with icon='pen-line' %} Writing center</a>
+    <a href="{% url 'writing-history' %}">My writing history →</a>
+  </div>
+  {% block workshop %}{% endblock %}
+</div>
+{% endblock %}

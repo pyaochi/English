@@ -1,0 +1,76 @@
+.mock{line-height:1.65;overflow-wrap:anywhere;--accent:#244cd6}
+.dark .mock{--accent:#afc2ff}
+.mock [hidden]{display:none!important}
+.mock>*+*,.mock .m-box>*+*,.mock form>*+*{margin-top:16px}
+.mock .m-line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.mock .m-line>*{margin:0}
+.m-links a,.mock .m-link,.mock .reference a,.mock #download{font-size:14px;font-weight:750;color:var(--accent)}
+.mock [aria-current]{background:var(--tint);color:var(--accent);padding:6px 10px;border-radius:9px}
+.mock .m-links{justify-content:flex-start;gap:10px 20px}
+.mock .m-links a:first-child{margin-right:auto}
+.m-banner{background:linear-gradient(115deg,#17336b,#3054ce);border-radius:20px;padding:clamp(22px,4vw,46px);color:white}
+.m-banner small{color:#e3edff;font-weight:700}
+.m-banner h1{margin:10px 0}
+.m-banner p{max-width:640px}
+.m-banner .primary{background:white;color:#2545bf;margin-top:20px}
+.mock>h2{margin-top:30px}
+.m-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));gap:14px}
+.m-box{padding:clamp(15px,2vw,26px);min-width:0}
+.mock .m-cards p,.m-foot{color:var(--muted);font-size:13px}
+.mock .m-cards h3{margin-bottom:-10px}
+.mock .m-entry:hover,.mock .m-score:hover{border-color:var(--accent)}
+.mock .m-entry strong,.m-score strong{color:var(--accent)}
+.mock .m-score{display:grid;gap:4px;font-weight:750}
+.mock .m-score strong{font-size:30px}
+.mock .m-score>*{margin:0}
+.mock .m-steps{display:flex;justify-content:space-around;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:bold}
+.mock .m-intro{max-width:800px;margin:24px auto}
+.mock .m-bar{position:sticky;top:0;z-index:1;padding:14px 20px;box-shadow:0 6px 18px #15203b0d}
+.m-bar h1{font-size:20px;margin-right:auto}
+.m-bar #time{font-variant-numeric:tabular-nums;font-size:20px;background:var(--tint);padding:4px 12px;border-radius:8px}
+.mock .late{color:#c33b37}
+.dark .mock .late{color:#ffb3a8}
+.mock .m-tabs{justify-content:flex-start;font-size:14px;font-weight:700;border-top:1px solid var(--edge);padding-top:10px}
+.mock .m-tabs button{padding:7px 12px;border-radius:8px}
+.mock .m-tabs button:last-child{margin-left:auto;color:var(--accent)}
+.mock #sheet{display:flex;flex-wrap:wrap;gap:6px;max-height:30vh;overflow:auto}
+.mock #sheet button{width:35px;height:35px;justify-content:center;border:1px solid var(--edge);border-radius:8px}
+.mock #sheet .filled{background:#2956cb;color:white}
+.mock #sheet small{width:100%}
+.m-fields{max-width:830px;margin:auto}
+.m-reading{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:start}
+.m-reading article{position:sticky;top:160px;max-height:calc(100vh - 180px);overflow:auto;line-height:1.85}
+.mock .m-item{border-top:1px solid var(--edge);padding:18px 0;scroll-margin:235px}
+.mock .m-item label{margin:6px 0 12px;font-weight:600}
+.mock .m-item label span{color:var(--accent);font-weight:800}
+.mock select,.mock input[type=text],.mock textarea{display:block;border:1px solid var(--muted);border-radius:9px;color:inherit;background:var(--bg);font:inherit;width:100%;min-width:0;padding:10px 12px;resize:vertical;margin:10px 0}
+.mock select{white-space:normal;max-width:100%}
+.mock .m-line select{width:auto}
+.mock input,.mock audio{max-width:100%}
+.mock audio{display:block}
+.mock .m-map{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:8px}
+.mock .m-map>*{background:var(--bg);padding:16px 3px}
+.mock .m-map b,.m-tip{color:var(--accent);background:var(--tint);padding:14px;border-radius:9px}
+.mock table{width:100%;border-collapse:collapse;text-align:center}
+.mock td,.mock th{border:1px solid var(--edge);padding:8px}
+.mock .m-stat{display:grid;grid-template-columns:1.6fr 1fr auto;align-items:center;gap:15px;font-size:14px}
+.mock meter{width:100%}
+.mock summary{color:var(--accent)}
+.mock #playing,.mock #volume{font-size:13px}
+.mock #volume{width:90px}
+body:has(#sim){padding-left:0}
+body:has(#sim) :is(#sidebar,header,.shade){display:none}
+body:has(#sim) main{padding-top:14px;max-width:1300px}
+@media(max-width:780px){
+  .m-reading{display:block}
+  .m-reading article{position:static;max-height:45vh;margin-bottom:12px}
+  .mock .m-bar{padding:10px}
+  .mock .m-bar>*+*{margin-top:6px}
+  .mock .m-tabs{gap:3px;font-size:12px}
+  .mock .m-tabs button{padding:6px}
+  .mock .m-bar h1,.mock .m-bar #time{font-size:16px}
+  .mock small,.mock #playing{font-size:12px}
+  .mock .m-stat{grid-template-columns:1fr auto}
+  .mock meter{display:none}
+  .mock .m-line select{width:100%}
+}

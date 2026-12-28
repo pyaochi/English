@@ -1,0 +1,35 @@
+<figure class="panel lesson">
+<figcaption>{{ task.prompts.0 }}</figcaption>
+{% if task.key == "line" %}
+<svg viewBox="0 0 420 215" role="img" aria-label="Daily hires, 2020 to 2024. A: 20, 30, 40, 60, 80. B: 60, 55, 50, 45, 40.">
+  <path stroke="#8794a9" fill="none" d="M40 20V180H390M40 20H390M40 60H390M40 100H390M40 140H390"/>
+  <polyline points="50,140 130,120 210,100 290,60 370,20" stroke="#6283ff" stroke-width="4" fill="none"/>
+  <polyline points="50,60 130,70 210,80 290,90 370,100" stroke="#e17c29" stroke-width="4" stroke-dasharray="7 3" fill="none"/>
+  <g fill="currentColor" font-size="14"><text x="10" y="25">80</text><text x="10" y="65">60</text><text x="10" y="105">40</text><text x="10" y="145">20</text><text x="10" y="185">0</text>
+  <text x="386" y="25">A</text><text x="386" y="105">B</text><text x="34" y="205">2020</text><text x="114" y="205">2021</text><text x="194" y="205">2022</text><text x="274" y="205">2023</text><text x="354" y="205">2024</text></g>
+</svg>
+{% elif task.key == "bar" %}
+<div class="bars">Maths <b style="width:100%">A · 8</b><b style="width:50%">B · 4</b>
+English <b style="width:75%">A · 6</b><b style="width:75%">B · 6</b>
+Art <b style="width:37.5%">A · 3</b><b style="width:75%">B · 6</b></div>
+{% elif task.key == "pie" %}
+<div class="pie"></div><p>Clockwise from the top: Housing 40% · Food 25% · Transport 15% · Other 20%</p>
+{% elif task.key == "table" %}
+<table><thead><tr><th>Branch</th><th>Loans</th><th>Members</th></tr></thead>
+<tbody><tr><th>North</th><td>4,800</td><td>1,200</td></tr><tr><th>East</th><td>3,600</td><td>600</td></tr><tr><th>West</th><td>3,000</td><td>1,000</td></tr></tbody></table>
+{% elif task.key == "maps" %}
+<p>North ↑ · 2010</p><div class="plan"><b>Car park</b><b>Market</b><b>Depot</b><b>Road</b><b>Road</b><b>Road</b><span>River</span><span>River</span><b>Bridge</b></div>
+<p>North ↑ · 2025</p><div class="plan"><b>Garden</b><b>Market</b><b>Flats</b><b>Cycle path</b><b>Cycle path</b><b>Cycle path</b><span>River</span><span>River</span><b>Bridge</b></div>
+{% elif task.key == "process" %}
+<div class="flow"><b>Collect cotton garments</b>↓<b>Sort → remove metal fittings for recycling</b>↓<b>Shred fabric</b>↓<b>Add binding fibre and blend</b>↓<b>Heat and compress into sheets</b>↓<b>Cut and pack insulation</b></div>
+{% elif task.key == "diagram" %}
+<svg viewBox="0 0 420 260" role="img" aria-label="Sunlight heats a dark plate under glass. Air enters at lower left, rises past fruit on two mesh trays and exits through a roof vent.">
+<path fill="#83baf330" stroke="currentColor" stroke-width="2" d="M35 210L230 133V45H300V20H340V45H385V235H35Z"/>
+<path stroke="currentColor" stroke-width="7" d="M48 227L226 162"/>
+<path stroke="currentColor" stroke-width="4" stroke-dasharray="5 3" d="M230 95H385M230 140H385"/>
+<circle cx="46" cy="48" r="27" fill="#fdb442"/>
+<path stroke="#fdb442" stroke-width="4" d="M50 85L90 159M70 76L110 150M85 63L125 137"/>
+<g fill="currentColor" font-size="14"><text x="145" y="141">Glass</text><text x="160" y="212">Dark plate</text><text x="3" y="253">Air inlet ↗</text><text x="237" y="84">Fruit on mesh trays</text><text x="290" y="125">↑  ↑  ↑</text><text x="277" y="184">Warm air ↑</text><text x="253" y="15">Roof vent ↑</text></g>
+</svg>
+{% endif %}
+</figure>

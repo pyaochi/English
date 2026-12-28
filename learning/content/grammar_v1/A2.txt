@@ -1,0 +1,197 @@
+#pronoun-types|Parts of speech|Reflexive, reciprocal and other pronouns
+Distinguish pronouns that point, ask, connect, generalize or refer back.
+Choose a pronoun by asking what it refers to and what it does in the sentence.
+Reflexives such as herself refer back to the subject; the same forms add emphasis in “I made it myself.” Reciprocal each other and one another describe mutual actions. Demonstratives this, that, these and those point to things.\nInterrogatives like who ask questions. Relatives like who or which connect a noun to more information. Indefinites like someone or nothing leave identity open. Many end in one, body or thing and take singular verbs.
+They helped each other.|Who called? The woman who called left a message.|This is mine. Somebody wants it.
+Describe a team project. Say what you did yourself, how teammates helped each other and who organized it.
+He cut [himself/hisself] shaving.|The reflexive form of he is himself.
+Everyone [is/are] waiting.|Everyone takes singular agreement.
+We introduced [ourselves/ourself].|We has a plural reflexive.
+You and I exchanged gifts with [each other/itself].|The exchange is mutual.
+[These/This] are mine.|These points to more than one.
+“Who rang?” uses an [interrogative/indefinite] pronoun.|Who requests an identity.
+“The boy who won” contains a [relative/reflexive] pronoun.|Who introduces a relative clause.
+“Nothing changed”: nothing is [indefinite/reciprocal].|It refers to no particular thing.
+She made it [herself/himself].|The emphatic form agrees with she.
+The cat washed [itself/it’s self].|Itself is one word.
+“Those are expensive”: those is [demonstrative/personal].|It points to a set.
+Someone [has/have] called.|Someone takes a singular verb.
+They blamed [themselves/theirselves] for their own mistakes.|The standard reflexive is themselves.
+“I myself checked”: myself adds [emphasis/a second subject].|Removing myself leaves a complete clause.
+The two friends congratulated [each other/himself] on their shared victory.|Each person congratulated the other.
+
+#determiners|Determiners|Demonstratives and quantifiers
+Match determiners to number, distance and amount.
+Determiners introduce nouns and help identify which ones or how many.
+This and that take singular nouns; these and those take plurals. Possessives like my normally replace articles. Each and every take singular count nouns, while both takes a plural noun.\nSome is common in affirmative clauses and offers. Any is common in negatives and neutral questions. Few and little emphasize scarcity; a few and a little present a small amount positively.
+Both windows are open.|There’s a little juice left.|Would you like some tea?
+Take inventory of a cupboard. Mention what you have, what is almost gone and what you need.
+[These/This] books are heavy.|These matches a plural noun nearby.
+Every [student/students] has a key.|Every takes a singular count noun.
+Both [doors/door] were locked.|Both refers to two.
+Is [that/those] your bike?|That is singular.
+I haven’t got [any/no] cash.|Use any after a negative in standard English.
+[My/The my] phone rang.|A possessive normally replaces the article.
+There are a [few/little] biscuits.|Few goes with countable plurals.
+There is a [little/few] butter.|Butter is uncountable here.
+Each [letter/letters] needs a stamp.|Each selects one at a time.
+“Few people came” stresses [a disappointing shortage/a large crowd].|Few without a emphasizes scarcity.
+“A few people came” means [some people came/nobody came].|A few presents a small positive quantity.
+How [many/much] chairs do we need?|Chairs are countable.
+How [much/many] time remains?|Time here denotes duration.
+[Those/That] buildings across the river are new.|Those points to distant plural objects.
+There isn’t [much/many] space left.|Space meaning available room is uncountable.
+
+#adverbs|Parts of speech|Adverbs of manner, time and degree
+Choose adverbs and place them near what they modify.
+Adverbs tell us how, when, where, how often or to what extent something happens.
+Many manner adverbs add ly, but fast and hard work without it. Good becomes well when describing performance. Hardly means almost not. A word ending in ly can also be an adjective, such as friendly.\nFrequency adverbs usually precede a main verb but follow be or the first auxiliary. Degree words such as very precede adjectives; enough follows them. Time and place often appear at the end.
+She speaks clearly.|I have often wondered about that.|They arrived here yesterday.
+Describe a teammate’s performance. Include how often they practise, how they work and when they last played.
+He drives [carefully/careful].|The adverb describes driving.
+She plays the violin [well/good].|Well describes performance.
+They worked [hard/hardly] all night without a break.|Hard means with great effort.
+I could [hardly/hard] hear a word.|Hardly means almost not.
+The water is warm [enough/enoughly].|Enough follows an adjective.
+“Tomorrow” gives [time/manner].|It says when.
+“Outside” in “Wait outside” gives [place/frequency].|It says where.
+“Often” expresses [frequency/degree of size].|It says how frequently.
+“Extremely” in “extremely hot” modifies [an adjective/a noun].|Hot is an adjective.
+He runs [fast/fastly].|Fast is already an adverb.
+She is [usually/usuallyly] early.|Usually follows be in neutral order.
+We have [never/neverly] visited.|Never fits after the auxiliary.
+“Friendly” in “a friendly dog” is [an adjective/an adverb].|It describes a noun.
+Speak [slowly/slowness], please.|A manner adverb modifies speak.
+“Almost ready”: almost expresses [degree/location].|Almost says how close the person is to being ready.
+
+#conjunctions|Parts of speech|Conjunctions and linking ideas
+Connect equal units, dependent clauses and paired alternatives.
+Conjunctions tell readers how two parts of a sentence fit together.
+Coordinating conjunctions include for, and, nor, but, or, yet and so. They connect equal grammatical units. Subordinators such as because, although, unless and when introduce dependent clauses.\nCorrelative pairs include either … or, neither … nor and both … and. Keep the paired elements parallel. However is a linking adverb: between independent clauses it normally needs a full stop or semicolon before it.
+We stayed because it rained.|Although I was tired, I finished.|Either call me or send a text.
+Explain a delayed delivery. Give the cause with because and the result with so in a separate version.
+Although it was cold, [we stayed/but we stayed].|Although already marks the contrast.
+Either walk [or/nor] take a bus.|Either pairs with or.
+Neither Jo [nor/or] Lee came.|Neither pairs with nor.
+Both rain [and/or] snow fell.|Both pairs with and.
+I stayed home [because/because of] I was ill.|Because introduces a clause.
+We cancelled [because of/because] the storm.|Because of takes a noun phrase.
+“Bread and cheese” uses [coordination/subordination].|The two nouns have equal status.
+“When it rains” is [dependent/independent] in “When it rains, we read.”|When introduces a time clause.
+I was hungry, [so/although] I made lunch.|So introduces the result.
+Choose coffee [or/because] tea.|Or presents alternatives.
+We tried hard, [yet/so that] we failed.|Yet contrasts effort with failure.
+Choose standard punctuation: [I called; however, nobody answered./I called, however, nobody answered.]|A comma alone cannot join these independent clauses.
+She likes both reading and [writing/to writing].|Match the two ing forms.
+“Unless you hurry” means [if you do not hurry/because you hurried].|Unless gives a negative condition.
+I’ll wait here [until/despite] you arrive.|Until introduces a clause giving the end of a time period.
+
+#verb-patterns|Parts of speech|Transitive, intransitive and linking verbs
+Identify direct objects, indirect objects and subject complements.
+Some verbs take an object. Others describe what happens to the subject or what the subject is like.
+Transitive uses have a direct object. Intransitive uses do not. Some verbs allow both: I opened the door; the door opened. Ditransitive patterns contain a recipient and a thing transferred.\nA linking verb takes a complement describing or identifying the subject. In “She became a pilot”, pilot identifies she. A prepositional phrase can add a destination without supplying a direct object.
+The baby slept.|He sent Ana a postcard.|The sky turned orange.
+Describe a delivery: say what arrived, who sent it and how the recipient felt.
+The parcel [arrived/arrived the house] yesterday.|Arrive needs a preposition before a destination such as the house.
+Please explain [the rule to me/me the rule].|Explain normally uses to before the recipient.
+“Birds fly”: fly is [intransitive/transitive].|There is no object.
+“I lifted the lid”: the lid is [an object/a subject].|It is what I lifted.
+“Mia seems calm”: calm is a [complement/direct object].|It describes Mia.
+“I gave Jo tea”: Jo is the [indirect object/direct object].|Jo is the recipient.
+“I gave Jo tea”: tea is the [direct object/subject].|Tea is what changed hands.
+We discussed [the plan/about the plan].|Discuss takes a direct object.
+She listened [to me/me].|Listen normally introduces its target with to.
+“The glass broke” uses broke [intransitively/ditransitively].|There is no direct object.
+“He broke the glass” uses broke [transitively/intransitively].|The glass is the object.
+“The soup tastes good”: tastes is [linking/ditransitive].|Good describes soup.
+“They slept in tents”: in tents is [a prepositional phrase/a direct object].|In introduces the location.
+He became [a doctor/a doctorly].|A noun phrase identifies his profession.
+“Rui sent us flowers” is [ditransitive/intransitive].|Us is the recipient and flowers the direct object.
+
+#past-simple|Tenses|Past simple
+Tell a finished story using regular and irregular past forms.
+Use the past simple for completed events, repeated past actions and past states.
+Regular verbs usually add ed. The ending sounds like t in walked, d in played and an extra syllable in wanted. Irregular forms such as saw and took need to be learned.\nUse did with a base verb for most questions and negatives. Be uses was or were directly. A finished time such as last night normally calls for the past simple.
+We moved in 2020.|Did you catch the bus?|She wasn’t at school yesterday.
+Tell a friend three things you did last weekend and one thing you didn’t do.
+Did you [go/went] home?|Did already marks the past.
+I [saw/seen] him yesterday.|Saw is the past simple; seen needs an auxiliary here.
+They [were/was] late.|They takes were.
+We didn’t [eat/ate].|The base form follows didn’t.
+He [bought/buyed] a coat.|Buy has the irregular past bought.
+She [studied/studyed] last night.|Consonant plus y changes to ied.
+The bus [stopped/stoped].|Double the final p after a stressed short vowel.
+[Was/Did] he tired?|Be forms its own question.
+I [wrote/written] a letter.|Wrote is the simple past.
+We [met/meet] in 2019.|A finished past time takes met.
+“Wanted” ends with [an extra syllable/a silent ed].|After t the ending is pronounced id.
+She [took/taked] my seat.|Took is irregular.
+When [did you leave/you did leave]?|Invert did and the subject in a direct question.
+They [had/haved] dinner at six.|Had is the past of have.
+Where did she [put/puts] the keys?|Did requires base put.
+
+#past-continuous|Tenses|Past continuous
+Describe background activity and interruptions in past narratives.
+Was or were plus ing presents an activity as in progress at a past moment.
+Use was with I, he, she and it; use were with you, we and they. A simple past event can interrupt an activity already in progress. Two continuous clauses can show simultaneous activities.\nThe continuous does not say whether the action was completed. While often introduces a longer activity, but context determines the tense.
+I was reading when the bell rang.|They were talking while I was cooking.|What were you doing at noon?
+Describe a power cut. Set the scene with two ongoing actions and add the moment the lights went out.
+We [were/was] driving home.|We requires were.
+I was [watching/watch] TV at eight.|Use an ing form after was for an ongoing activity.
+She [was/were] singing.|She takes was.
+What [were you doing/you were doing] then?|Direct questions invert were and you.
+They weren’t [listening/listened].|Negation leaves the ing form unchanged.
+While I was walking, I [fell/falling].|Fell is a complete simple past event.
+“I was writing a book” [leaves completion open/proves I finished].|The progressive gives an inside view.
+You [were/was] waiting at the gate.|You takes were.
+The phone rang while he [was sleeping/was sleep].|Was sleeping describes the background.
+It was [raining/rained] as we left.|Rain is an ongoing action here.
+Who [was/is] speaking at that moment yesterday?|Yesterday anchors the activity in the past.
+The children were [playing/play] together.|Were requires the participle in this construction.
+“He was running” contains [an auxiliary and participle/two infinitives].|Was supports running.
+I [knew/was knowing] the answer then.|Know normally describes a state.
+We were [having/have] dinner when the lights failed.|Having dinner was the background activity.
+
+#future-simple|Tenses|Future simple and going to
+Use will, going to and present forms for different future meanings.
+Will plus a base verb can express predictions, promises and decisions made as you speak.
+English uses several constructions for future time. Be going to often signals a prior intention or evidence visible now. The present continuous often signals an arrangement; the present simple can describe a timetable.\nWill has the same form for all subjects. Its negative is will not or won’t. In ordinary future time clauses after when or as soon as, use a present form.
+The phone’s ringing. I’ll get it.|Look at those clouds. It’s going to rain.|The coach leaves at six tomorrow.
+Plan a journey. Mention a timetable, a decision already made and a promise to a friend.
+I will [call/to call] you.|Will takes the bare infinitive.
+She [is going/going] to travel.|The going-to construction needs be.
+We [won’t/willn’t] forget.|Won’t contracts will not.
+He will [help/helps] you.|Modal will takes the base verb.
+[Will/Does] you join us tomorrow?|Invert will with the subject.
+They are going to [move/moving].|Use a base verb after going to.
+I’ll text when I [arrive/will arrive].|An ordinary future time clause uses the present.
+The train [leaves/leave] at seven tomorrow.|A singular timetable subject takes leaves.
+I’m [meeting/meet] May at noon tomorrow.|An arrangement can use the present continuous.
+“I’ll carry that for you” is typically [an offer/a past habit].|Will can offer immediate help.
+Look out! That box [is going to fall/going fall].|Use be going to for a prediction based on current evidence.
+They [will/wills] win.|Will never adds third-person s.
+We’ll leave as soon as she [gets/will gets] here.|Present simple follows this time linker.
+“I’ll” means [I will/I would].|The contraction for would is I’d.
+Are you going [to apply/applying to] for the post?|Use going to followed by base apply for an intention.
+
+#sentence-types|Sentences|Statements, questions, commands and exclamations
+Recognize four clause types and choose punctuation for their purpose.
+A statement gives information, a question asks, a command directs and an exclamation expresses a reaction.
+The usual declarative order is subject then verb. Interrogatives often put an auxiliary before the subject. A subject question like “Who called?” usually needs no extra do. Imperatives use a base verb with an understood you.\nExclamatives can begin with what plus a noun phrase or how plus an adjective or adverb. Form and function differ: “Could you wait?” is a question in form but a request in use.
+The door is open.|Is the door open?|Close the door, please.|What a cold day it is!
+Write a notice for visitors, a question about opening hours and a polite request to wait.
+[Do you live/You do live] here? Use neutral question order.|Direct yes-or-no questions invert the auxiliary.
+[Please wait/Please waiting] here.|An imperative starts with a base verb after please.
+“Turn left” is [imperative/declarative].|It directs someone.
+“She lives here” is [declarative/interrogative].|The subject precedes the verb.
+“Are you ready?” is [interrogative/imperative].|Be comes before the subject.
+[What/How] a lovely view!|What introduces a noun phrase.
+[How/What] quickly time passes!|How modifies the adverb quickly.
+[Don’t/Not] touch the glass.|Negative imperatives use don’t.
+“Could you help?” functions as [a request/a statement of fact].|The speaker seeks assistance.
+Who [called/did called] yesterday?|Who is the subject; use the past verb directly.
+“Sit down” has an understood [you/they].|The instruction addresses the listener.
+A neutral direct question ends with [a question mark/a comma].|A question mark closes a direct question.
+“What a mess!” expresses [an exclamation/a factual question].|It reacts to a situation.
+Where [is the bank/the bank is]?|Invert is and the subject in a direct question.
+“Please take a seat” is [a polite imperative/an exclamative].|Please softens a directive built on the base verb take.

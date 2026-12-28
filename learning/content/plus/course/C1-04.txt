@@ -1,0 +1,23 @@
+relative-scope|Precision in formal English|When “which” refers to a whole event
+Distinguish a comment on a noun from a comment on the preceding proposition.
+“The gallery returned the portrait, which upset the donor.” Did the donor dislike the portrait or its return? A comma signals a supplementary comment but leaves the reader to find its target.
+A supplementary which-clause adds a comment. Its antecedent, the expression it refers back to, can be a noun phrase or an entire event. Try expanding the example: “The portrait upset the donor” or “The fact that the gallery returned the portrait upset the donor.” Agreement may help: an event normally takes singular agreement even if the nearest noun is plural.\nWhere both readings make sense, name the event in a new clause. Use “a decision that” for a deliberate choice and “a delay that” for a lapse of time. These labels add interpretation, so check that the evidence supports them.
+The council cut three routes, which has angered commuters.|The council cut three routes, which were costly to maintain.|The council cut the night bus. That decision angered hospital staff.
+“The crates arrived late, that cost us a shift” uses that to introduce a supplementary relative. Use which after the comma or start a new sentence with “The delay”.
+Write two endings for “The lab replaced the filters, which…”. Make one describe the old filters and the other the cost of replacing them. Rewrite the second with an explicit noun.
+Use agreement and meaning to test the target of which. Name the event when a reader could plausibly select the noun.
+“We lost two invoices, which were unsigned.” What was unsigned? [The invoices/The loss]|Plural were agrees with invoices; a loss cannot bear a signature.
+“They cancelled three trains, which has caused delays.” Has points to [the cancellation/the trains individually].|The event is singular even though three trains were affected.
+After a comma, introduce a comment on the entire vote: “The motion failed, [which/that] surprised us.”|Which can introduce a supplementary clause about the result.
+“The courier arrived late. This delay forced a refund.” Delay identifies [the lateness/the courier].|The abstract noun picks up the timing of the arrival.
+“The curator sold a vase, which was cracked.” The natural antecedent is [the vase/the sale].|Cracked describes the physical object in this context.
+“They lowered the fees, which are now uniform.” Agreement links which to [fees/the act of lowering].|Plural are selects the plural noun fees.
+“The bank froze two accounts, which was unlawful.” What does the sentence judge? [The freezing/The accounts themselves]|Singular was points to the action taken by the bank.
+Avoid implying intention after an unexplained outage: “The network went down. [This interruption/This deliberate intervention] lasted an hour.”|Interruption names the event without assigning a motive.
+“I sent back the manuscript, which annoyed Fran.” If Fran objected to its contents, choose [The manuscript itself annoyed Fran./My returning it annoyed Fran.]|The explicit subject separates the document from the act of returning it.
+“Nell missed the ferry, which meant hiring a car.” What led to the hire? [Missing the ferry/The ferry's design]|The consequence follows from the missed departure.
+Emphasise the consequence of a rejection: “They rejected both bids, which [has delayed construction/have incomplete budgets].”|Singular has and the resulting delay identify the rejection as the cause.
+“The files disappeared, a theft that shocked staff.” What extra claim does theft introduce? [Someone stole them./Staff had kept files.]|Disappearance alone could reflect accidental loss; theft asserts unlawful taking.
+“The choir performed two songs, both of which were new.” Both of which refers to [the songs/the performance as a whole].|Both selects two countable antecedents supplied by songs.
+Keep a supplementary relative in one sentence: [The tide turned, which gave us time./The tide turned, what gave us time.]|What normally supplies its own antecedent; which refers back to the preceding event.
+“The firm bought a mill, which delighted the mayor.” Does the comma alone settle whether the mayor loved the building or welcomed the purchase? [No/Yes]|A supplementary relative can describe either the mill or the whole transaction.

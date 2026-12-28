@@ -1,0 +1,125 @@
+#word-basket
+mc|1|Which word comes first?|Apple/Bread/Rice|Apple opens the list. Bread follows it and rice closes the list.
+match|2|Match position 2 to the word.|Bread/Water/Milk|The second word begins with the sounds br. Both drinks come later.
+match|3|Match position 3 to the word.|Water/Bread/Milk|Water comes between bread and milk. Listen for its two syllables.
+gap|4|Complete the sequence: water, ___, rice.|milk|The fourth word begins with m and ends with the consonants lk.
+short|5|Which word comes last?|rice|The final word is rice. Listen for the long vowel glide followed by an s sound.
+
+#day
+note|2|Morning routine • Get up at ___|seven/7/7:00/seven o'clock|Seven is the time Robin gets up. Listen immediately after “at”.
+gap|3|Robin puts on a ___ coat.|green|Green describes the coat. The speaker gives the colour immediately before the noun.
+mc|4|How does Robin get to school?|On foot/By bicycle/By bus|“I walk” means on foot. Robin does not mention a vehicle.
+short|4|Who walks with Robin?|sister/my sister/his sister/her sister/Robin's sister|Listen after “with”. Robin names a sister as the companion.
+note|6|After school • Sport: ___|football/soccer|The final sentence moves from lunch to the after-school activity, football.
+
+#ticket
+mc|1|Where is the customer going?|The zoo/The bank/The station|The zoo is the destination. The bank is where the customer will catch the bus.
+match|4|Match the adult to the fare.|Five pounds/Three pounds/Eight pounds|“Five pounds for you” gives the adult price. Eight covers both tickets.
+match|4|Match the child to the fare.|Three pounds/Five pounds/Eight pounds|The clerk says “three for the child” after giving the adult price.
+gap|6|The bus is outside the ___.|bank|The clerk answers the location question before giving the departure time.
+short|6|What time does the bus leave?|ten/10/10:00/ten o'clock|The last word is ten. Eight refers to the total price, not the time.
+
+#pool
+mc|1|Why is the small pool closed?|Cleaning/Repairs/A competition|The announcement says “closed for cleaning”. The large pool remains available.
+gap|2|The children will use the ___ pool.|large|“Instead” signals that the lesson has moved to the large pool.
+note|2|Revised start time: ___|eleven/11/11:00/eleven o'clock/11 am|Eleven is the revised time. Half an hour describes the delay.
+note|3|Meeting point: ___ door|blue|The teacher will be at the blue door. The changing rooms are a nearby landmark.
+short|3|Where are the seats for parents?|upstairs|The last word locates the seats upstairs. The door is for children meeting their teacher.
+
+#groceries
+mc|2|Why does Beth skip the tomatoes?|Tom found some/The store has none/They changed the menu|Tom found tomatoes in the fridge. Onions are the ingredient they have run out of.
+match|4|Who will make bread?|Tom/Beth|Tom replies “I’ll make some” to Beth’s question about bread.
+match|4|Who will buy the lemon?|Beth/Tom|Tom asks Beth to pick it up and she agrees in the next turn.
+gap|6|Tom will set the ___ while the bread bakes.|table|Tom will prepare the table at home while Beth is shopping.
+note|7|Beth home by: ___|six/6/6:00/six o'clock|Beth gives six as the latest time she expects to arrive. Two was the onion quantity.
+
+#parcel
+short|1|When did Kim first try to deliver the package?|noon/midday/12/12:00/12 pm|Kim says “at noon”. Six is the time the shop owner leaves.
+mc|2|Why was the package left elsewhere?|It would not fit/The address was wrong/Jamie refused it|Nobody answered and the package was too large for the mailbox. The address was not disputed.
+note|2|Collection point: ___|flower shop/the flower shop/florist/florist's|Kim names a flower shop across the street, rather than the apartment building.
+gap|3|Jamie should bring photo ___.|identification/id|Kim asks for photo identification. An ordinary delivery note would not show a photo.
+mc|3|When should Jamie call Kim?|If something goes wrong/As soon as the message ends/Before picking up the package|“Unless there’s a problem” makes a return call conditional.
+
+#local-news
+mc|1|What has just opened?|A path on a former rail line/A new train service/A college campus|The railway has been converted for walkers and cyclists. The college is a possible future destination.
+note|1|First section • Length in kilometres: ___|four/4|The reporter gives four kilometres between the station and river. Two refers to bridges.
+match|2|Match the volunteers to their contribution.|Cleared the route/Supplied timber/Funded the tunnel|Residents thanked volunteers for winter clearance. Timber came from a business.
+match|2|Match the engineering company to its contribution.|Supplied timber/Cleared the route/Funded the tunnel|The firm provided wood for the bridges. Tunnel funding is still missing.
+short|3|What structure needs repairs before the extension?|tunnel/a tunnel/the tunnel|The last sentence identifies tunnel repairs as the obstacle. The bridges are on the first section.
+
+#cafe-work
+mc|2|How did Sam discover the vacancy?|A notice in a window/A neighbour recommended him/A teacher told him|The note was in the bakery window. A neighbour helped with transport later.
+gap|4|The first bus arrived too ___.|late|The problem was the early start. The bus existed but reached the bakery too late.
+short|4|What did Sam borrow?|bicycle/a bicycle/bike/a bike|Sam borrowed a neighbour’s bicycle to travel before the first bus.
+note|6|First responsibility: washing ___|trays|“At first” identifies washing trays. Shaping bread was a later responsibility.
+mc|8|Which habit has lasted?|Preparing the evening before/Cycling every Saturday/Baking at home daily|Sam still puts clothes and keys by the door. He does not say he continues cycling or baking.
+
+#group-study
+match|2|Ben’s agreed task|Interview shop owners/Take photographs/Draw the map|The camera problem makes Ben propose interviews instead of the photography Lisa suggested.
+match|3|Ruth’s agreed task|Take photographs/Interview shop owners/Draw the map|Ruth has borrowed a camera, so she takes over photography.
+match|4|Lisa’s agreed task|Draw the map/Take photographs/Interview shop owners|Lisa says she will map the neighbourhood to show the locations.
+note|6|Final meeting • Day and time of day: ___|Tuesday morning|Monday afternoon conflicts with swimming. Ruth suggests Tuesday morning and Lisa agrees.
+short|7|Which device is still broken in the art room?|screen/the screen|The failed screen explains the request for printouts. Ben’s broken camera is a separate issue.
+
+#museum
+mc|2|What initially attracted the curator to the dress?|Its appearance under lights/Its list of owners/Its low cost|The dress looked magnificent in the workroom. Names were found in the jacket.
+note|4|Number of names inside the jacket: ___|six/6|Six names match six productions. Thirty is approximately the number of years involved.
+gap|4|The names were sewn into the ___.|lining|The lining is the interior material. The shoulders are mentioned later as fragile.
+mc|6|Why was the jacket not exhibited inside out?|Turning it could damage it/The labels had disappeared/There was no space|The shoulders are too fragile. A photograph shows the lining without stressing them.
+short|8|Where is the dress now?|storage/in storage|The curator says it is in storage. A display next year is only a possibility.
+
+#water
+note|1|Requested outdoor watering frequency: ___ days per week|two/2|The request limits watering to two days weekly. Monday is the start date.
+mc|2|What did the online message get wrong?|It claimed fines would start immediately/It mentioned dry weather/It advised inspections|Officials correct the claim about immediate fines by stressing that the current measures are voluntary.
+gap|2|A separate vote would be triggered below ___ percent.|forty/40|Forty percent is the threshold for a vote. The reservoir currently holds just over half its capacity.
+short|3|On what day can people start booking inspections?|Friday|Friday is the first booking day. Monday starts the watering request.
+mc|3|What must property owners still pay for?|Repairs they approve/The initial inspection/Weekly water figures|Inspections are free, but the contrast after “although” identifies authorised repairs as a private cost.
+
+#festival
+mc|1|Why is the outdoor stage unavailable?|Increasing wind/Morning basketball/Insufficient ticket sales|The supplier refuses to build in the expected wind. Rain may actually stop by lunchtime.
+note|5|Library room • Total capacity including tutors: ___|thirty/30|Twenty-eight children plus two tutors use all thirty places.
+gap|9|The hall cannot admit more people because of the fire ___.|limit|The fire limit applies whether people sit or stand. Extra chairs would not solve the problem.
+match|11|Who will speak to the band’s manager?|Maya/Dan|Maya says she will call before ticket holders hear about the proposed second show.
+match|11|Who is asked to reserve the library and check transport?|Dan/Maya|Maya asks Dan to arrange both tasks. He agrees and promises details by noon.
+
+#ecology
+mc|1|What has certainly doubled in the example?|Reported encounters/The bird population/Available habitat|The lecturer distinguishes the count of observations from the unknown number of birds present.
+short|2|Which bird species illustrates seasonal detectability?|blackbird/blackbirds/male blackbird/a blackbird|The same blackbird is easier to locate when singing on a rooftop than when feeding quietly.
+note|3|Repeated visits • Bird missed on visit number ___|two/2/second/2nd|It is heard on visits one and three. The middle visit supplies the gap.
+gap|3|The interpretation assumes that ___ remained stable.|occupancy|The inference depends on the site remaining occupied during the observation period.
+mc|4|Why avoid widely separated repeat visits?|Real movement may be mistaken for missed detection/Observers cannot return to a site/Birds stop singing permanently|Long intervals allow birds to arrive or leave, so the gap may reflect genuine change.
+
+#seminar
+match|2|Who worries that a speaking count could reward interruption?|Anna/Jess/Tutor|Anna questions her own initial proposal. Jess first suggests written reflections.
+match|3|Who first proposes reflection after a seminar?|Jess/Anna/Tutor|Jess introduces the idea. The tutor then distinguishes learning from contributing.
+note|8|Suggested response window: ___ days|two/2|Anna suggests two days before attention shifts to the next topic. Three refers to seminars in the trial.
+gap|9|A specific contribution can be spoken or ___.|written|Jess expands participation to include written contributions such as discussion-board comments.
+mc|10|Why compare two tutors’ interpretations?|To check consistency before grading/To rank the tutors/To reduce the number of seminars|The ungraded trial tests whether assessors interpret the same evidence similarly before marks are attached.
+
+#night-train
+note|1|First month • Share of available beds booked: ___ percent|eighty/80|Eighty percent describes available beds, not the full planned capacity.
+mc|2|Why could the percentage give an exaggerated impression?|Only half the carriages are operating/All tickets are refundable/The service runs only on weekends|A smaller supply of beds makes high occupancy possible with modest passenger totals.
+gap|4|Low introductory fares may encourage ___ that would otherwise never happen.|trips|The analyst considers newly generated trips alongside passengers switching from daytime trains.
+short|7|When is full capacity expected?|September/in September|The presenter names September as the expected date for all carriages to enter service.
+mc|6|What limitation would remain even after a survey?|People may misjudge what they would otherwise do/Discounts never expire/Occupancy cannot be measured|The proposed question asks travellers to imagine an alternative, which introduces uncertainty.
+
+#archive
+note|2|Removed interval • Duration in seconds: ___|eleven/11|The eleven-second interval includes a chair scraping and a breath. Twenty years refers to circulation of the cassette.
+short|2|What physical format imposed a time constraint?|cassette/a cassette/single cassette/a single cassette|The editor wanted the interview to fit on one cassette. The reel preserved the longer version.
+mc|3|Why mention a passing trolley?|To offer another possible reason for the silence/To identify the actual source of the sound/To prove that the editor falsified testimony|The trolley is hypothetical. The lecturer resists claiming to know the speaker’s thoughts.
+match|5|Match the investigation of the original exchange to its essential source.|Original reel/Shortened cassette/Shipping records|The reel preserves the timing of the question and answer. The cassette removes that context.
+match|5|Match the study of public memory to the version heard at meetings.|Shortened cassette/Original reel/Shipping records|The cassette shaped public reception for almost twenty years, making its alterations historically significant.
+
+#housing
+mc|2|Why does Daniel question the definition of success?|A signed lease can still leave the trust liable/The trust already owns the units/No landlord will accept tenants|Daniel distinguishes initial placement from lasting occupancy. A quick departure can leave rent outstanding.
+note|3|Maximum claim • Months of rent per property: ___|three/3|Rachel proposes three months per claim. This does not cap the total across properties.
+gap|5|Within ten working days landlords expect a ___ rather than payment.|decision|Rachel clarifies that a decision is required within ten days and money may follow later.
+short|10|How many units enter the proposed first phase?|twelve/12/twelve units/12 units|The chair confirms twelve initially. Another twelve are excluded pending a separate decision.
+mc|11|What condition remains before Daniel can promise the deadline?|Trustees must delegate authority/All tenants must renew/The second phase must open|The monthly committee cannot guarantee the turnaround unless the trustees approve delegation on Thursday.
+
+#prediction
+match|1|Bridge warning • Effect of public response|Reduces the predicted problem/Reinforces the prediction/Leaves behaviour unchanged|Drivers divert, preventing the expected congestion on the bridge.
+match|2|Course announcement • Effect of public response|Reinforces the prediction/Reduces the predicted problem/Leaves behaviour unchanged|Earlier applications help create the scarcity the announcement predicts.
+gap|4|The lecturer proposes issuing a ___ forecast.|conditional|The forecast specifies the traffic volume under which delays are likely. This improves precision without settling policy value.
+note|5|Possible location of displaced queues: ___ streets|residential|The lecturer asks whether congestion moved to residential streets outside the original measurement area.
+mc|6|What is the lecturer’s central evaluation principle?|Judge effects across the relevant system/Compare only the forecast and the bridge outcome/Avoid publishing any forecast|The conclusion asks whose decisions changed and where costs fell. A single local outcome cannot capture those effects.

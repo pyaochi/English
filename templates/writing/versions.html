@@ -1,0 +1,7 @@
+{% for v in versions %}
+  <a class="version" href="{% url 'writing-entry' v.pk %}">
+    <div><b>{{ v.task.title }}</b><small>{{ v.created|date:"j M Y · H:i" }} UTC · {{ v.words }} words · {% if v.feedback %}Reviewed{% else %}Draft{% endif %}</small>
+    <p>{{ v.body|truncatechars:80 }}</p></div>
+    {% include 'icon.html' with icon='chevron-right' %}
+  </a>
+{% endfor %}

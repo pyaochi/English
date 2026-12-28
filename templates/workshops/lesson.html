@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="panel article guide-body" style="overflow-wrap:anywhere">
+  <a href="{% url 'workshop-list' unit.series %}?level={{ unit.test.level_id }}">← {{ series_title }}</a>
+  <small>{{ unit.test.level_id }} · {{ entry.unit.module.title }} · {{ entry.unit.title }}</small>
+  <h1>{{ entry.title }}</h1>
+  {% if unit.series == 'ielts' %}<p>Original IELTS practice. This score is a question count, not an official result or band estimate.</p>{% endif %}
+  <small>Focus: {{ unit.topic }}</small>
+  <p><b>Goal:</b> {{ unit.objective }}</p>
+  {% if learning %}
+    <p>{{ entry.concept }}</p><h2>How it works</h2>{{ teaching|linebreaks }}
+    <blockquote>{{ entry.example|linebreaksbr }}</blockquote>
+    {% if collection %}
+      <section><h2>{{ collection.name }}</h2>
+        <div class="actions">
+          <a href="/vocabulary/?collection={{ collection.slug }}">Definitions and examples</a>
+          <a href="/vocabulary/play/cards/?collection={{ collection.slug }}">Study flashcards</a>
+          <a href="/vocabulary/play/quiz/?collection={{ collection.slug }}">Vocabulary quiz</a>
+        </div>
+      </section>
+    {% endif %}
+    <h2>Watch out</h2><p>{{ unit.notes.error }}</p>
+    <h2>Try it yourself</h2><p>{{ entry.task }}</p>
+    <h2>Guided practice</h2>
+  {% elif unit.practice %}
+    <a href="?section=learn">Review the lesson</a>
+    <h2>Mastery checkpoint</h2><p>Score at least 8/10 to complete this lesson. Your first pass earns lesson XP.</p>
+    {% if unit.notes.reference %}<section><h3>Reading text</h3>{{ unit.notes.reference|linebreaks }}</section>{% endif %}
+  {% else %}
+    <p>{{ entry.concept }}</p>
+    {% if entry.skill == "listening" %}
+      <audio id="workshop-audio" controls preload="metadata" style="width:100%" src="/static/listening/workshops/{{ entry.key }}.wav"></audio>
+      <div class="actions" style="flex-wrap:wrap">
+        <button id="speak-text" class="primary">Play / replay</button>
+        <button id="pause-text" disabled>Pause</button>
+        <label>Speed <select id="voice-speed"><option>0.75</option><option selected>1</option><option>1.25</option></select></label>
+      </div>
+      <small role="status" id="voice-state">Recorded computer voice · use the player to seek or replay.</small>
+      <details id="script-box" {% if result %}open{% endif %}><summary>Transcript · try listening first</summary><p id="script-text">{{ entry.example }}</p></details>
+      <script defer src="/static/workshop.js"></script>
+    {% else %}{{ entry.example|linebreaks }}{% endif %}
+    <p>{{ entry.task }}</p>
+    {% if unit.notes.gloss %}<details><summary>Language notes</summary>{{ unit.notes.gloss|linebreaks }}</details>{% endif %}
+    {% if unit.notes.source %}<small>Adapted from SQuAD 1.1, Rajpurkar et al. and Wikipedia contributors · <a href="{{ unit.notes.source }}">Article and history</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Historical extract; details may have changed.</small>{% endif %}
+  {% endif %}
+  {% if error %}<p role="alert">{{ error }}</p>{% endif %}
+  {% if result %}
+    <div class="notice" role="status">{{ result.score }} / {{ items|length }} correct
+      {% if result.created %} · Lesson complete! +10 XP{% elif result.passed %} · Passed{% endif %}
+    </div>
+    {% for i in items %}
+      <div class="review"><b>{{ forloop.counter }}. {{ i.question.prompt }}</b>
+        <p>{% if i.selected.correct %}✓{% else %}✗{% endif %} {{ i.selected.text }}{% if not i.selected.correct %} · Answer: {{ i.solution.text }}{% endif %}</p>
+        <p>{{ i.question.explanation }}</p></div>
+    {% endfor %}
+    <a href="{{ request.get_full_path }}">Try again</a>
+  {% else %}
+    <form method="post">{% csrf_token %}
+      {% for i in items %}<div class="exam-item"><small>Question {{ forloop.counter }} / {{ items|length }}</small>{% include "options.html" with name=i.pk question=i.question %}</div>{% endfor %}
+      <button class="primary">Check answers</button>
+    </form>
+  {% endif %}
+  {% if scores %}<p>Recent scores out of {{ items|length }}, newest first: {{ scores|join:", " }}</p>{% endif %}
+  {% if learning %}<h2>Remember</h2><p>{{ unit.notes.summary }}</p><a class="primary" href="?section=test">Take the ten-question assessment →</a>
+  {% elif following and result %}<a class="primary" href="{% url 'study-set' following.lesson.key %}">Next: {{ following.lesson.title }} →</a>{% endif %}
+</article>
+{% endblock %}

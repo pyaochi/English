@@ -1,0 +1,15 @@
+<div class="voice-review">
+  <small>{{ turn.question }}</small>
+  <p><b>You:</b> {{ turn.text }}</p>
+  {% if turn.fallback %}<p role="status">AI review unavailable or requested too soon. Local feedback is shown.</p>{% endif %}
+  <h3>{% if turn.ai %}AI feedback{% elif lesson.repeat %}Word comparison{% else %}Local feedback{% endif %}</h3>
+  <p>{{ turn.feedback }}</p>
+  {% if turn.grammar %}<p><b>Language check:</b> {{ turn.grammar }}</p>
+  {% elif not lesson.repeat %}<p>No common grammar patterns flagged by the local checks. Other errors may remain.</p>{% endif %}
+  {% if turn.revision %}<p><b>Suggested revision:</b> {{ turn.revision }}</p>{% endif %}
+  {% if turn.natural %}<p><b>Another way to say it:</b> {{ turn.natural }}</p>
+    <button type="button" data-say="{{ turn.natural }}">Hear alternative</button>
+  {% endif %}
+  <p><b>Practise:</b> {{ turn.tip }}</p>
+  <button type="button" data-say="{{ turn.model }}">{% include 'icon.html' with icon='volume-2' %} {{ turn.model }}</button>
+</div>

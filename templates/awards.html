@@ -1,0 +1,12 @@
+<section class="panel block">
+  <div class="between"><h3>Achievements</h3><small>{{ earned_count }} / {{ awards|length }} earned</small></div>
+  <div class="medals">
+    {% for row in awards %}
+      <div class="{% if row.earned %}earned{% endif %}">
+        <div class="medal">{% include 'icon.html' with icon='award' %}</div>
+        <b>{{ row.badge.title }}</b>
+        <small>{% if row.earned %}Earned{% else %}{{ row.badge.description }}{% endif %}</small>
+      </div>
+    {% empty %}<p>No achievements available yet.</p>{% endfor %}
+  </div>
+</section>

@@ -1,0 +1,242 @@
+a1-checkin|A night away|Checking in at a hotel|speaking
+Give a booking name, check the number of nights and ask for a key.
+You arrive at a hotel. The person at the front desk needs to find your name on a list before giving you a room.
+A booking is a room you have asked the hotel to keep for you. Check in means tell the hotel you have arrived. Say “I have a booking under Lee.” Under gives the name on the list. Count nights by counting the times you sleep there. A key card is a card that opens the door.
+I’d like to check in, please.|What name is the booking under? — Lee.|Two nights, please. We leave on Sunday.
+“I am a booking” makes you sound like a place on a list. Say “I have a booking.” Give the name on the booking even if a friend made it.
+Invent a hotel name and a booking name. Act out arriving on Friday and leaving on Monday. Ask for two key cards.
+Start with check-in, give the name on the list and confirm how many nights you will stay.
+You arrive at your hotel. Ask to [check in/check out].|Check in means tell the hotel you have arrived.
+“I have a booking under Ali.” What is Ali? [The booking name/The room price]|Under introduces the name on the list.
+Which item can open a hotel room? [A key card/A dinner menu]|The key card opens the door.
+You sleep at the hotel on Friday and Saturday. How many nights? [Two/Three]|Count the two nights you sleep there.
+“What name is it under?” — [Park./Two nights.]|Park can be the family name on the booking.
+Choose the usual hotel phrase: “I [have/am] a booking.”|You have a booking for a room.
+We arrive on Monday afternoon and leave on Tuesday morning. We stay [one night/two nights].|Only Monday night is in the stay.
+“How many people?” — [Two adults./Two nights.]|Adults tells us who is staying.
+“How many nights?” — [Three, please./Room three.]|The question asks for the length of the stay.
+You need a card for you and a card for Leo. Ask for [two key cards/one key card].|One for each person makes two.
+“The room is ready.” Can you go to it now? [Yes/No]|Ready means you can use it now.
+“Please sign here.” Should you [write your signature/say the room number]?|Sign means write your name as a signature.
+Which place helps guests arriving at a hotel? [The front desk/The swimming lane]|The front desk handles check-in.
+Your friend Kim made the booking under her name. Which name helps the clerk find it? [Kim/The name of your street]|The clerk looks for the booking name.
+You forgot the room number. Ask [What’s my room number?/What’s the hotel’s name?]|Room number asks for your own room.
+
+a1-room-types|A night away|Choosing a hotel room|reading
+Compare beds, prices and food on a short room list.
+Read this hotel list: “Single: one small bed, £40. Twin: two small beds, £65. Double: one large bed, £60. Prices are for one room for one night. Breakfast costs £5 per person.”
+A single room here is for one guest. Twin beds are two separate beds. A double bed is one wide bed for two people. Per room means the price covers the room. Per person means you pay that amount for each guest. Look at the bed details before you choose.
+Two friends want separate beds. They choose the twin.|Two guests share a double. The room costs £60 in total.|Breakfast for two costs £10.
+Double can mean one big bed. It does not always mean two beds. Read the hotel’s own list.
+Choose a room for two guests who want separate beds. Write its name, the room price, the cost of two breakfasts and the total for one night.
+Check the number of beds, the price for the room and any cost for each guest.
+@reference Single: one small bed, £40. Twin: two small beds, £65. Double: one large bed, £60. Prices are for one room for one night. Breakfast costs £5 per person.
+Which room has one small bed? [Single/Twin]|The list gives the single one small bed.
+How many beds are in the twin? [Two/One]|Twin here means two separate small beds.
+Which room has the large bed? [Double/Single]|The double has one large bed.
+What does £40 buy on this list? [One night in a single/One breakfast]|The single room costs forty pounds a night.
+Is breakfast included in the room price? [No/Yes]|The list gives breakfast a separate price.
+Two guests want one wide bed together. Choose [the double/the twin].|The double gives them one large bed.
+Which room costs £65 without food? [Twin/Double]|The twin price is sixty-five pounds.
+Two guests stay in the double for one night without breakfast. How much in total? [£60/£120]|The hotel charges for the room once.
+Which costs less for one night, the twin or the double? [The double/The twin]|Sixty pounds is less than sixty-five.
+One guest has breakfast. What is the food bill? [£5/£40]|Breakfast is five pounds per person.
+Three people buy breakfast. How much do they pay for food? [£15/£5]|Each person pays five pounds.
+One night in a single with one breakfast costs [£45/£40].|Add five pounds to the forty-pound room.
+How much is the single for two nights without food? [£80/£45]|Two nights cost twice forty pounds.
+Two friends want a bed each in one room. Which room works? [Twin/Single]|Only the twin has two beds.
+Which words show you pay for each breakfast guest? [Per person/One room]|Per person means for each guest.
+
+a1-hotel-card|A night away|Reading a hotel information card|reading
+Find a service, its opening hours and a leaving time on a guest card.
+The card says “Breakfast: garden room, 7 am to 9 am. Pool: 10 am to 8 pm. Front desk: call 0 at any time. Check out by 11 am. Leave room keys at the desk.”
+An information card gives short facts. Find a label like Pool before reading the numbers. From one time to another gives the start and end. At any time means day or night. Check out means finish your stay and leave the room. By 11 means at eleven or earlier.
+Breakfast begins at seven in the morning.|The pool closes at eight in the evening.|You can call the desk at night.
+The last time for breakfast and the last time to leave your room can be different. Check the label each time.
+Make a morning plan for this hotel. Pick a breakfast time, a short swim after the pool opens and a time to return the key before eleven.
+Read the name of the service first. Check am or pm and look for the time limit.
+@reference Breakfast: garden room, 7 am to 9 am. Pool: 10 am to 8 pm. Front desk: call 0 at any time. Check out by 11 am. Leave room keys at the desk.
+Where do guests eat breakfast? [Garden room/Front desk]|Garden room follows the breakfast label.
+When does breakfast begin? [7 am/9 am]|The earlier time starts the meal.
+What opens at 10 am? [The pool/The breakfast room for breakfast]|Ten is the first pool time.
+Which number calls the front desk? [0/11]|Call zero reaches the desk.
+What must you return to the desk? [Room keys/Your breakfast]|The final line names the keys.
+Can you get breakfast at 8:30 am? [Yes/No]|Eight thirty is between seven and nine.
+At 9:30 am, which service has finished for the day? [Breakfast/The pool]|Breakfast ends at nine. The pool opens later.
+Can you swim at 7 pm under these rules? [Yes/No]|The pool stays open until eight pm.
+When does the pool close? [8 pm/8 am]|The card gives an evening closing time.
+It is midnight. Can a guest call the desk? [Yes/No]|At any time includes midnight.
+Which action ends a hotel stay? [Check out/Call for breakfast]|Guests check out when they leave.
+What is the latest checkout time on the card? [11 am/11 pm]|The card says eleven in the morning.
+Does leaving the room at 10:45 am meet the rule? [Yes/No]|Ten forty-five is before eleven.
+You leave at noon. Is that on time for checkout? [No/Yes]|Noon is an hour after eleven am.
+Which happens first in the morning? [Breakfast ends./The pool opens.]|Nine am comes before ten am.
+
+a1-extra-towel|A night away|Asking for something extra|speaking
+Ask hotel staff for another item and say how many you need.
+Two people share a room. There is only one towel. You want one more so each person has a towel.
+Extra means more than you have now. Another means one more with a singular noun: another towel. For two or more, put the number before more and use a plural noun: two more towels. A pillow goes under your head. A blanket keeps you warm. A towel helps you dry yourself.
+Could we have another towel, please?|Can you bring two more pillows to room six?|One extra blanket is enough, thank you.
+Say “another pillow” or “two more pillows”. Do not say “another two pillow”. After two, make pillow plural.
+Draw a hotel room for three guests with one towel, two pillows and three blankets. Phone the desk and ask for the missing items so everyone has one of each.
+Name the item and the extra number. Use another for one more and give the room number for delivery.
+You need one more towel. Ask for [another towel/another towels].|Another comes before the singular towel.
+What do you put under your head in bed? [A pillow/A room key]|A pillow supports your head.
+You feel cold in bed. Ask for [a blanket/a cup with no drink].|A blanket helps keep you warm.
+After a shower you dry yourself with [a towel/a lamp].|A towel takes water off your skin.
+“Two more pillows” means [add two pillows/take two pillows away].|More adds to what you have.
+You have two towels and need three in total. Ask for [one more/two more].|One extra makes three in total.
+“An extra chair” means [one more chair/no chair at all].|Extra means more than before.
+Please bring three more [blankets/blanket].|Three takes a plural count noun.
+“Which room shall I bring them to?” — [Room nine./Two pillows.]|Room nine gives the delivery place.
+Ask politely for a second cup. [Could I have another cup, please?/I have a cup.]|The question asks for one more.
+“We have enough towels.” Do we need more towels? [No/Yes]|Enough means we have the number we need.
+“Just one more, thanks.” How many extra items should staff bring? [One/All of them]|Just one limits the extra number.
+You have one pillow and get two more. How many now? [Three/Two]|Two more join the first pillow.
+Which request asks someone to move an item to you? [Please bring a chair here./Please take this chair away.]|Bring here moves the chair towards you.
+The desk asks “Anything else?” You need nothing more. [No, that’s all, thanks./Yes, another towel.]|That’s all ends the request.
+
+a1-packing|A night away|Packing and unpacking a bag|vocabulary
+Describe putting things into a bag, taking them out and leaving things behind.
+You are ready for a short trip. Your bag is open on the bed. What goes in it? What stays at home?
+Pack means put things into a bag for a trip. Unpack means take them out after you arrive. A zip closes a bag. A pocket is a small place in or on a bag for little things. Leave something behind means go away without it. To check your bag, look inside and see what you have.
+I pack a shirt and a book.|I keep my ticket in the front pocket.|At the hotel I unpack my bag.
+“I packed my bag” means the things went in. “I picked up my bag” means I lifted it. Look carefully at pack and pick.
+Put five things on a table. Choose three for a trip. Say what you pack, what you leave behind and what you unpack first.
+Pack things before the trip and unpack them after it. Use a pocket for small items and a zip to close the bag.
+You put clothes into a bag for a trip. You [pack/unpack] it.|Pack means put the things inside.
+At the hotel, take your clothes out. You [unpack/pack] the bag.|Unpack means take the things out.
+Which part can close a travel bag? [A zip/A bus ticket]|A zip joins the sides of the opening.
+A small place on the front of a bag is a [pocket/pillow].|A pocket holds small things.
+“I left my hat behind.” Do I have it with me now? [No/Yes]|You went away without the hat.
+“Check your bag for your phone.” What should you do? [Look inside the bag./Buy another bag.]|Check means look to see if it is there.
+“Pick up your case.” Which action fits? [Lift it./Put socks inside it.]|Pick up means lift from a place.
+I put my keys [in/at] the small pocket.|Use in for the inside of a pocket.
+Your bag is empty. What is inside? [Nothing/All your clothes]|Empty means there are no items inside.
+“My bag is full.” Is there much room for more? [No/Yes]|Full means the space is used.
+“Take the book out of the bag.” Where is the book at the end? [Outside the bag/Inside the bag]|Out of means from inside to outside.
+To get something from a closed bag, first [open it/close it again].|Opening the bag gives you access.
+“I packed everything except my boots.” What stayed out? [My boots/Everything else]|Except names the things left out.
+“Put the ticket back in your pocket.” Was it there before? [Yes/No]|Back means return to the earlier place.
+Which job comes after you reach your hotel room? [Unpack for your stay./Pack at home for the trip.]|Unpacking follows arrival at the hotel.
+
+a1-transport-by|Getting around|By bus or on foot?
+Say how you travel and choose between by, on and in.
+At school a friend asks “How do you get here?” Give the way you travel. You can name the type of transport or say you walk.
+Use by with the type of transport alone: by bus, by car, by bike, by train. Walking is different: say on foot. When you name a particular vehicle with the or my, say on the bus, on the train or in my car. Use on a bike because you sit on it.
+I go to work by train.|I’m on the train now.|We came in my sister’s car.
+“By the bus” can mean beside the bus. To tell someone how you travel, say “I go by bus” or “I take the bus.”
+Draw a trip with three parts: walk to a stop, ride a bus and finish in a friend’s car. Write one sentence about each part.
+By plus a transport word tells how you travel. Walk on foot. Use on or in with a particular vehicle.
+I travel to school [by/on] bus.|Use by with bus alone for transport.
+We walk to the library. We go [on/by] foot.|On foot is the usual phrase for walking.
+I’m sitting [on/by] the bus as it moves.|On the bus means riding inside it.
+She is a passenger [in/on] my car.|Use in for travelling inside a car.
+“How do you get to work?” — [By bike./At eight.]|How asks for the way you travel.
+They travel across the country [by/in] train.|Train alone follows by here.
+“I’m on the train to Leeds.” Where is the speaker? [Travelling inside the train/Waiting beside the train]|On the train means riding inside it.
+Choose the phrase for walking: [on foot/on feet].|The travel phrase uses singular foot.
+My brother goes to college [by/at] bike.|By bike names his form of transport.
+“I take the bus.” How do I travel? [By bus/On foot only]|Take the bus means travel by bus.
+I came here [in/by] Dad’s car.|In goes with this particular car.
+We travelled to the island [by/at] boat.|By boat gives the travel method.
+“The café is by the bus stop.” Here by means [near/using for travel].|The sentence gives the café’s place.
+Choose a complete answer to “How do you travel?” [I go by car./I go by the car for transport.]|By car names the method without the.
+Kim walks every morning. Does she travel on foot then? [Yes/No]|Walk and go on foot describe the same action.
+
+a1-board-leave|Getting around|Getting on and getting off
+Use get on, get off, get in and get out of for different vehicles.
+Your bus arrives. You go through the door and find a seat. At the next stop, another person leaves. English uses different small words for these actions.
+Get on means enter a bus, train or plane. Get off means leave it. For a car or taxi, use get in to enter and get out of to leave. Use at for the stop or station where the action happens. In “Get off at Park Road”, the bus is clear from the situation.
+We get on the bus at the school.|Get off at the last stop.|I get in the taxi and get out of it at home.
+Say “Get out of the car.” Keep of before the car. With a bus, say “Get off the bus.”
+Imagine travelling by taxi and then by train. Describe entering and leaving each vehicle. Give the place for each change.
+Use on and off for the bus or train. Use in and out of for a car or taxi.
+Enter a bus: get [on/off] the bus.|On describes entering the bus.
+Leave the train: get [off/on] the train.|Off describes leaving the train.
+Enter a car: get [in/off] the car.|In takes you inside the car.
+Leave a taxi: get out [of/to] the taxi.|Out of comes before the vehicle.
+Get off [at/to] the next stop.|At introduces the stopping place.
+“Please get on the train now.” Should you enter or leave? [Enter/Leave]|Get on invites you to enter.
+“I get off at the hospital.” Where does my bus ride end? [At the hospital/At my first stop before I ride]|Get off marks the end of the ride.
+The taxi door is open. I want to start my ride. I get [in/out].|In starts the ride from outside.
+Choose the usual phrase for leaving a car. [Get out of the car./Get off the car seat and stay inside.]|Out of the car means leave the vehicle.
+You are on the bus. Your stop is here. It is time to [get off/get on].|You are already inside and need to leave.
+We board a plane. We get [on/off] it.|Board means get on a vehicle.
+“Where do I get off?” — [At King Street./By train.]|Where asks for the stopping place.
+You get out of the taxi. Are you still inside it? [No/Yes]|Out of means you are outside now.
+The driver says “Wait before you get on.” Should you enter now? [No/Yes]|Wait asks you to enter later.
+“Get off the bus and get in the car.” Which vehicle do you leave? [The bus/The car]|Get off names the vehicle you leave.
+
+a1-lift|Getting around|Using a lift in a building|reading
+Read floor labels and say whether to go up or down.
+The lift sign says “G: Street and café. 1: Shoes. 2: Toys. 3: Books. Lift out of service after 6 pm. Stairs beside the lift.”
+A lift takes people up and down in a building. In this building G means ground floor, at street level. Floor 1 is one floor up from G. Press a button to choose a floor. Up takes you to a higher floor. Down takes you to a lower one. Out of service means you cannot use the lift.
+From G to shoes, go up one floor.|From books to toys, go down one floor.|Press G to return to the street.
+In some countries floor 1 is at street level. Check the sign in this building. Here the street is on G.
+Draw the four floors. Plan a visit from the café to books, then shoes, then the street. Write the button and direction for each trip.
+Read the floor labels in this building. Find where you are and where you want to go before you press a button.
+@reference G: Street and café. 1: Shoes. 2: Toys. 3: Books. Lift out of service after 6 pm. Stairs beside the lift.
+What does G mean on this sign? [Ground floor/Garden only]|G marks the floor at street level.
+Which button takes you to shoes? [1/2]|Shoes are on floor one.
+At street level, what can you visit? [The café/The book area]|The café shares G with the street.
+To go to a higher floor, go [up/down].|Up moves you to a higher place.
+What do you press to choose a floor? [A button/A book]|The lift has buttons for floors.
+Which floor has toys? [2/3]|Toys follow the number two.
+You are at shoes and want books. Which direction? [Up/Down]|Three is above one in this building.
+How many floors down from books to toys? [One/Two]|From three to two is one floor.
+Which is the highest floor listed? [Books/Shoes]|Books are on three, the highest number.
+From toys to street level, press [G/1].|The street exit is on G.
+Where are the stairs? [Beside the lift/Inside the lift]|Beside means next to the lift.
+Can you use the lift at 7 pm? [No/Yes]|Seven pm is after the service ends.
+Which words say the lift cannot be used? [Out of service/Street and café]|Out of service means unavailable.
+How many floors up from G to toys? [Two/Three]|Go from G to one and then two.
+You are on floor 1. Which place is one floor below you? [The café/Toys]|G is below one and has the café.
+
+a1-crossing|Getting around|Reading signs at a crossing|vocabulary
+Name the parts of a pedestrian crossing and understand simple instructions.
+You are walking beside a road. There is a place for people to cross. Read the sign before you move.
+A pedestrian is a person walking. The pavement is the path beside the road for people on foot. A crossing is a place to go across the road. The kerb is the edge of the pavement. A traffic light gives a signal. At this crossing a sign says “Press the button. Wait for the green person. Check the road is clear before crossing.”
+Stand on the pavement away from the edge.|Wait means stay where you are for now.|Look both ways means look left and right.
+“Green person” is the signal for people walking here. A green light for cars is a different signal. Always check that it is safe before moving.
+Draw the pavement, road and crossing. Mark the button and the waiting place. Tell a friend what the sign asks you to do in order.
+Read the signal for pedestrians. Wait in a safe place and check the road before you cross.
+Who is a pedestrian? [A person walking/A person driving a bus]|A pedestrian travels on foot.
+Which path is beside the road for walkers? [The pavement/The middle of the road]|The pavement gives people a place to walk.
+What is a crossing for? [Going across the road/Parking a car]|A crossing helps people reach the other side.
+What is the edge of the pavement called? [The kerb/The roof]|Kerb names the edge by the road.
+“Wait here.” Should you move across now? [No/Yes]|Wait means stay where you are.
+“Press the button.” What do you use your finger for? [Pushing the button/Reading the clock]|Press means push with your finger.
+“Look both ways.” Which directions do you check? [Left and right/Up only]|Both ways includes each side.
+“Wait for the green person.” Which picture matters here? [A person/A car]|The instruction names the pedestrian signal.
+The sign tells you to check before crossing. When should you check? [While still on the pavement/Only after crossing]|Before means earlier than the action.
+“Keep away from the edge.” Where should you stand? [Back from the kerb/On the very edge]|Away from means leave some space.
+Which word means go from one side to the other? [Cross/Wait]|Cross means reach the opposite side.
+“Stop at the kerb.” What must you stop doing? [Walking forward/Looking for traffic]|Stop tells you to stop moving.
+Which word means a sign that tells you when to act? [Signal/Pocket]|A signal gives information about an action.
+“The road is clear.” Here clear means [nothing is in the way/the road is made of glass].|Clear describes an open path in this use.
+Which person is on foot? [The woman walking to school/The man sitting in a taxi]|On foot means walking.
+
+a1-taxi|Getting around|Telling a taxi driver where to stop|speaking
+Give a destination and choose a safe place to end a ride.
+You need to get to the station. There are two doors. Tell the driver the place first and then the door you want.
+Your destination is the place you want to reach. An entrance is a way into a building. Main means the most important one. Use “Could you take me to …?” to start the ride. Near the end, “Here is fine” means this place is good. Ask the driver to stop where it is safe. The fare is the price of the ride.
+Could you take me to the station, please?|The main entrance, please.|Here is fine, thanks. How much is the fare?
+“Take me to the station” asks for a ride. “Meet me at the station” asks someone to be there. Choose the action you want.
+Act out a ride to a hotel. Give the hotel name, choose an entrance and ask the fare. Let the driver suggest a different safe stopping place.
+Say where you want to go, give a detail near the end and ask for the price of the ride.
+The driver asks “Where to?” Answer [The station, please./Two people, please.]|Where to asks for a destination.
+You travel from home to school. Your destination is [school/home].|The destination is the end of this trip.
+Which word means a way into a building? [Entrance/Receipt]|An entrance lets people go inside.
+“Main entrance” means [the most important entrance/the price of entry].|Main tells you which entrance.
+The fare is [the cost of the ride/the driver’s name].|Fare is the price for transport.
+Could you take me [to/at] the museum, please?|To introduces the place you want to reach.
+“Here is fine.” Does the passenger like this stopping place? [Yes/No]|Fine means this place is good.
+Ask the cost of a taxi trip. [How much is the fare?/How far is the door?]|How much asks for a price.
+“Please stop near the park.” Where should the ride end? [Close to the park/Far from the park]|Near means a short distance away.
+“The side entrance, please.” Which detail is the passenger giving? [Which entrance to use/How much to pay]|Side identifies a particular entrance.
+The driver says “I can’t stop here.” Accept a safe place ahead: [The next safe place is fine./Stop here now.]|The next safe place accepts the driver’s limit.
+“Is this the right hotel?” Confirm it. [Yes, this is it./No, it’s the next one.]|This is it confirms the place.
+“Can you wait a minute?” What does the passenger ask for? [A short wait/A new car]|A minute is a short time.
+Ask someone to be at the station when you arrive. [Meet me at the station./Take me away from the station.]|Meet me asks the person to be there.
+Which line ends the ride politely? [Here is fine, thank you./Take me somewhere else.]|Here is fine accepts this stopping place.

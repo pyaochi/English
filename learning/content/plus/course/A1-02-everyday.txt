@@ -1,0 +1,241 @@
+a1-library|Using local services|Borrowing books from a library|vocabulary
+Ask to borrow a book, find its return date and ask for more time.
+You see a book you like. You want to read it at home. At the desk, show your library card and ask about the rules.
+Borrow means take something for a time and give it back. You borrow a book from the library. The library lends it to you. Return means give back. A due date is the last day to return the book on time. To renew a book is to get more time to keep it. Ask first: another reader may want it.
+Can I borrow this book? — Yes, for two weeks.|When is it due? — On Friday.|Can I renew it? — Yes, you can keep it until next Friday.
+“Can I lend this book from you?” puts the people in the wrong roles. Ask “Can I borrow this book from you?”
+Make a library slip with a book title and a due date. Ask a partner for the book and more time. Write the new date on the slip.
+The reader borrows. The library lends. Return the book by the due date or ask to renew it.
+I want to read this at home. Can I [borrow/lend] it from you?|You take the book for a time.
+The library can [lend/borrow] the book to Max.|The library gives Max the book for a time.
+“Bring it back” means [return it/buy it].|Return means give something back.
+A slip says “Due: Monday”. What does Monday tell you? [When to return the book/Who wrote the book]|Due gives the last day for return.
+You need another week with the same book. Ask to [renew it/sell it].|Renewing gives you more time.
+I borrowed a book [from/to] the school library.|From introduces the place that lent it.
+Ned lent a comic [to/from] his sister.|To introduces the person receiving the comic.
+“For how long?” — [For ten days./Ten books.]|Days measure the time you can keep something.
+It is due on Friday. You return it on Thursday of that week. Are you late? [No/Yes]|Thursday comes before the last day.
+You bring it back the day after its due date. It is [late/early].|After the due date means late.
+The desk asks for your library card. Show [your reader’s card/the book cover].|The card identifies you as a reader.
+“You can keep it until Tuesday.” Which question does this answer? [When must I bring it back?/Where is the desk?]|Until Tuesday gives a time limit.
+Mia borrows a story from Dan. Who gets it back at the end? [Dan/Mia]|Dan lent it and receives it back.
+“Sorry, you can’t renew it.” What should you do by the due date? [Return the book./Keep it for another month.]|The library has refused more time.
+You return a book. Is it still at your home? [No/Yes]|You have given the book back.
+
+a1-post|Using local services|Sending a parcel|vocabulary
+Name the things you send, choose a service and ask for proof of payment.
+At the post office, you have a birthday card and a box of toys. The clerk asks what you want to send and how fast it must arrive.
+A letter is a written message. Put it in an envelope. A parcel is a wrapped object or box you send. A stamp shows payment for sending a letter. Postage is the cost of sending something. The sender sends it; the receiver gets it. A receipt shows what you paid. Ask “How long will it take?” to check the travel time.
+I’d like to send this parcel to Rome.|How much is the postage? — Five pounds.|Can I have a receipt, please?
+Use send for the action at your end and arrive for the other end. “I send it today. It arrives tomorrow.”
+Draw a card and a box. Tell a clerk where each one is going. Ask the price, check the travel time and request a receipt.
+Say what you are sending and where. Check the cost and the arrival time separately.
+Put a paper letter inside [an envelope/a stamp].|An envelope holds the letter.
+A wrapped box going by post is a [parcel/receipt].|Parcel names the item you send.
+What do you stick on an envelope to pay for a letter? [A stamp/A birthday card]|A stamp shows payment for postage.
+“How much is the postage?” asks about [cost/distance].|Postage is the price of sending something.
+“How long will it take?” — [Three days./Three pounds.]|Days tell you the travel time.
+Ana sends a gift to Joe. Ana is the [sender/receiver].|Ana starts the journey of the gift.
+Rita gets a parcel from Leo. Who is the receiver? [Rita/Leo]|Rita gets the parcel from Leo.
+I want to send this box [to/at] Paris.|To introduces the destination after send.
+Which paper shows how much you paid at the post office? [A receipt/A blank envelope]|The receipt records your payment.
+“It arrives on Tuesday.” When does the receiver get it? [On Tuesday/Before it leaves]|Arrives means reaches the destination.
+The clerk asks “What’s inside?” — [Two books./By Friday.]|Inside asks about the contents.
+“Where is it going?” — [To Lima./A pair of socks.]|The clerk wants the destination.
+For a faster service, would you choose [next day/five days]?|Next day takes less time.
+“One stamp for each letter.” You have three letters. Buy [three stamps/one stamp].|Each letter needs its own stamp.
+The clerk says “Keep this receipt.” Should you [save it/throw it away]?|Keep means hold on to it.
+
+a1-salon|Using local services|At the hairdresser’s|speaking
+Describe how you want your hair cut and say which parts to leave alone.
+The hairdresser asks “How would you like it?” Point to your hair and say how much to cut.
+A trim is a small cut to tidy the ends of your hair. The sides are near your ears. The back is behind your head. A fringe is hair over your forehead. Use “Leave ...” to say what should stay the same. Use “Take ... off” for the amount to cut. Show a small length with your fingers and say “About this much.”
+Just a trim, please.|Take two centimetres off the back.|Please leave the front as it is.
+“Take two centimetres off” says how much to remove. “Leave two centimetres” says how much hair you want to keep.
+Draw a head from the side. Mark two places to cut and one to leave alone. Give the hairdresser three short instructions.
+Name the part, then say how much to cut or keep. Check the length before the cut.
+You want only a small cut. Ask for [a trim/a completely new style].|A trim tidies the ends.
+Hair near both ears is at the [sides/back only].|Each ear is on a side of your head.
+The hair over your forehead is your [fringe/neck].|Fringe names hair at the front.
+“Leave the back as it is.” Should the hairdresser cut the back? [No/Yes]|As it is means without a change.
+You show a short length with two fingers. Say [About this much./About this time.]|The gap shows an amount.
+Please take one centimetre [off/in] the ends.|Take off means remove here.
+“Keep it long on top.” Which part should stay long? [The top/The sides only]|On top names the area above your head.
+You want no change at the front. Say [Leave the front, please./Cut the front short.]|Leave asks for no change here.
+“Is this short enough?” You want another small cut. Say [A little shorter, please./That’s perfect.]|Shorter asks for more hair to be cut.
+Your hair is ten centimetres long. Take two off. How much stays? [Eight centimetres/Two centimetres]|You remove two from ten.
+“Leave three centimetres.” How much should stay? [Three centimetres/None]|Leave gives the length to keep.
+Which request keeps your ears under your hair? [Please cover my ears./Please show my ears.]|Cover asks for hair over the ears.
+The cut is exactly right. Say [That’s just right, thanks./Much shorter, please.]|Just right means no change is needed.
+“Would you like a wash?” Accept politely: [Yes, please./No, thanks.]|Yes accepts the offer of a wash.
+Ask to see the back of your hair. [Can I see the back?/Can I come back tomorrow?]|See the back asks for a view of your hair.
+
+a1-cinema|Using local services|Finding a seat at the cinema|reading
+Read the screen, row and seat on a cinema ticket and follow the right sign.
+Your ticket says “Moon Road · Screen 3 · Row F · Seat 8 · 18:20”. Your friend has F9. Find the room before you look for your seats.
+A cinema can have several rooms. Screen 3 on a ticket means the room showing your film. A row is a line of seats. Here letters name rows and numbers name seats in each row. F8 means row F, seat eight. The same seat number can appear in several rows. An aisle is a path between seats. Keep it clear.
+Screen 3 → means go right for room three.|Row F: 6, 7, 8, 9. Seats 8 and 9 are next to each other.|18:20 means twenty past six in the evening.
+“Screen 3” does not mean sit in seat 3. Read the label next to each number.
+Make two tickets for a film. Give them the same room and row but different seats. Draw the row, then mark both seats.
+Check the room, find the row letter and then match the seat number.
+@reference Moon Road · Screen 3 · Row F · Seat 8 · 18:20
+On the Moon Road ticket, which number names the room? [3/8]|Screen 3 identifies the room.
+Which letter tells you the row for Moon Road? [F/M]|The ticket says Row F.
+Read F8 aloud: [Row F, seat eight./Row eight, seat F.]|The letter comes before the seat number.
+Moon Road starts at [6:20 pm/8:20 pm].|18:20 is six twenty in the evening.
+Which place must stay clear for people to walk? [The aisle/The seat back]|The aisle is a path.
+“River Cat · Screen 5 · Row B · Seat 12”. Which room do you enter? [Screen 5/Screen 12]|The number after Screen names the room.
+Your ticket says B12. You find D12. What is wrong? [The row/The seat number]|The number matches but the letters differ.
+You need E4. You are at E6. What must change? [The seat number/The row letter]|Both places are in row E.
+Seats in line: A1, A2, A3, A4. Which seat is between A2 and A4? [A3/A1]|A3 comes directly after A2 and before A4.
+“← Screens 1–4. Screens 5–8 →”. For Screen 7 go [right/left].|Seven is in the group pointing right.
+“Doors open 14:00. Film 14:30.” Which happens first? [The doors open./The film starts.]|Two o’clock comes before two thirty.
+Which pair is in the same row? [C2 and C7/C2 and D2]|The repeated C identifies one row.
+Your friend is in G10. Seats go G9, G10, G11. Which is next to your friend? [G11/H10]|G11 follows G10 in the same line.
+Which ticket detail answers “What are we watching?” [Moon Road/Row F]|Moon Road is the film title.
+“Please use the other aisle.” What should you find? [Another path between seats/Another film]|An aisle is a place to walk.
+
+a1-pool-signs|Using local services|Reading safety signs at the pool|reading
+Recognise a warning, a rule and a sign that shows where to get help.
+At a new pool, you see “Wet floor”, “No running” and “Lifeguard”. Each sign helps you in a different way.
+A warning tells you about danger. A wet floor has water on it and you may slip. A rule tells you what to do. No plus an ing word means stop or do not start that activity. “No diving” means do not jump in head first. A lifeguard watches swimmers and helps people in trouble. “Shallow” means the water is not deep. A depth sign tells you how deep the water is.
+Wet floor: walk slowly.|No glass: leave glass bottles outside.|Lifeguard →: look to the right for help.
+“No running” is a rule for everyone in that area. It does not mean that nobody is running now.
+Draw three signs for a pool: a warning, a rule and a place to get help. Explain each one to a visitor in one sentence.
+Look for danger words, actions after no and signs that point to help.
+“Wet floor” warns you about [water on the floor/cold air].|Wet means there is water there.
+“No running.” Which action follows the rule? [Walking/Running slowly]|Even slow running is running.
+Who watches people in the water? [A lifeguard/A ticket seller]|A lifeguard looks after swimmers.
+“Shallow water” means the water is [not deep/very hot].|Shallow describes depth rather than temperature.
+“No diving” tells you not to enter [head first/through the front door].|Diving here means going into water head first.
+“No food here.” May you eat a sandwich here? [No/Yes]|A sandwich is food.
+“Showers ←”. Where should you turn for a shower? [Left/Right]|This arrow points to the left.
+“Deep end: 2 metres.” What does 2 metres tell you? [Water depth/Opening time]|Metres measure how deep the water is.
+“Pool closed.” Can visitors swim in this pool now? [No/Yes]|Closed means the pool is unavailable.
+“Children with an adult only.” Can a child enter alone? [No/Yes]|An adult must come with the child.
+“Please shower before swimming.” What comes first? [A shower/A swim]|Before places the shower first.
+“No glass.” Which bottle follows that rule? [A plastic bottle/A glass bottle]|Plastic is a different material from glass.
+“Keep this door clear.” Should you leave a bag in front of it? [No/Yes]|Clear means nothing should block the door.
+“First aid at reception.” Where can you ask for help with a small cut? [Reception/The car park]|First aid is help for an injury.
+Which is a warning about the floor? [Slippery surface/Swimming lessons today]|Slippery means you may fall.
+
+a1-laundry|Home jobs|Sorting clothes for the wash|vocabulary
+Name washing jobs and put them in a useful order.
+You share a washing machine with a friend. A red shirt, a white towel and a wet coat need different jobs.
+Sort means put things into groups. Check the label, the small piece of cloth with care instructions. Empty the pockets before you wash. Wash means clean with water. Dry means remove water. Hang a shirt on a line to dry it. Fold a dry towel by putting one part over another. Put clean clothes away in their usual place.
+Please sort the dark and light clothes.|Is this shirt dry? — No, it’s still wet.|Fold the towels and put them away.
+“Wash the shirt” asks you to clean it. “Dry the shirt” asks you to get the water out. A clean shirt can still be wet.
+Choose four things to wash. Draw two groups. Write a short job list for a friend, starting with the pockets and ending with a drawer.
+Check and sort before washing. Dry clothes before you fold them and put them away.
+Put black socks in one group and white socks in another. You [sort/dry] them.|Sort means make groups.
+Where can you read how to wash a shirt? [On its care label/On a coin]|The label gives care instructions.
+“Empty your pockets.” What do you do with the coins? [Take them out./Put more in.]|Empty means leave nothing inside.
+A towel has water in it. It is [wet/dry].|Wet describes something with water on it or in it.
+To make a towel smaller for a shelf, [fold/wash] it.|Folding puts one part over another.
+The shirt is dirty. Which job cleans it with water? [Washing/Folding]|Washing uses water to clean clothes.
+“Hang the skirt on the line.” Where does it go? [On the line/In a drawer]|The line holds clothes while they dry.
+“Still wet” means the coat [needs more time to dry/is ready to put away dry].|Still tells us the water has not all gone.
+“Wash by hand.” What should you use instead of a washing machine? [Your hands/A clothes drawer]|By hand means using your hands.
+“Cold wash only.” Choose [cold water/hot water].|Only limits the choice to cold water.
+The socks are clean and dry. “Put them away” means [return them to their usual place/wash them again].|Away here means back where they belong.
+Which two words have opposite meanings for a shirt? [Clean and dirty/Wet and red]|Dirty means the shirt needs cleaning.
+You need two socks of the same colour. Choose [two blue socks/a blue sock and a green sock].|Both blue socks have the same colour.
+The label says “Wash separately.” Wash this item [alone/with the whole basket].|Separately means apart from other things.
+You find a paper ticket in a coat pocket. Remove it [before washing/after washing].|Emptying pockets first keeps the ticket dry.
+
+a1-pet-care|Home jobs|Leaving a note for a cat sitter|writing
+Write short care instructions with a name, an amount and a time.
+Your neighbour will look after your cat Pip this evening. A good note answers three questions: what, how much and when?
+Start with the person’s name. Use the name of the pet before you use him or her. Feed means give food. A bowl is a round dish for food or water. Use one line for each job. “One spoonful” is the amount on one spoon. “Once” means one time. Finish with a thank-you and your name.
+Hi Jo, please feed Pip at six.|Give her one spoonful of her food. Her bowl is by the door.|Please change her water too. Thanks, Eli.
+“Give her one” can leave the reader guessing. Write the unit: one spoonful or one small bag. Use the pet owner’s instructions for the amount.
+Write a note for a friend. Your cat is called Dot. Her food is in the kitchen. Ask for one small bag at five and fresh water. Sign your note.
+Name the pet, give a clear amount and time, and put each job on its own line.
+In “Hi Jo”, who should read the note? [Jo/Pip]|The greeting names the reader.
+“Feed Pip” means [give Pip food/play with Pip].|Feed means give food to an animal.
+Which detail answers “When should I feed Pip?” [At six/In the kitchen]|Six is a clock time.
+A bowl is a kind of [dish/door].|A bowl can hold food or water.
+“Thanks, Eli.” Who wrote this note? [Eli/Jo]|Eli signs the note at the end.
+“Give Dot one small bag.” How many bags? [One/Two]|One gives the number of bags.
+What does “Feed her once” tell us? [The number of times/The size of the bowl]|Once means one time.
+“Her bowl is by the door.” Where should you look? [Near the door/Inside a cupboard]|By means next to here.
+Which line gives a clear amount of food? [Give Pip two spoonfuls./Give Pip some.]|Two spoonfuls tells the reader how much.
+“Please change the water.” What goes into the empty bowl? [Fresh water/Old paper]|Change the water means replace it with fresh water.
+Dot is a female cat. “Please give [her/she] fresh water.”|Her follows give as the receiver.
+“The food is in the kitchen.” Which question does this answer? [Where is the food?/How much food does Dot need?]|In the kitchen gives a place.
+You want the cat inside. Choose [Please keep the door shut./Please leave the door open.]|A shut door stops the cat going out through it.
+Which line asks politely for help with Dot? [Please feed Dot at five./Dot is five.]|Please introduces the job for the reader.
+Two cats have different meals. Which line clearly names the right cat? [Give Pip the blue bowl./Give her the blue bowl.]|The name removes doubt about which cat.
+
+a1-repairs|Home jobs|Reporting a problem in a flat|speaking
+Say what is wrong, where it is and what help you need.
+You phone the building office. “It’s broken” tells the worker very little. Start with the room and the thing that needs help.
+A tap gives you water. A leak means water comes out where it should not. A light is out when it gives no light. A door is stuck when you cannot move it. For a machine, say “It doesn’t work.” Describe what you see or hear. You do not need to know why it happens. Ask “Can someone come and check it?”
+The kitchen tap is leaking.|The bedroom window is stuck. I can’t open it.|The light in the hall is out. Can someone fix it?
+“The tap is leak” mixes two forms. Say “The tap is leaking” for the action or “There is a leak” for the problem.
+Choose a room. Describe a problem without naming its cause. Ask for help, then answer “Which room?” and “When are you home?”
+Give the place, name the thing and describe the problem. End with a request.
+Water comes out under the sink. There is [a leak/a key].|A leak lets water out in the wrong place.
+You cannot move the window. It is [stuck/bright].|Stuck means it will not move.
+The hall light is out. Is it giving light? [No/Yes]|Out here means giving no light.
+The washing machine doesn’t [work/works].|After doesn’t use the plain verb.
+The kitchen tap is [leaking/leak].|Use is with the ing form for this action.
+“Which room is the problem in?” — [The bathroom./At noon.]|A bathroom is a room.
+Which report names both the place and the thing? [The bedroom door is stuck./It’s stuck.]|Bedroom names the place and door names the thing.
+“Can someone fix it?” asks for [a repair/a price list only].|Fix means make something work again.
+There [is/are] a leak near the bath.|A leak is one problem.
+Two lights in the kitchen [are/is] out.|Two lights need the plural form are.
+The door opens but will not shut. Say [I can’t close it./I can’t open it.]|Close means the same as shut.
+“When are you home?” Give a time: [After four./Flat four.]|After four tells the worker when to visit.
+Which detail tells the worker what you hear? [A loud noise/A dark room]|A noise is a sound.
+You can see water on the kitchen floor. Report only what you see. [There’s water on the floor./The upstairs bath is broken.]|Water is visible. Its cause is unknown.
+“Is the tap still leaking?” The water has stopped. Say [No, it’s stopped./Yes, it is.]|No answers the question about the present problem.
+
+a1-set-table|Home jobs|Setting the table for guests|vocabulary
+Choose the right table items and check that each guest has what they need.
+Four friends are coming for soup and bread. Each person needs a place at the table. Check one place first and then count the others.
+Set the table means put things on it ready for a meal. A plate is a flat dish. A bowl has higher sides for soup. Use a spoon for soup, a fork to pick up food and a knife to cut it. A napkin is a small piece of paper or cloth for your hands or mouth. “One each” means one for every person.
+Put a bowl at each place.|We need four spoons, one each.|There are only three glasses. We need one more.
+“One more” means add one to the number you have. “One each” means give one to every person. Three people need three napkins if they take one each.
+Plan a table for three. Draw a place for each person and label five items. Remove two items and tell a partner what is missing.
+Choose items for the food. Count the people, then check what each person has.
+Which dish has high sides for soup? [A bowl/A flat plate]|The high sides hold the soup.
+Eat soup with [a spoon/a fork].|A spoon holds liquid for each mouthful.
+To cut the bread, use [a knife/a napkin].|A knife has an edge for cutting.
+What can you use to wipe your mouth? [A napkin/A plate]|A napkin is paper or cloth for wiping.
+Four guests need one glass each. How many glasses? [Four/One]|Each guest gets a separate glass.
+“Set the table.” When do you do this for dinner? [Before the meal/After everyone goes home]|You prepare the table for eating.
+Which item has points to pick up pieces of food? [A fork/A spoon]|A fork has points for holding food.
+Three plates are ready. Add one more. How many now? [Four/Three]|One more increases three to four.
+“A glass of water.” Which item holds the drink? [A glass/A knife]|The glass is the drink container.
+Two people need a spoon each. One spoon is ready. How many more? [One/Two]|One person already has a spoon.
+Which word names a flat dish for bread? [Plate/Napkin]|A plate is a flat dish.
+“Put the fork beside the plate.” Where does it go? [Next to the plate/Under the table]|Beside means next to something.
+“A clean napkin for each guest.” Can two guests share just one? [No/Yes]|Each means every guest gets one.
+A guest says “I have no spoon.” What is missing? [A spoon/A bowl]|No spoon tells you what to bring.
+“Clear the table after dinner.” What do you do? [Take the dishes away./Put out more places for dinner.]|Clear means remove the things on the table.
+
+a1-recycling|Home jobs|Sorting rubbish by bin labels|reading
+Match everyday objects to written bin labels and notice local rules.
+Your new building has three bins. The colours may be different from the ones at your old home. Read the labels here.
+The sign says: “BLUE: clean paper and card. GREEN: empty glass bottles and jars. GREY: food waste. No bags in the grey bin. Ask at the office about other items.” A bin is a container for rubbish. A jar is a container often used for jam. Empty means there is nothing inside. Food waste is food you throw away, such as a banana skin.
+An old clean newspaper goes in blue.|An empty glass jam jar goes in green.|An apple core goes in grey without a bag.
+Green does not mean all empty containers. The label says glass. For an empty plastic bottle, ask the office. Use the signs where you live.
+Copy the three labels. Sort a clean paper envelope, an empty glass bottle and a banana skin. Write one question for the office about an old shoe.
+Check the material and the condition of each item. Follow the local label and ask about anything missing.
+@reference BLUE: clean paper and card. GREEN: empty glass bottles and jars. GREY: food waste. No bags in the grey bin. Ask at the office about other items.
+Which bin takes clean paper here? [Blue/Green]|The blue label lists clean paper.
+An empty glass jar belongs in [green/grey].|Green takes empty glass jars.
+Which bin is for food waste? [Grey/Blue]|Grey is marked for unwanted food.
+“No bags in the grey bin.” Can you put a bag in it? [No/Yes]|No bags rules out every bag.
+An empty jar has [nothing inside/jam inside].|Empty means it holds nothing now.
+A clean old birthday card goes in [blue/grey].|The blue bin takes clean card.
+Where does a banana skin go in this building? [Grey/Green]|The skin is food waste.
+Which bottle matches the green label? [An empty glass bottle/A full glass bottle]|The green label requires an empty bottle.
+Which thing can hold jam? [A jar/A sheet of paper]|A jar is a container for food like jam.
+You have an old shoe. Who can tell you where it goes? [The office/The blue label alone]|Shoes are absent from all three lists.
+Which paper matches the blue label? [Clean paper/Paper covered in old food]|The label asks for clean paper.
+An apple core is [food waste/glass].|The core is part of the apple left after eating.
+What must you check before putting a glass jar in green? [Is it empty?/Is it blue?]|The label describes the contents and material, not the jar’s colour.
+Does the sign give a bin for plastic toys? [No/Yes]|The sign lists paper, card, glass containers and food waste.
+At a different building, how can you find the right bin? [Read its label./Always use the same colour.]|The colours can change from place to place.

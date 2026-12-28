@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel article account">
+  <h1>Student profile</h1>
+  <p>{% if user.is_authenticated %}Signed in as {{ user.username }}{% else %}These preferences stay in your guest session. Create an account to keep them.{% endif %}</p>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_div }}
+    <p>Earn {{ lesson_xp }} XP for each new lesson. Your daily target repeats at midnight UTC.</p>
+    <button class="primary">Save changes</button>
+  </form>
+  <a href="/">Back to dashboard</a>
+</section>
+{% endblock %}

@@ -1,0 +1,21 @@
+<details class="panel reference">
+<summary>How {{ skill_key|title }} is assessed</summary>
+{% if skill_key == "writing" %}
+<p>Each task is assessed separately against four equally weighted criteria. Task 2 counts twice as much as Task 1.</p>
+<p><b>Task Achievement (Task 1):</b> {% if track == "academic" %}Give a clear overview, select key features and support comparisons with accurate details. Avoid adding opinions or causes absent from the visual.{% else %}Make the letter’s purpose clear, develop each requested point and sustain a tone appropriate to the recipient.{% endif %}</p>
+<p><b>Task Response (Task 2):</b> Address every part, maintain a clear position and extend relevant ideas with reasons and evidence.</p>
+<p><b>Coherence and Cohesion:</b> Organise ideas into a logical sequence. Check paragraph focus, referencing and links between sentences.</p>
+<p><b>Lexical Resource:</b> Check range, precision, collocations, spelling and word formation. Replace “make a research” with “conduct research”.</p>
+<p><b>Grammatical Range and Accuracy:</b> Combine sentence types where useful. Check agreement, tense, punctuation and whether errors obscure meaning.</p>
+{% elif skill_key == "speaking" %}
+<p>Assess the whole performance across all three parts. Each criterion has equal weight.</p>
+<p><b>Fluency and Coherence:</b> Can you sustain and connect ideas without frequent searching, repetition or repair?</p>
+<p><b>Lexical Resource:</b> Can you choose precise expressions and paraphrase across familiar and abstract topics?</p>
+<p><b>Grammatical Range and Accuracy:</b> Listen for control of simple and complex structures, including past narratives and conditional arguments.</p>
+<p><b>Pronunciation:</b> Check intelligibility throughout. Listen for individual sounds, connected speech, rhythm, word stress and intonation. A particular accent is not required.</p>
+{% else %}
+<p>Each correct answer earns one mark out of 40. Spelling, grammar and word limits matter. There is no penalty for guessing.</p>
+<p>On official tests, approximate reference points are {% if skill_key == "reading" and track == "general" %}23 for band 5, 30 for band 6 and 35 for band 7{% else %}23 for band 6, 30 for band 7 and 35 for band 8{% endif %}. Thresholds vary by test version. These shorter exercises report raw marks only.</p>
+{% endif %}
+<p><a href="https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail">Official IELTS scoring guidance</a></p>
+</details>

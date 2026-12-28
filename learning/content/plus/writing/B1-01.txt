@@ -1,0 +1,11 @@
+parcel|103|A missing delivery|90
+Write a support request that separates what the tracking page says from what you have checked. Give the reader a concrete next step.
+Order 461 was marked delivered on Tuesday while you were at home. Write to the shop. Describe the problem, explain two checks you made and ask for a specific solution.
+Subject: [Order reference]\nDear Customer Service,\n[Reported delivery and problem]\n[Checks made]\n[Request and contact details]\n[Closing]
+tracking page, marked as delivered, reception desk, replacement, confirm
+Use the past simple for completed checks and the present perfect for a problem that continues. Use could you to make a polite request.
+“I have checked yesterday” → “I checked yesterday.” Yesterday specifies a finished period. Without a finished time, “I have checked” can report a current result.
+Subject: Missing parcel for order 461\nDear Customer Service,\nYour tracking page says that my parcel arrived on Tuesday afternoon. I was at home all afternoon, but nobody rang the bell and I have not received the package.\nI checked the reception desk downstairs and spoke to both neighbours. Neither neighbour saw a delivery, and the receptionist had no record of one.\nCould you ask the driver where the parcel was left? If you cannot find it, please send a replacement and confirm the new delivery date by email.\nKind regards,\nLuis
+The reference helps staff find the order. The writer attributes the delivery claim to the tracking page, reports two checks and requests a replacement only if the parcel cannot be located.
+The order, date and conflict between the records and events are clear.|Two checks are reported with their outcomes.|The request gives the shop an action and a fallback.|Past events and the continuing problem are distinguished politely.
+parcel order delivery tracking replacement neighbours driver

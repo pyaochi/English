@@ -1,0 +1,100 @@
+#B2|mock1
+lj|Guide|Part one. You will hear a telephone conversation between a customer and an assistant at a boat hire company. First, you have time to look at questions one to five.
+pause|35|
+north|Leo|River Trips, good afternoon. Leo speaking. How can I help?
+alba|Ruth|Hello. I picked up a leaflet about your boats at the visitor centre last week. My sister's coming over with her children next month, and we'd like to do something together. I wondered if I could make a booking.
+north|Leo|Of course. Was it a trip with one of our guides you had in mind? Or would you like a boat of your own?
+alba|Ruth|We thought about the guided trip, actually. But the children would like a chance to steer, and I gather you can't do that on the big boat. So we'll go for the second option, please.
+north|Leo|Right. I'll take a few details. Can I have a name for the reservation?
+alba|Ruth|Ruth Bellamy. People sometimes put an extra letter in the middle. It's B, E, double L, A, M, Y.
+north|Leo|Thanks. And what day were you thinking of?
+alba|Ruth|Well, they're arriving on the twelfth of June. That's a Friday, isn't it? They'll be quite tired, I imagine, so we thought the Saturday would be best.
+north|Leo|There's a rowing competition that weekend. We could get you out early on the Saturday, the thirteenth, but you'd have to be back before lunch. On Sunday we've got the whole day free.
+alba|Ruth|We don't want to rush. Let's make it Sunday then, the fourteenth of June. We could collect the boat at ten.
+north|Leo|That's fine. How many people will there be altogether?
+alba|Ruth|My sister and her partner, their two children, my daughter and me. My husband was going to come too, but unfortunately he's working.
+north|Leo|So that's six. Our little electric boats take up to eight, so you'll have room to spare. Have you been down to our new office before?
+alba|Ruth|No. I remember the old one beside the station. Is it still on that side of the river?
+north|Leo|It's across the water now. We'll do the paperwork when you arrive, but the easiest thing is to meet our instructor at the lighthouse. You can see it for miles. He'll walk you round to the office.
+alba|Ruth|Great. Is there anything we need to pay now?
+north|Leo|The hire comes to ninety pounds for the day. We just take a deposit of twenty pounds when you book, and the balance when you return. You can pay by card.
+lj|Guide|Before you hear the rest of the conversation, look at questions six to ten.
+pause|35|
+alba|Ruth|I've got a couple of questions about the route. The leaflet mentions a village with a bakery. Would it be possible to get there and back in one day?
+north|Leo|In principle, yes, though getting through the lock can take ages. At weekends we usually recommend going the other way, towards the island. There's no lock, and you can pull in at the picnic area just before you get there.
+alba|Ruth|That sounds better. What about lunch? Do you still do those boxes with sandwiches and fruit?
+north|Leo|I'm afraid the woman who used to make them has retired. There's a shop just across from the office, but it doesn't open on Sundays. I'd bring a picnic from home if I were you.
+alba|Ruth|Right. And I suppose we'll need life jackets. Can we get those from you?
+north|Leo|Absolutely. They're included. We'll ask everyone to try one on before we leave the office. The only thing we ask you to supply for the children is a hat. There's a little roof over the back of the boat, but I expect they'll spend most of their time out in front.
+alba|Ruth|Knowing my daughter, she'll want to know if she can bring the dog. He's very quiet.
+north|Leo|That's fine as long as he stays on a lead. Now, on the way back, there's one thing to watch out for. You might see a sign directing hire boats into the old harbour. That's for another company. Keep going until you reach the red bridge. Turn in immediately after it.
+alba|Ruth|Thanks for the warning. And what time do we need to be back? The leaflet says five.
+north|Leo|That's when we close. We need half an hour to put everything away, so you'll have to be back by four thirty at the latest.
+alba|Ruth|Lovely. I'll get my card.
+lj|Guide|That is the end of part one. You now have time to check your answers.
+pause|30|
+
+#B2|mock2
+alba|Guide|Part two. You will hear a guide welcoming visitors to a former textile mill. Look at questions eleven to fifteen.
+pause|35|
+north|Guide|Welcome to Oak Mill. My name's Arthur. Before we go inside, I'll tell you a little about how we came to be here. If you looked up the mill before your visit, you'll probably have read that it was a family business. That's true, although it wasn't always the same family. In fact, the first owner was a local farmer who was looking for a way to earn a living for his sons. There wasn't enough land for them all to farm, but he did have something rather special running through his fields. It was a stream which, even in the driest summer, never stopped flowing. It was that reliable source of power that persuaded him to build here, despite the distance to the nearest market.
+north|Guide|For the first few years the workers made cloth for sacks. If you go to the town museum, you'll find one with the farmer's initials on it. But what made the mill famous was a contract with the railway to produce blankets. They were a familiar sight on overnight trains until well into the twentieth century. Some of our older visitors tell me they remember how heavy they were.
+north|Guide|The factory finally closed in the nineteen seventies. A developer bought the site with the intention of turning the buildings into apartments. Then the plans changed. A survey revealed that the weight of the machinery had actually helped to hold the building together. Taking it out would have meant rebuilding much of the structure. It was simply too expensive. For nearly a decade the gates stayed locked.
+north|Guide|In the end a group of former employees formed a trust. They raised enough money to buy the buildings, thanks largely to a series of concerts in the town hall. The local council did give us a grant later, but that was specifically for a new roof. And now, amazingly, we can cover our everyday running costs through the sale of cloth made right here on the original machines.
+north|Guide|You'll get a chance to see those machines in action this afternoon. Normally we start them up on the hour. Today, because there's a school group coming in at two, the public demonstration has been moved to half past three. I'd suggest getting there a few minutes early.
+alba|Guide|Now look at the plan and answer questions sixteen to twenty.
+pause|35|
+north|Guide|Take a moment to get your bearings. We're standing at the main gate, which is at the bottom of your plan, facing north. Ahead of us there's a path that runs the full length of the courtyard, right up to the clock tower. Halfway along it, another path crosses from left to right. There are six spaces marked with letters on your plan. Let me point out what you'll find in some of them.
+north|Guide|The first thing most people want to do is put their bags away. If you go through the gate and turn immediately to your right, there's a low building with a green door. That's where the lockers are. You'll need a coin, which you'll get back afterwards. Opposite that building there's a private cottage. Please respect the privacy of the people who live there.
+north|Guide|For those who'd like a drink before the tour, the tea room has moved. It used to be close to the gate. Now you need to walk all the way to the clock tower. Just before you reach it, look to the left. You'll see some tables outside, and there's more seating inside if it's chilly.
+north|Guide|The weaving room, where the demonstration takes place, is easy to find. Come back down the central path from the clock until you're at the crossing. Take the branch that goes east. At the end of it there's a tall brick building with three narrow windows. That's the one you want.
+north|Guide|Some of you have booked a printing class. You'll be working directly across the courtyard from the weaving room, at the western end of that same cross path. You'll be using natural dyes, but they can still leave a mark on your clothes, so do put on one of the aprons provided.
+north|Guide|Finally, if you've ordered cloth in advance, you can collect it from the shop. That's up at the northern end of the site again, on the opposite side of the clock tower from the tea room. Keep your ticket handy as there's a small discount for visitors. Right, if everyone's ready, let's go in.
+alba|Guide|That is the end of part two. You have time to check your answers.
+pause|30|
+
+#B2|mock3
+north|Guide|Part three. You will hear two students, Nora and James, talking to their tutor about a research project. First look at questions twenty one to twenty five.
+pause|35|
+alba|Tutor|Now, Nora and James. I've read your outline for the project on food waste. You've clearly done quite a bit of reading. What I'd like to hear about today is how you arrived at the question you want to investigate.
+lj|Nora|Well, initially we were interested in the effect of price. Our college cafeteria charges a fixed amount for lunch. Once you've paid, you can help yourself to as much as you want. We wondered whether charging by weight would reduce the amount of food people leave on their plates.
+north|James|We talked to the manager about it. We thought she'd be worried about losing money, but actually her concern was the time it would take to weigh everything. The queue already stretches out of the door some days. So she ruled that out straight away.
+alba|Tutor|And that led you to consider the size of the plates instead?
+lj|Nora|Eventually. We thought about putting up posters first. You know, with pictures of the amount of food thrown away each day. Then we found a paper about a hospital where they'd tried exactly that. There was a dramatic improvement at first, but after about a fortnight the figures were back where they'd started.
+north|James|What really convinced me about the plates was a visit to my brother's college. They use little bowls for salad. You can go back as often as you like. I noticed that I went back twice but I actually finished everything. Here I tend to fill a big plate and leave quite a bit.
+alba|Tutor|Interesting. Have you thought about how to find out whether people do go back for more? If you just count the plates, you might end up with a very misleading estimate of the number of customers.
+lj|Nora|We could give everyone a coloured card at the entrance. They'd show it when they came back. But that might draw attention to what we're doing.
+north|James|Couldn't we just use the number of receipts? Everyone pays once, regardless of how often they go back. The manager said we could have a copy of the daily total.
+alba|Tutor|That sounds sensible. And how long are you planning to collect data for?
+north|James|We originally thought a week with the normal plates and a week with smaller ones. But the menu runs on a three week cycle, so we'd need six weeks altogether to compare the same dishes. We can just about fit that in before the holidays.
+lj|Nora|I think we should also note the weather. On hot days a lot of people buy lunch and take it outside. We can't measure what they leave if they don't bring the plates back.
+alba|Tutor|Good point. You might be able to get a count of meals served in takeaway boxes. Ask about that when you next see the manager.
+north|Guide|Now look at questions twenty six to thirty.
+pause|35|
+alba|Tutor|Let's look at the practical arrangements. Who's going to be responsible for what?
+north|James|I was going to order the scales, but apparently we can borrow some from the chemistry department. I'll go over there after this meeting and arrange that.
+lj|Nora|And I'll talk to the kitchen staff. We'll need them to separate anything that people wouldn't normally eat, like bones and fruit skins. I used to work there on Saturdays, so I know most of them.
+alba|Tutor|You'll need a short written explanation for the ethics committee. There's a standard form, but in this case I think it would help to include a letter confirming that you're not collecting personal details. I'll write that for you.
+lj|Nora|Thanks. What about analysing the results? I know James has done the statistics course, but I'd like to try producing the graphs myself. I need the practice for my dissertation.
+north|James|Fine by me. We can go through them together afterwards. That leaves the question of what happens if someone complains about the smaller plates. Should we have a written response ready?
+alba|Tutor|I think so. Perhaps you could draft that, James, and send it to me for comments. The important thing is to make it clear that nobody's being asked to eat less. You're simply changing the way the food is presented.
+lj|Nora|Right. And if we find that waste does go down, should we recommend the change to the college?
+alba|Tutor|By all means discuss the implications. Just remember there may be other costs, such as washing more dishes. A recommendation will sound much more convincing if you acknowledge those limits.
+north|Guide|That is the end of part three. You have time to check your answers.
+pause|30|
+
+#B2|mock4
+alba|Guide|Part four. You will hear a lecture on the history of artificial light at sea. Look at questions thirty one to forty.
+pause|65|
+lj|Lecturer|Today I'd like to explore a problem that sounds deceptively simple. How do you make a light visible to someone many kilometres away, in conditions you can't predict, using a limited supply of fuel? The history of the lighthouse offers a particularly interesting answer because it brings together changes in materials, in the organisation of work, and in the way people interpreted what they saw.
+lj|Lecturer|Let's start with the earliest coastal fires. In illustrations these often appear on top of very tall towers. In practice, many were simply baskets of burning material placed on a convenient cliff. Height was important because of the curvature of the earth. From the deck of a small ship, a fire close to sea level would disappear below the horizon surprisingly quickly. But there was an upper limit to the usefulness of height. On certain stretches of coast, the highest ground was frequently hidden by cloud, even when conditions down on the beach were perfectly clear.
+lj|Lecturer|Keeping a fire going presented another difficulty. Where timber was plentiful, the keepers could use wood. Elsewhere they relied on coal, which had to be carried up from the shore. The principal objection to coal, from the sailor's perspective, was the smoke. Depending on the direction of the wind, it could obscure the very signal the fire was supposed to provide.
+lj|Lecturer|One response was to bring the flame indoors and burn oil in a lamp. Now, an ordinary lamp sends light out in almost every direction. Some goes straight up into the sky, some falls on the floor, and some illuminates the land behind the tower. Only a relatively small proportion reaches the people who need it. Early engineers tried to recover some of that wasted light by placing a curved mirror behind the flame. The mirror was often made of copper with a thin coating of silver. The coating was highly effective when new, but keeping it bright in a damp, salty atmosphere required constant attention.
+lj|Lecturer|An alternative was to use a lens. You may remember from school that a curved piece of glass can bring parallel rays of sunlight together at a point. The process also works in reverse. Put a source of light at that point, and the emerging rays travel in roughly the same direction. Unfortunately, a conventional lens large enough for a lighthouse would be extremely thick in the middle. Apart from the difficulty of lifting it, there was a problem with the glass itself. As the light passed through all that material, some of its energy was lost through absorption.
+lj|Lecturer|The solution was to recognise that most of the change in direction occurs at the surfaces of the glass. Much of the material in between can therefore be removed. Imagine cutting the lens into a series of concentric rings. Each ring retains the slope of the original surface but can be moved back towards a common plane. The result resembles a shallow flight of circular steps. It weighs far less, and a greater fraction of the light emerges on the other side.
+lj|Lecturer|This improvement had an unexpected consequence. Once lights could be seen from further away, sailors were increasingly likely to see several at once. Knowing that there was land nearby was useful, of course, but what a navigator really needed to know was which headland the ship was approaching. Colour offered one way of distinguishing signals. However, the coloured filters available at the time reduced the intensity of the beam. And even experienced observers could disagree about the colour of a light seen through mist.
+lj|Lecturer|A more reliable solution involved time. Several panels of glass were arranged around a single lamp and the entire assembly was made to rotate. To a distant observer, the light appeared to flash each time a beam swept past. By varying the spacing of the panels, engineers could produce a characteristic pattern, perhaps two quick flashes followed by a long period of darkness. These patterns were published in charts, so that a sailor with a watch could identify a light without ever seeing the tower.
+lj|Lecturer|The machinery driving the rotation was surprisingly familiar. In many towers it worked rather like a domestic clock, with a heavy weight descending slowly down a central shaft. At regular intervals the keeper had to wind it back up. The introduction of electric motors eventually removed that particular duty, but it didn't remove the need for accurate timing.
+lj|Lecturer|For historians, one of the richest sources of information about these systems is the collection of complaints sent in by ships' captains. A formal inspection tells us how a light performed on a particular day under controlled conditions. Complaints, by contrast, often record a brief failure that nobody on shore noticed. They can even tell us how quickly information about a change reached the people who depended on it.
+lj|Lecturer|So when we examine a surviving lens in a museum, we ought to imagine more than a remarkable piece of glass. Its usefulness depended on a whole network of workers and publications. Without that network, a beautifully focused beam might have told a sailor very little indeed.
+alba|Guide|That is the end of part four. Check your answers before the listening test ends.

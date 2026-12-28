@@ -1,0 +1,152 @@
+#A1|word-basket|Five things to hear|Individual words|Listen once for the order. Replay and write the first sound of each word before spelling it.
+lj|Reader|Apple.
+lj|Reader|Bread.
+lj|Reader|Water.
+lj|Reader|Milk.
+lj|Reader|Rice.
+
+#A1|day|A day with Robin|Simple sentences|Listen for the action first. On the second pass, collect times, colours and places.
+north|Robin|My name is Robin.
+north|Robin|I get up at seven.
+north|Robin|I put on a green coat.
+north|Robin|I walk to school with my sister.
+north|Robin|We eat lunch under a tree.
+north|Robin|After school, I play football.
+
+#A1|ticket|Two tickets, please|Short dialogue|Listen for the difference between the price of one ticket and the price of both tickets.
+alba|Customer|Hello. Two tickets to the zoo, please.
+north|Clerk|Two adults?
+alba|Customer|No, one adult and one child.
+north|Clerk|That's five pounds for you, and three for the child.
+alba|Customer|Eight pounds. Here you are. Where is the bus?
+north|Clerk|Outside the bank. It leaves at ten.
+
+#A2|pool|A change at the pool|Announcement|Listen for contrast words like but and instead. They often introduce a change of plan.
+alba|Announcer|Good morning, swimmers. The large pool is open as usual, but the small pool is closed for cleaning.
+alba|Announcer|Today's children's lesson will take place in the large pool instead. It starts at eleven, half an hour later than usual.
+alba|Announcer|Please meet your teacher at the blue door, next to the changing rooms. Parents can watch from the seats upstairs.
+
+#A2|groceries|Shopping for supper|Everyday conversation|Write each speaker’s name in a separate column. Listen for who offers to do each job.
+lj|Beth|It's Beth. I'm at the store. Do we still need tomatoes for dinner?
+north|Tom|No, I found some in the fridge. But we don't have any onions.
+lj|Beth|I'll get two. What about bread?
+north|Tom|I'll make some. I've already started. Can you pick up a lemon for the fish?
+lj|Beth|Sure. Shall I get ice cream, too?
+north|Tom|We've got plenty. I'll set the table while the bread is in the oven.
+lj|Beth|Great. I'll be home by six.
+
+#A2|parcel|A message for Jamie|Phone message|Separate the original address from the alternative place. Listen for an instruction at the end.
+lj|Courier|Hi Jamie, this is Kim from City Delivery. I came to your apartment at noon, but nobody answered the door.
+lj|Courier|Your package was too big for the mailbox, so I left it at the flower shop across the street. The owner is there until six today.
+lj|Courier|Take some photo identification with you. You don't need to call me back unless there's a problem.
+
+#B1|local-news|A new use for an old line|News report|Identify what has already happened and what depends on future funding.
+north|Reporter|A former railway line in Westford has reopened as a walking and cycling path. The first section runs for four kilometres between the station and the river.
+north|Reporter|At Saturday's opening, residents thanked the volunteers who cleared the route over the winter. A local engineering company provided the timber for two small bridges.
+north|Reporter|The council wants to extend the path as far as the college. That part of the project will have to wait until the town finds enough money to repair a tunnel.
+
+#B1|cafe-work|My first morning shift|Interview|Notice how a question introduces a topic and how the answer adds a reason or example.
+alba|Host|Sam, tell us about your first job. How did you find it?
+north|Sam|I saw a note in a bakery window. I went in to buy a loaf and came out with a Saturday job.
+alba|Host|Did you enjoy getting up early?
+north|Sam|That was the hardest part. The first bus arrived too late, so I borrowed a bicycle from my neighbour.
+alba|Host|What did you actually do?
+north|Sam|At first I washed trays. Later the baker taught me to shape the bread. I still remember how pleased I was when a customer chose a loaf I'd made.
+alba|Host|What did the job teach you?
+north|Sam|To prepare things the night before. Even now I put my keys and my clothes by the door before I go to bed.
+
+#B1|group-study|The class exhibition|Educational discussion|Track changes of responsibility. An initial suggestion may be replaced by a final agreement.
+lj|Lisa|We need to decide who's doing what for the class exhibition. Ben, could you take the photographs?
+north|Ben|I'd like to, Lisa, but my camera is broken. Could I interview the shop owners instead?
+alba|Ruth|I can take the photos. My cousin has lent me a camera for the weekend.
+lj|Lisa|Thanks, Ruth. I'll draw a map of the neighbourhood so visitors can see where each shop is.
+north|Ben|When shall we meet to put everything together? Monday afternoon?
+alba|Ruth|I've got a swimming lesson then. What about Tuesday morning in the art room?
+lj|Lisa|That works. Let's bring printed copies. The screen in there still isn't working.
+
+#B2|museum|Beyond the display case|Interview|Listen for an assumption the guest challenges. Distinguish an object’s appearance from its value as evidence.
+north|Interviewer|When the museum acquired a box of old theatre costumes, did you know immediately which piece would go on display?
+alba|Curator|We thought it would be the silver dress. It looked magnificent under the workroom lights. Then a volunteer turned a rather ordinary jacket inside out.
+north|Interviewer|What was so special about the inside?
+alba|Curator|Six different names were sewn into the lining. In the theatre accounts we found the same names beside six different productions. The jacket had been altered to fit a succession of actors over nearly thirty years.
+north|Interviewer|So how do you show visitors something that's normally hidden?
+alba|Curator|We considered displaying the jacket inside out. Unfortunately, the shoulders are too fragile for that. Instead, a photographer made a detailed image of the lining. Visitors can enlarge it on a screen beside the original.
+north|Interviewer|And the silver dress?
+alba|Curator|It's in storage. We may show it next year, once we've worked out which performance it was made for.
+
+#B2|water|The water restrictions bulletin|News report|Keep a list of dates, thresholds and exceptions. Watch for a reporter correcting a common misunderstanding.
+lj|Reporter|Beginning Monday, households in Lake County will be asked to limit outdoor watering to two days a week. The request follows a dry spell that has left the main reservoir at just over half its capacity.
+lj|Reporter|A message shared widely online this morning suggested that anyone using a garden hose would face an immediate fine. County officials say the current measures are voluntary. Mandatory restrictions would require a separate vote, triggered if the water level fell below forty percent.
+lj|Reporter|The county is also offering free inspections to residents who suspect a leak. Appointments can be booked by phone from Friday. Although the service is free, property owners will still have to pay for any repairs they authorize.
+lj|Reporter|Meanwhile, public parks will switch to overnight watering in an effort to reduce evaporation. The county will publish updated figures every Wednesday.
+
+#B2|festival|Moving the festival indoors|Long conversation|Separate hard constraints from preferences. Keep track of the venue, capacity, changes to the programme and final division of work.
+alba|Maya|We've just had the forecast for Saturday. The rain might stop by lunchtime, but the wind is expected to get stronger. The company supplying the stage won't put it up in those conditions.
+north|Dan|So the outdoor stage is out. Could we move the whole festival into the sports centre?
+alba|Maya|I've already spoken to them. The main hall is available after two, but there's a basketball match in the morning. We'd lose both of the children's workshops.
+north|Dan|Unless we run them at the library. The meeting room there takes thirty people, doesn't it?
+alba|Maya|Thirty including the tutors. We've got twenty eight children booked and two tutors, so that would work exactly. What worries me is getting the equipment across town.
+north|Dan|My neighbour runs a taxi company. I can ask her about a van. The musicians won't need it until the afternoon, so we could move the workshop materials first.
+alba|Maya|Good. There's another issue. We sold two hundred tickets for the evening concert, and the sports hall only has a hundred and sixty chairs.
+north|Dan|Could we have a standing area at the back?
+alba|Maya|I checked. A hundred and sixty is the fire limit, regardless of whether people sit or stand.
+north|Dan|Then let's ask the band to play twice. We could offer an earlier show to anyone who wants to get home before dark.
+alba|Maya|I'd rather confirm that with the band before we contact ticket holders. I'll ring their manager now. Could you reserve the library room as well as checking on transport?
+north|Dan|Of course. I'll send you the details by noon. Let's hold off on the public announcement until we know we have both venues.
+
+#C1|ecology|Counting birds in a changing city|Academic lecture|Distinguish the quantity being measured from the process that makes it observable. Listen for the methodological safeguard.
+alba|Lecturer|Imagine that a city survey records twice as many blackbirds in April as it did in February. Before we start looking for a sudden improvement in habitat, we should ask what exactly has doubled. The answer, strictly speaking, is the number of encounters reported by observers.
+alba|Lecturer|An encounter depends on two things. A bird must be present, and somebody must detect it. A male blackbird singing from a rooftop in spring is rather easier to locate than the same bird feeding quietly beneath a hedge in winter. Even an observer standing in precisely the same spot for precisely the same length of time may therefore report quite different totals.
+alba|Lecturer|One way to investigate the problem is to visit each site several times within a short period. Suppose a bird is heard on the first and third visits, but not on the second. If we have good reason to think that occupancy remained stable over those few days, the gap tells us something about the probability of detection.
+alba|Lecturer|Notice the qualification. If the visits are months apart, birds may genuinely have moved in or out. We would then be using a change in the population to estimate an error in our observation of it. The interval between visits is consequently part of the argument, not merely a matter of convenience.
+
+#C1|seminar|What counts as participation?|Educational discussion|Follow how the students refine a proposal when the tutor raises an objection. Note the difference between a record of activity and evidence of learning.
+north|Tutor|Our department wants seminar participation to count towards the final mark. What would you regard as convincing evidence that somebody had contributed?
+lj|Anna|My first thought was to count how often each student speaks. At least the rule would be transparent. But if the easiest way to earn a mark is to interrupt, we'd be rewarding exactly the behaviour we want to discourage.
+alba|Jess|What about a short written reflection after each seminar? You could ask students to identify a point that changed their thinking and explain why.
+north|Tutor|That might tell us what the writer learnt. Would it tell us what they contributed to anyone else's learning?
+alba|Jess|Possibly not. We could ask them to describe a question they raised and how the group responded.
+lj|Anna|That still favours people who think quickly in public. Some of the most useful comments in our group appear on the discussion board the following morning.
+north|Tutor|So we need a window that extends beyond the meeting itself. How long would you leave it open?
+lj|Anna|Two days, perhaps. After that we're usually preparing for the next topic.
+alba|Jess|I'd keep the reflection, but ask for one specific contribution, spoken or written, and a short explanation of what it enabled someone else to do.
+north|Tutor|Let's try that for three seminars without attaching marks. Then we can compare how two tutors interpret the same examples before we make a decision.
+
+#C1|night-train|The overnight service returns|News analysis|Separate the operator’s claims from the independent analyst’s reservations. Identify the baseline behind each percentage.
+lj|Presenter|The first overnight train in nearly a decade left Harbor City last night. The operator says that eighty percent of the available beds have already been booked for the first month. It describes the figure as evidence of a permanent shift away from short flights.
+north|Analyst|I'd be cautious about that interpretation. In the first place, only half the planned carriages are in service. The rest are still being refurbished. An impressive occupancy rate can coexist with a fairly modest number of passengers.
+lj|Presenter|But surely those passengers would otherwise have flown?
+north|Analyst|Some would. Others might have taken a daytime train or simply stayed at home. The introductory fare is low enough to encourage trips that wouldn't otherwise have been made.
+lj|Presenter|What would persuade you that the new service was actually replacing flights?
+north|Analyst|I'd want to see bookings after the discount expires, alongside a survey asking travellers what they would have done without the service. Even that would depend on people accurately imagining an alternative.
+lj|Presenter|The operator says full capacity should be available in September. It has agreed to release monthly passenger totals as well as occupancy rates from that point onwards.
+
+#C2|archive|The sound of an archive|Academic lecture|Listen for the moment when the lecturer changes the research question. Track what each recording can and cannot establish.
+north|Lecturer|In a collection of oral histories recorded in the nineteen seventies, an interviewer asks a retired dock worker how he felt when the last ship left the yard. On the copy made available to researchers, the man replies almost before the question is complete. It would be difficult to imagine a more decisive answer.
+north|Lecturer|The original reel, recovered during a subsequent move, tells a rather different story. Between the question and the answer lie eleven seconds of apparently uneventful room noise. A chair scrapes. Somebody draws breath. The editor preparing the listening copy had removed the interval, along with a number of similar gaps, to fit the interview onto a single cassette.
+north|Lecturer|There is an obvious temptation here. Having discovered that the impression of certainty was, in part, an artefact of editing, we may feel entitled to substitute an equally confident account of hesitation. Yet the reel gives us no privileged access to the man's state of mind. He might have been weighing his words. He might equally have been waiting for a trolley to pass the open window.
+north|Lecturer|What we can establish is that the two versions offer listeners different resources for interpreting the exchange. That observation shifts the enquiry from the psychology of the speaker to the circumstances under which his testimony circulated.
+north|Lecturer|For a historian interested in the closure of the yard, the unedited reel is indispensable. For a historian interested in how the closure came to be remembered, the shortened cassette may be equally revealing. It was, after all, the version played at public meetings for almost twenty years.
+north|Lecturer|The task of an archive is therefore more demanding than identifying the earliest surviving object and retiring its descendants. It involves preserving the relations between versions, including the mundane practical constraints that once made an alteration seem scarcely worth mentioning.
+
+#C2|housing|The price of a guarantee|Long conversation|Identify the parties’ different definitions of success. Listen for the concession that turns an apparent deadlock into a conditional agreement.
+alba|Chair|We're here to settle the terms under which the trust might guarantee the first year's rent on the vacant units. The council would like an answer by Friday. Daniel, where does the difficulty lie?
+north|Daniel|The council's draft treats a signed lease as a successful placement. From our point of view, that's precisely when the risk begins. If the tenant leaves after six weeks, the landlord can still claim the balance of the year from the trust.
+lj|Rachel|That's true under the original wording. We've since proposed a ceiling of three months on any individual claim. The landlords accepted it on condition that the trust respond within ten working days.
+north|Daniel|Respond, or pay? Our accounts committee meets once a month. We could acknowledge a claim within a day, but releasing funds is another matter.
+lj|Rachel|They want a decision within ten days. Payment could follow at the end of the month. I should have made that distinction explicit.
+alba|Chair|Could the committee delegate decisions below a certain amount?
+north|Daniel|In principle, yes. But even a modest ceiling per property leaves our total exposure open if every unit becomes eligible at once.
+lj|Rachel|Then why don't we phase the scheme? We have twelve units ready now and another twelve due in October. Start with the first group and review the claims before admitting the second.
+north|Daniel|I'd be happier if the review also considered how many tenants were still in place. A low level of claims could simply mean that landlords found replacements quickly.
+alba|Chair|Let me see whether we've got the basis of an agreement. Twelve units initially, a maximum of three months per claim, and a decision within ten working days. The review will cover both expenditure and the proportion of original tenants remaining. Is that sufficient?
+north|Daniel|Provided the trustees approve delegation on Thursday. Without that, I can't promise the turnaround.
+lj|Rachel|I'll circulate a revised draft this afternoon. I'll leave the second group out of the guarantee until we have a separate written decision.
+
+#C2|prediction|When forecasts change behaviour|Academic lecture|Follow the argument through two examples with opposite effects. Listen for the distinction between a forecast’s accuracy and the value of publishing it.
+lj|Lecturer|Suppose a transport agency correctly anticipates that a particular bridge will be congested on Monday morning. It issues a warning on Sunday evening, commuters choose alternative routes, and traffic on the bridge flows freely. By the most straightforward comparison between the published forecast and the observed outcome, the agency has made a mistake.
+lj|Lecturer|Now consider a superficially similar announcement. A university advises applicants that places on a new course are likely to be scarce. Some students who had intended to wait until the spring submit their applications immediately. The course fills within days. Here the announcement appears to have been impressively accurate, although it may have helped to bring about the very shortage it described.
+lj|Lecturer|The difference between these examples is the direction of the response. In the first, people act to avoid a predicted outcome. In the second, their efforts to protect themselves collectively make the prediction more likely to come true. In neither case can we recover the situation that would have prevailed in the absence of the announcement simply by inspecting the result.
+lj|Lecturer|One proposed solution is to issue a conditional forecast. The agency might say that delays are likely if the usual number of vehicles attempts to cross the bridge. This is a considerable improvement in precision. It does not, however, settle the question of whether publishing the warning was worthwhile.
+lj|Lecturer|To answer that question, we would need to know what happened elsewhere. Did the alternative routes absorb the additional traffic, or did the agency merely transfer the queue to residential streets? A measure confined to the bridge would register a success in either event.
+lj|Lecturer|This is why a useful evaluation begins by specifying the decision the forecast was intended to inform, the people whose responses mattered, and the geographical or institutional boundary within which costs were counted. The accuracy of the sentence that appeared on Sunday evening is only one element of that larger enquiry.

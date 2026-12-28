@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/mock.css">
+<div class="mock">
+  <div class="m-line m-links">
+    <a href="{% url 'ielts-track' track %}">{% include "icon.html" with icon="arrow-left" %} IELTS {{ track_name }}</a>
+    {% if run %}<a href="{% url 'mock-hub' track %}#history">My examinations</a>
+    {% else %}{% for code,label in tracks.items %}<a href="{% url 'mock-hub' code %}" {% if code == track %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}{% endif %}
+  </div>
+  {% block mock %}{% endblock %}
+  <p class="m-foot">Independent English Mastery simulation · Original materials · All bands are estimates. This is not an official IELTS examination or result.</p>
+</div>
+{% endblock %}

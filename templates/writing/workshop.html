@@ -1,0 +1,43 @@
+{% extends "writing/base.html" %}
+{% block workshop %}
+<h1>{{ task.title }}</h1>
+<p class="intro">{{ task.level_id }} · Aim for about {{ task.target }} words</p>
+<div class="workbench">
+  <article class="panel write-box">
+    <h2>How to write it</h2><p>{{ task.lesson }}</p>
+    <div class="notice"><h3>Your assignment</h3><p>{{ task.prompt }}</p></div>
+    <details><summary>Writing template</summary><p class="manuscript" id="outline">{{ task.template }}</p>
+      <button type="button" id="insert" hidden>Insert into empty editor →</button>
+    </details>
+    <details><summary>Vocabulary ideas</summary><p>{{ task.vocabulary }}</p></details>
+    {% if task.grammar %}<details><summary>Grammar focus</summary><p>{{ task.grammar }}</p></details>{% endif %}
+    <details><summary>Worked correction</summary><p>{{ task.revision }}</p></details>
+    <details><summary>Sample answer</summary><p class="manuscript">{{ task.sample }}</p>
+      {% if task.analysis %}<h3>How the sample works</h3><p>{{ task.analysis }}</p>{% endif %}
+    </details>
+    {% include "writing/rubric.html" %}
+  </article>
+  <section class="panel write-box">
+    <form method="post" class="notes" id="writing-form">{% csrf_token %}
+      <div class="between"><label for="body">Your writing</label><small id="counter"></small></div>
+      {% if error %}<div class="notice" role="alert">{{ error }}</div>{% endif %}
+      <textarea name="body" id="body" rows="14" placeholder="Start with your own ideas…" maxlength="12000" required>{{ body }}</textarea>
+      <small>12,000 characters maximum. Each save creates a separate version.</small>
+      <div class="actions">
+        <button class="primary" name="action" value="review">Get feedback</button>
+        <button name="action" value="draft">Save draft</button>
+      </div>
+      <p>Local checks cover common language patterns and suggest questions for revision. They can miss errors or flag correct writing.</p>
+      {% if available %}
+        <details><summary>Optional AI evaluation</summary>
+          <p>Choosing the button below sends this text and assignment to OpenAI for extra feedback. Remove personal or confidential information first. AI suggestions may be inaccurate.</p>
+          <button name="action" value="ai">Send to OpenAI for review →</button>
+        </details>
+      {% endif %}
+      {% if not user.is_authenticated %}<p>Guest writing stays in this session. <a href="/register/">Register</a> after saving to keep it in a new account.</p>{% endif %}
+    </form>
+    {% if versions %}<h3>Recent versions</h3>{% include "writing/versions.html" %}{% endif %}
+  </section>
+</div>
+<script src="/static/writing.js" defer></script>
+{% endblock %}

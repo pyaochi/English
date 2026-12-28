@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+ <defs>
+  <linearGradient id="pad" x2=".7" y2="1"><stop stop-color="#ffe183"/><stop offset="1" stop-color="#ff9846"/></linearGradient>
+  <linearGradient id="band" x2=".5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#98d8ff"/></linearGradient>
+ </defs>
+ <ellipse cx="180" cy="206" rx="114" ry="12" fill="#123876" opacity=".38"/>
+ <circle cx="180" cy="112" r="106" fill="#fff" opacity=".09"/>
+ <path d="M83 135V125a97 97 0 0 1 194 0v10" stroke="#24366f" fill="none" stroke-width="24"/>
+ <path d="M83 124v-7a97 97 0 0 1 194 0v7" stroke="url(#band)" fill="none" stroke-width="20"/>
+ <g id="cup" transform="rotate(-13 90 153)">
+  <rect x="54" y="115" width="61" height="79" rx="28" fill="url(#band)"/>
+  <rect x="86" y="102" width="40" height="98" rx="20" fill="#253970"/>
+  <rect x="94" y="100" width="35" height="95" rx="17" fill="url(#pad)"/>
+ </g>
+ <use href="#cup" transform="translate(360 0) scale(-1 1)"/>
+ <path stroke="#bdf5ff" stroke-width="6" stroke-linecap="round" d="M143 128v12m12-31v50m12-70v90m13-67v44m13-61v78m12-58v38m12-25v12"/>
+ <path fill="#ffdf70" d="M48 26q2 18 19 20-17 2-19 20-2-18-19-20 17-2 19-20M303 46q2 16 17 18-15 2-17 18-2-16-17-18 15-2 17-18"/>
+</svg>

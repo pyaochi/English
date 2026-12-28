@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block content %}
+<link rel="stylesheet" href="/static/examcenter.css">
+<div class="exam-links"><a href="{% url 'examcenter' %}">{% include 'icon.html' with icon='arrow-left' %} Examination Center</a><a href="{% url 'examcenter-report' %}">Performance report</a></div>
+<section class="hero exam-cover small-cover">
+  <div class="badge">{% include 'icon.html' with icon='clipboard-list' %} Exam history</div>
+  <h1>Every timed attempt, in one place.</h1>
+  <p>{{ total }} attempt{{ total|pluralize }} match the current filter. Unfinished attempts can be resumed until their deadline.</p>
+</section>
+
+<section class="exam-section">
+  <form method="get" class="panel filter-panel" role="search" aria-label="Filter exam history">
+    <label for="history-category">Category</label>
+    <select id="history-category" name="category">
+      <option value="">All categories</option>
+      {% for item in categories %}<option value="{{ item.key }}" {% if item.key == category %}selected{% endif %}>{{ item.title }}</option>{% endfor %}
+    </select>
+    <label for="history-result">Result</label>
+    <select id="history-result" name="result">
+      <option value="">Any result</option>
+      <option value="passed" {% if result == 'passed' %}selected{% endif %}>Passed</option>
+      <option value="not-passed" {% if result == 'not-passed' %}selected{% endif %}>Not passed</option>
+      <option value="unfinished" {% if result == 'unfinished' %}selected{% endif %}>Unfinished</option>
+    </select>
+    <button class="primary" type="submit">Apply filters</button>
+    {% if category or result %}<a href="{% url 'examcenter-history' %}">Clear filters</a>{% endif %}
+  </form>
+
+  {% if page.object_list %}
+    <div class="list">
+      {% for run in page %}
+        <article class="panel exam-history-row">
+          <span class="tile">{% include 'icon.html' with icon=run.paper.category.icon %}</span>
+          <div class="history-main">
+            <h3><a href="{% if run.submitted_at %}{% url 'examcenter-review' run.token %}{% else %}{% url 'examcenter-run' run.token %}{% endif %}">{{ run.paper.title }}</a></h3>
+            <small>{{ run.paper.category.title }}{% if run.paper.level_id %} &middot; {{ run.paper.level_id }}{% endif %} &middot; started {{ run.started_at|date:"M j, Y H:i" }}{% if run.submitted_at %} &middot; {{ run.get_reason_display }}{% endif %}{% if run.placement %} &middot; suggested {{ run.placement }}{% endif %}</small>
+          </div>
+          {% if run.submitted_at %}
+            <div class="history-score"><strong>{{ run.pct }}%</strong><small>{{ run.score }}/{{ run.max_score }} pts</small></div>
+            <span class="result-chip {% if run.passed %}pass{% else %}fail{% endif %}">{% if run.passed %}Passed{% else %}Not passed{% endif %}</span>
+            <a class="text-link" href="{% url 'examcenter-review' run.token %}">Review {% include 'icon.html' with icon='arrow-right' %}</a>
+          {% else %}
+            <span class="result-chip pending">In progress</span>
+            <a class="text-link" href="{% url 'examcenter-run' run.token %}">Continue {% include 'icon.html' with icon='arrow-right' %}</a>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+    {% if page.has_other_pages %}
+      <nav class="pager" aria-label="History pages">
+        {% if page.has_previous %}<a class="secondary" href="{% querystring page=page.previous_page_number %}">Newer</a>{% endif %}
+        <span>Page {{ page.number }} of {{ page.paginator.num_pages }}</span>
+        {% if page.has_next %}<a class="secondary" href="{% querystring page=page.next_page_number %}">Older</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% else %}
+    <div class="panel empty-state">
+      <p>No exam attempts match this filter yet.</p>
+      <div class="actions"><a class="primary" href="{% url 'examcenter' %}#categories">Browse exam categories</a>{% if category or result %}<a href="{% url 'examcenter-history' %}">Show all attempts</a>{% endif %}</div>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

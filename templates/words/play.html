@@ -1,0 +1,82 @@
+{% extends "words/base.html" %}
+{% block words %}
+<article class="panel article guide-body word-round">
+  <a href="/vocabulary/">← Vocabulary center</a>
+  <h1>{{ name }}</h1>
+  {% if run.answers %}
+    <div class="notice" role="status">
+      <h2>{{ run.score }} / {{ items|length }} {% if mode == "cards" or mode == "review" %}remembered{% else %}correct{% endif %}</h2>
+      <p>Missed words are due again today. Successful reviews return after 1, 3, 7, 14, 30 and 60 days.</p>
+    </div>
+    <div class="actions">
+      {% if mode != "daily" and mode != "review" %}<a href="{% url 'word-start' mode %}?{{ run.filter }}">New round</a>{% endif %}
+      <a href="/vocabulary/?list=due">Review queue →</a>
+    </div>
+    {% for item in items %}
+      <div class="review">
+        <a href="{% url 'word' item.word.pk %}">{% if item.correct %}✓{% else %}✗{% endif %} {{ item.word.term }} →</a>
+        {% if not item.correct %}<p>Your answer: {{ item.response }}</p>{% endif %}
+        <p>{{ item.word.definition }}</p><p>{{ item.word.example }}</p>
+        {% if not item.correct and item.word.mistake %}<p>{{ item.word.mistake }}</p>{% endif %}
+      </div>
+    {% endfor %}
+  {% else %}
+    {% if error %}<div class="notice" role="alert">{{ error }}</div>{% endif %}
+    <form method="post" id="round">{% csrf_token %}
+      {% if mode == "cards" or mode == "review" %}
+        <div class="card-progress"><span id="card-count">1</span> / {{ items|length }}</div>
+        {% for item in items %}
+          <section class="flip-card" {% if not forloop.first %}hidden{% endif %}>
+            <small>{{ item.word.level_id }} · {{ item.word.part_of_speech }}</small>
+            <h2>{{ item.word.term }}</h2>
+            <button type="button" data-say="{{ item.word.term }}">{% include "icon.html" with icon="volume-2" %} /{{ item.word.ipa }}/</button>
+            <button type="button" class="primary reveal">Reveal meaning</button>
+            <div class="back" hidden>
+              <b>{{ item.word.definition }}</b><p>{{ item.word.example }}</p>
+              <input type="hidden" name="{{ item.name }}">
+              <div class="ratings"><button type="button" data-rate="again">Review again</button><button type="button" class="primary" data-rate="known">Got it ✓</button></div>
+            </div>
+          </section>
+        {% endfor %}
+        <noscript>Flashcards require JavaScript. <a href="/vocabulary/play/quiz/">Take a quiz instead</a></noscript>
+      {% elif mode == "match" %}
+        <p>Pair each meaning with a different word. Match them all before checking your score.</p>
+        {% for item in items %}
+          <div class="match-row">
+            <label for="{{ item.name }}">{{ forloop.counter }}. {{ item.word.definition }}</label>
+            <select required id="{{ item.name }}" name="{{ item.name }}">
+              <option value="">Choose a word</option>
+              {% for word in choices %}<option value="{{ word.pk }}">{{ word.term }}</option>{% endfor %}
+            </select>
+          </div>
+        {% endfor %}
+        <button class="primary">Check pairs</button>
+      {% else %}
+        {% for item in items %}
+          <section class="exam-item">
+            <small>{{ forloop.counter }} / {{ items|length }} · {{ item.word.part_of_speech }}</small>
+            {% if item.kind == "quiz" %}
+              <fieldset class="answers">
+                <legend>{{ item.word.definition }}</legend>
+                {% for option in item.options %}
+                  <label><input required type="radio" name="{{ item.name }}" value="{{ option.pk }}">{{ option.term }}</label>
+                {% endfor %}
+              </fieldset>
+            {% else %}
+              {% if item.kind == "spelling" %}
+                <div class="sound-row"><button type="button" data-say="{{ item.word.term }}">{% include 'icon.html' with icon='volume-2' %} Listen</button> /{{ item.word.ipa }}/</div>
+              {% else %}
+                <div class="letters" aria-label="Scrambled letters">{{ item.letters }}</div>
+              {% endif %}
+              <p>{{ item.word.definition }}</p>
+              <label for="{{ item.name }}">{{ item.clue }}</label>
+              <input required type="text" name="{{ item.name }}" id="{{ item.name }}" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="150" placeholder="{% if item.kind == 'spelling' %}Spell the word or phrase{% else %}Unscramble the word or phrase{% endif %}">
+            {% endif %}
+          </section>
+        {% endfor %}
+        <button class="primary">Check answers</button>
+      {% endif %}
+    </form>
+  {% endif %}
+</article>
+{% endblock %}

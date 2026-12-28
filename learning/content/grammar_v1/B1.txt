@@ -1,0 +1,197 @@
+#present-perfect|Tenses|Present perfect simple
+Connect past experience, a present result or an unfinished period to now.
+Use have or has plus the past participle when a past situation matters now.
+The present perfect can describe life experience without a finished date, a result visible now, or a state continuing to the present. Since introduces a starting point and for introduces duration.\nUse the simple past to locate an event at a definite finished time. In British English, just, already and yet often occur with the present perfect; American English also commonly uses the simple past.
+I have lost my key, so I can’t get in.|Have you ever seen snow?|She has known us since May.
+Update a colleague on tasks completed this week. Add the date of one finished task using the simple past.
+He has [written/wrote] twice.|Has takes a past participle.
+We [met/have met] in 2018.|The date identifies a finished past period.
+I have [been/went] to Rome twice.|Been describes completed visits.
+She has lived here [since/for] 2020.|A year gives a starting point.
+We’ve waited [for/since] three hours.|Three hours measures duration.
+[Has/Have] Tom arrived?|Tom is singular.
+They haven’t [eaten/ate] yet.|Eaten is the participle.
+I’ve never [seen/saw] a whale.|Seen follows have.
+She [has/have] just left.|She takes has.
+How long have you [known/knew] her?|Know has the participle known.
+The team [won/has won] last night.|Last night is finished.
+“He has gone to Paris” usually suggests he [is still away/has definitely returned].|Gone contrasts with been back.
+Have they [done/did] enough?|Done is the participle of do.
+We have [made/maked] a decision.|Made is irregular.
+Has the meeting [begun/began] yet?|Begun is the participle required after has.
+
+#present-perfect-continuous|Tenses|Present perfect continuous
+Emphasize duration or recent activity with have been plus ing.
+Use this form to look back at an activity continuing now or explaining a present result.
+Form it with have or has, been and an ing participle. It can refer to a single continuing activity or repeated work over a period. The speaker may have just stopped.\nUse the simple perfect for completed quantities or many states. Compare “I’ve been drafting reports” with “I’ve drafted three reports.” The first focuses on effort; the second counts results.
+I’ve been waiting since noon.|Why are your hands blue? I’ve been painting.|She has been taking evening classes.
+Explain why you are tired. Describe the activity, when it began and a completed result.
+I have [been studying/being study] all day.|The sequence is have + been + ing.
+We have [known/been knowing] her for years.|Know is normally stative.
+She [has/have] been running.|She takes has.
+How long [have you/you have] been waiting?|Invert have in a direct question.
+They’ve been working [since/for] dawn.|Dawn is a starting point.
+It has been raining [for/since] hours.|Hours express duration.
+I’ve [written/been writing] exactly five finished letters so far.|The simple form reports a completed total.
+He has been [swimming/swum] all morning.|Been precedes the ing form in this active progressive.
+“I’ve been cooking” [may describe a recently finished activity/always means dinner is ready].|The progressive does not guarantee a finished product.
+We [haven’t/hasn’t] been sleeping well.|We takes have.
+She’s been learning French. Here ’s means [has/is].|Been requires perfect has.
+“I’ve been repairing it” emphasizes [the process/the exact number of repairs].|The progressive foregrounds activity.
+Have they been [trying/tried] to reach you?|Use trying for an active ongoing attempt.
+He has been teaching [since/for] he graduated.|Since can introduce the starting event.
+They have been [training/train] together all season.|The ongoing repeated activity takes the ing form.
+
+#agreement|Sentences|Subject–verb agreement
+Find the subject head and match its number to the finite verb.
+The main noun in the subject usually determines whether a verb is singular or plural.
+Ignore intervening prepositional phrases when finding the head. Subjects joined by and normally take a plural verb. Each, either and everyone normally take singular agreement when used alone. With either … or, the nearest subject often controls agreement; recast awkward mixtures.\nCollective nouns can take singular agreement for a unit or plural agreement for members, especially in British English. Expressions of time or money can be singular when treated as a single amount.
+The list of names is long.|Tom and Pat are here.|Ten dollars is enough.
+Proofread a team announcement. Cross out words between the subject head and the verb before checking agreement.
+The box of books [is/are] heavy.|Box is the head; books belongs to a modifying phrase.
+Each of the guests [has/have] a seat.|Each is singular in formal standard usage.
+The students in my class [work/works] hard.|Students is plural.
+Bread and rice [are/is] two staples.|Two separate foods form a plural subject.
+Everyone [needs/need] water.|Everyone is grammatically singular.
+Neither option [seems/seem] likely.|Option is singular.
+The results of the trial [were/was] clear.|Results controls agreement.
+Ten minutes [is/are] enough time for this task.|The duration is treated as one amount.
+There [are/is] several problems. Use formal agreement.|Several problems is plural.
+A number of guests [have/has] arrived.|A number of means several.
+The number of guests [has/have] risen.|The head is the singular number.
+News about the talks [travels/travel] fast.|News is singular.
+My glasses [are/is] broken.|Glasses meaning spectacles is plural.
+This pair of glasses [is/are] broken.|Pair is singular.
+The keys to the office [are/is] missing.|Keys controls the verb despite nearby singular office.
+
+#phrases-clauses|Sentences|Phrases and clauses
+Identify phrase heads and separate independent, dependent and non-finite clauses.
+A phrase is built around a head. A clause describes a situation through a predicate and often has a subject.
+Noun phrases centre on nouns or pronouns; adjective, adverb and prepositional phrases centre on those respective word classes. A verb phrase can include auxiliaries. A group may contain another group: the book on the desk is a noun phrase with a prepositional modifier.\nAn independent clause can stand alone. Dependent clauses can act as complements, noun modifiers or adverbials. Non-finite clauses such as “to get home” can have an understood subject.
+The young musician played very softly.|We left because it was late.|To save time, I cycled.
+Expand “The bus stopped” by adding a prepositional phrase for place and a dependent clause for reason.
+Because it was late, [we left/we leaving].|The main clause needs a finite verb.
+The girl in the red shoes [is/are] my cousin.|The whole noun phrase is headed by girl.
+“The old bridge” is a [noun phrase/finite clause].|Bridge is the head and there is no predicate.
+“Under the bed” is a [prepositional phrase/main clause].|Under introduces a noun phrase.
+“Very slowly” is an [adverb phrase/adjective phrase].|Slowly is the head.
+“Quite proud” is an [adjective phrase/adverb phrase].|Proud is an adjective.
+“Because we lost” is [dependent/independent].|Because makes it subordinate.
+“The train left” is [independent/non-finite].|It can stand alone with a finite past verb.
+“To win the race” is [non-finite/finite].|The infinitive carries no tense.
+In “I know that she left”, the that-clause completes [know/she].|It states what I know.
+“Who called” in “the man who called” modifies [man/called].|The relative clause identifies the man.
+“When you arrive” gives [time/ownership] in “Call when you arrive.”|When introduces a time adjunct.
+“Has been waiting” is a [verb phrase/noun phrase].|The auxiliaries support waiting.
+The head of “those two red cars” is [cars/red].|Cars names the entities described.
+“Although he tried” has [a finite verb/no verb].|Tried carries past tense even inside a dependent clause.
+
+#sentence-structure|Sentences|Simple, compound and complex sentences
+Count independent and dependent clauses to identify four sentence structures.
+Sentence structure depends on how clauses join, not on the number of words.
+A simple sentence has one independent clause. A compound sentence has two or more independent clauses and no subordinate clause. A complex sentence has one independent clause and at least one subordinate clause. A compound-complex sentence has at least two independent clauses plus a subordinate clause.\nA shared subject can take two coordinated verbs without creating two independent clauses. Join independent clauses with suitable punctuation, such as a semicolon or a comma plus a coordinating conjunction.
+Mina smiled and waved.|I called, but nobody answered.|When it rained, we went in, and Jo made tea.
+Rewrite a news update as one simple sentence, then add a cause and a contrasting independent clause.
+[I was tired, so I rested./I was tired, I rested.]|A comma alone creates a comma splice between independent clauses.
+[Because we missed the bus, we walked./Because we missed the bus.]|In formal prose the dependent reason needs a main clause.
+“The baby slept” is [simple/compound].|It contains one independent clause.
+“Max ran and jumped” has [one shared subject/two independent subjects].|Both verbs share Max.
+“I ran, and Jo walked” is [compound/simple].|Each side could stand alone.
+“I left when it rang” is [complex/compound].|When introduces a dependent clause.
+“If you call, I’ll come, and we’ll talk” is [compound-complex/simple].|There are two main clauses and an if-clause.
+“She reads; he writes” contains [two main clauses/one dependent clause].|Both clauses are independent.
+“Although it rained” is [a fragment/a complete formal sentence] on its own.|Although signals dependency.
+“Our very old dog slept peacefully” is [simple/complex].|Modifiers add length but no second clause.
+“We won because we trained” contains [a reason clause/two independent clauses].|Because subordinates the reason.
+“Ben and Jo left” has [a compound subject/two clauses].|Two names share one predicate.
+“Stay here until I return” is [complex/simple].|The imperative has a dependent time clause.
+“It snowed; we stayed in because roads closed” is [compound-complex/compound only].|Because adds a subordinate clause to two independent clauses.
+“After lunch we left” is [simple/compound-complex].|After lunch is a phrase, not a second clause.
+
+#punctuation|Writing conventions|Punctuation and capitalization
+Use sentence boundaries, apostrophes, commas and capitals to clarify meaning.
+Capital letters mark sentence beginnings and proper names. Punctuation shows boundaries, relationships and ownership.
+End statements with full stops and direct questions with question marks. Use commas after introductory dependent clauses and around nonessential information. A semicolon can join related independent clauses. A colon can introduce a list after a complete clause.\nApostrophes show missing letters or possession, never an ordinary plural. Add ’s to a singular noun and an apostrophe after a regular plural ending in s. Capitalize I, weekdays, months, languages and nationalities. Seasons and common job titles are usually lowercase.
+On Monday, I’ll visit Rome.|The teachers’ room is upstairs.|Bring two things: paper and glue.
+Proofread an email invitation for the date, names, contractions and the punctuation after a direct question.
+My brother and [I study English/i study english].|Capitalize the pronoun I and language names.
+The two [girls’/girl’s] bags are here, one per girl.|Place the apostrophe after the plural s for two owners.
+We meet on [Friday/friday].|Capitalize weekdays.
+[It’s/Its] getting late.|It’s contracts it is.
+The bird spread [its/it’s] wings.|Possessive its has no apostrophe.
+We have three [dogs/dog’s].|A regular plural needs no apostrophe.
+Choose the direct question: [Are you ready?/Are you ready.]|A question mark signals a direct question.
+[If you agree, sign here./If you agree sign, here.]|Place the comma after the introductory condition.
+[It was cold; we stayed in./It was cold, we stayed in.]|A semicolon joins two related main clauses.
+Choose the list introduction: [Pack these items: soap and towels./Pack: soap and towels.]|Use a complete introductory clause before the colon here.
+We travel in [August/august].|Month names take capitals.
+The [children’s/childrens’] books are new.|Children is already plural and does not end in s.
+My [sister’s/sisters’] bike belongs to my only sister.|Use ’s for a single owner.
+We [don’t/dont] know.|The apostrophe replaces the omitted o in do not.
+We speak [Spanish/spanish] at home.|Capitalize the names of languages in English.
+
+#modals|Modals and conditionals|Modal verbs and degrees of obligation
+Express ability, permission, advice, necessity and possibility with modals.
+Modals change how strongly a speaker presents an action, request or judgement.
+Core modals include can, could, may, might, must, shall, should, will and would. They take a bare infinitive, do not add s and form questions by inversion. Ought to and have to have different patterns.\nMustn’t prohibits; don’t have to removes a requirement. Might signals possibility, while must can express a confident inference. Could and would often soften requests. Use had to for a past obligation.
+You must wear a helmet.|You don’t have to book.|Could you send the invoice?
+Write rules for a shared office. Include a requirement, a prohibition, an optional action and a recommendation.
+She must [leave/to leave] now.|Must takes the base verb.
+Parking is optional. You [don’t have to/mustn’t] park here.|No obligation is different from prohibition.
+Smoking is forbidden. You [mustn’t/needn’t] smoke.|Mustn’t expresses a ban.
+He [can/cans] drive.|Modals take no third-person s.
+[Could/Do could] you help?|Invert the modal without do.
+You ought [to rest/resting].|Ought normally takes to plus infinitive.
+Yesterday we [had to/musted] leave early.|Use had to for past necessity.
+“It might snow” expresses [possibility/certainty].|Might leaves the outcome open.
+“May I enter?” asks for [permission/obligation].|May can request permission.
+“You should rest” usually gives [advice/a legal prohibition].|Should recommends an action.
+“She can read” expresses [ability/a command].|Can describes a skill here.
+“That must be Ana; I recognize her voice” expresses [deduction/duty].|Evidence supports an inference.
+“Shall we dance?” offers [a suggestion/a past description].|Shall we invites joint action.
+Would you [mind/minds] waiting?|The verb directly after would stays in its base form.
+“Would you like tea?” is usually [an offer/a prohibition].|Would you like politely offers something.
+
+#conditionals|Modals and conditionals|Zero, first and second conditionals
+Contrast general patterns, realistic future conditions and imagined situations.
+An if-clause sets a condition. The main clause tells us what follows.
+The zero conditional often uses two present forms for repeated results. The first uses a present condition and a future result, often with will. Modals and imperatives are possible results too.\nThe second uses a past form for a remote present or future situation and would plus a base verb for its consequence. Were is traditional for all subjects in formal hypothetical clauses. A past form here can signal distance from reality rather than past time.
+If you heat ice enough, it melts.|If the train is late, I’ll call.|If I were taller, I could reach it.
+Give a visitor one general rule, one plan for tomorrow and one imagined alternative if money were unlimited.
+If it [rains/will rain] tomorrow, we’ll stay home.|Use the present in an ordinary future condition.
+If I had more time, I [would travel/will travelled].|A remote condition takes would plus base form here.
+If I were you, I [would wait/would waited].|Would takes a bare infinitive.
+If you see Jo, [call/calling] me.|An imperative can be the result.
+“If I skip lunch, I get hungry” describes [a regular pattern/an unreal past].|Both clauses present a recurring result.
+If we leave now, we [will catch/would caught] it.|Will introduces a realistic prediction.
+If she [knew/knows] the answer, she would tell us.|Knew marks hypothetical distance.
+Unless you hurry means [if you don’t hurry/if you hurry].|Unless expresses a negative condition.
+If I [were/would be] in charge, I would change it.|Were marks a hypothetical state.
+If he calls, I [may join/may to join].|The result can use a modal with a base verb.
+“If I owned a boat, I’d sail” imagines [a present alternative/a completed past voyage].|The past form marks remoteness.
+If the alarm rings, [leave/to leave] immediately.|Use a base verb in an imperative.
+“If you mix red and white paint, you get pink” is [zero conditional/third conditional].|It describes a general result.
+If I won tomorrow, I [would celebrate/would have celebrated yesterday].|The imagined outcome belongs to the future.
+“If I have time, I’ll help” is [first conditional/second conditional].|Present condition and will express an open future possibility.
+
+#passive|Voice and speech|Active and passive voice
+Change the focus of a clause while preserving its tense.
+In an active clause the subject typically does something. In a passive clause the affected participant becomes the subject.
+Form the usual passive with be plus a past participle. Change be to express tense and agreement. In a progressive passive use being; in a perfect passive use been. After a modal use be.\nA by-phrase identifies the agent when useful. Omit it when unknown or unimportant. Ordinary intransitive verbs like arrive have no direct object to promote. Choose active wording when responsibility matters.
+The mechanic repaired the van.|The van was repaired yesterday.|The brakes are being checked.
+Describe a lost parcel from the customer’s perspective. Then rewrite the message naming the company responsible.
+The room was [cleaned/clean] by a porter yesterday.|The event passive needs a past participle.
+The guests [arrived/were arrived] at noon.|Arrive is intransitive in this meaning.
+Rice [is grown/is grow] here.|Use be plus the participle grown.
+Two bikes [were/was] stolen.|The passive auxiliary agrees with bikes.
+The report has [been sent/being sent].|A perfect passive uses been.
+The roof is [being repaired/been repairing] right now.|An ongoing passive uses being.
+Forms must [be signed/be sign].|A modal passive takes be plus participle.
+The play was written [by/from] Ana.|By introduces the agent.
+“Kim opened the door” is [active/passive].|Kim performs the action.
+“The door was opened by Kim” focuses on [the door/Kim as grammatical subject].|The door is the passive subject.
+They built it in 1990. It [was built/is built] in 1990.|Preserve the past tense.
+The results will [be announced/be announce] soon.|Announced is the required participle.
+My keys have [been found/been find].|Find becomes found.
+“Someone broke the cup” can become [The cup was broken./The cup was broke.]|Broken is the participle of break.
+The applications are being [reviewed/review].|A progressive passive ends in a past participle.

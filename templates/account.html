@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel article account">
+  <h1>{{ title }}</h1>
+  <p>{% if register %}Save your progress and study across devices.{% elif count %}Signing in replaces this guest session with your saved account progress.{% else %}Continue learning with your saved progress.{% endif %}</p>
+  {% if not register and request.session.exam_runs %}<p>Signing in will attach this browser’s guest Examination Center attempts to your account. Other guest progress transfers only on registration.</p>{% endif %}
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_div }}
+    <button class="primary">{{ title }}</button>
+  </form>
+  {% if register %}<a href="/login/">Already registered? Sign in</a>{% else %}<a href="/register/">Create an account</a>{% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,32 @@
+<div class="section-heading">
+  <h2>Challenges</h2>
+  {% if active != "quests" %}<a href="/quests/">All rewards →</a>{% else %}<a href="/profile/#id_target">Edit daily goal →</a>{% endif %}
+</div>
+<div class="missions">
+  <a href="/quests/#rewards" class="panel rank-card">
+    <img src="/static/medal.svg" alt="" width="77" height="82">
+    <div><small>Experience</small><h3>Level {{ rank }}</h3>
+      <progress value="{{ rank_progress }}" max="100" aria-label="Experience level"></progress>
+      <small>{{ rank_left }} XP to level {{ rank|add:1 }}</small></div>
+  </a>
+  <a href="/path/" class="panel">
+    <small>Daily · +5 XP</small><h3>Finish two lessons</h3>
+    <progress value="{{ daily_count }}" max="2" aria-label="New lessons today"></progress>
+    <small>{{ daily_count }} / 2 new lessons {% if daily_count == 2 %}✓{% endif %}</small>
+  </a>
+  <a href="/progress/" class="panel">
+    <small>Weekly · +20 XP</small><h3>Learn on three days</h3>
+    <progress value="{{ weekly_count }}" max="3" aria-label="Days this week"></progress>
+    <small>{{ weekly_count }} / 3 days {% if weekly_count == 3 %}✓{% endif %}</small>
+  </a>
+  <a href="{% if word_score %}/vocabulary/{% else %}/vocabulary/play/daily/{% endif %}" class="panel">
+    <small>Daily · +10 XP</small><h3>Vocabulary sprint</h3>
+    <progress value="{{ word_score.score|default:0 }}" max="5" aria-label="Daily words correct"></progress>
+    <small>{% if word_score %}{{ word_score.score }} / 5 · {% if word_score.score >= 4 %}Won! ✓{% else %}New set tomorrow{% endif %}{% else %}Get 4 of 5 right →{% endif %}</small>
+  </a>
+</div>
+<div class="practice-links">
+  <a href="{% if due_count %}/quests/review/{% else %}/quests/#review{% endif %}">{% include 'icon.html' with icon='target' %} Mistake review · {{ due_count }} due</a>
+  <a href="{% if due_words %}/vocabulary/play/review/{% else %}/vocabulary/{% endif %}">{% include 'icon.html' with icon='layers' %} Word review · {{ due_words }} due</a>
+  <a href="/quests/#hearts">♥ {% if hearts_on %}{{ hearts }} / 5 hearts{% else %}Hearts off{% endif %}</a>
+</div>

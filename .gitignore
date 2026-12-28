@@ -1,0 +1,13 @@
+.venv/
+*.sqlite3*
+__pycache__/
+.dev-key
+.env
+.env.*
+!.env.example
+*.py[cod]
+*.log
+*.pem
+*.key
+tools/drafts/
+collected/

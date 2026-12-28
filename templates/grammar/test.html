@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel article guide-body">
+  <a href="{% url 'guide' guide.lesson.key %}">← Back to lesson</a>
+  <h1>{{ guide.lesson.title }}</h1>
+  <h2>{% if mode == "quiz" %}Short quiz{% else %}Full assessment{% endif %} · {{ items|length }} questions</h2>
+  {% if result %}
+    <div class="notice" role="status"><b>{{ result.score }} / {{ items|length }} correct</b><br>{{ result.feedback }}</div>
+    <div class="actions"><a href="{% url 'grammar-test' guide.lesson.key mode %}">Try again</a>
+      {% if mode == "quiz" %}<a href="{% url 'grammar-test' guide.lesson.key 'assessment' %}">Full assessment →</a>{% else %}<a href="/grammar/">Explore lessons →</a>{% endif %}
+    </div>
+    {% for item in items %}
+      <div class="review">
+        <strong>{{ forloop.counter }}. {% if item.question.prompt == "___" %}Choose the correctly written sentence.{% else %}{{ item.question.prompt }}{% endif %}</strong>
+        <p>{% if item.selected.correct %}✓ Correct{% else %}✗ Your choice{% endif %}: {{ item.selected.text }}</p>
+        {% if not item.selected.correct %}<p>Answer: <b>{{ item.solution.text }}</b></p>{% endif %}
+        <p>{{ item.question.explanation }}</p>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>Choose the best answer for each gap. {% if mode == "assessment" %}Score at least 8/10 to complete this lesson.{% endif %}</p>
+    {% if error %}<div role="alert" class="notice">{{ error }}</div>{% endif %}
+    <form method="post">{% csrf_token %}
+      {% for item in items %}
+        <div class="exam-item"><small>Question {{ forloop.counter }} of {{ items|length }}</small>
+          {% include "options.html" with question=item.question name=item.pk %}
+        </div>
+      {% endfor %}
+      <button class="primary">Submit answers</button>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

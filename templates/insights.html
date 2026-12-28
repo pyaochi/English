@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Learning insights</h1>
+<p>{{ xp }} XP · {{ streak }}-day streak · Highest CEFR level cleared: {{ cleared|default:"None yet" }}</p>
+<p class="intro">Your saved assessments and quizzes · {{ total }} attempts · {{ average }} average. Each attempt counts equally, including retries. IELTS bands are separate.</p>
+<section class="panel article">
+  <h2>What to practise next</h2>
+  {% for label,reason,url in suggestions %}
+    <p style="overflow-wrap:anywhere"><a href="{{ url }}">{{ label }} →</a> {{ reason }}</p>
+  {% empty %}<p>Complete a practice round to start building recommendations.</p>{% endfor %}
+</section>
+<div class="study-grid">
+  <section class="panel article">
+    <h2>Activity</h2>
+    {% for length,lessons,minutes,trend in periods %}
+      <h3>{% if length == 1 %}Today{% else %}Last {{ length }} days{% endif %}</h3>
+      <p>{{ lessons }} lessons completed · {{ minutes }} active minutes · {{ trend.count }} attempts · {{ trend.current }} average</p>
+      {% include "trend.html" %}
+    {% endfor %}
+    <small>UTC. Active minutes estimate time on visible study pages with recent interaction. Time before tracking started is unavailable.</small>
+  </section>
+  <section class="panel article"><h2>Published lessons</h2>
+    {% for level,done,left in levels %}<p>{{ level }} · {{ done }} complete · {{ left }} remaining</p>{% endfor %}
+    <small>Includes the pathway, grammar guides and in-depth courses. Independent practice does not award CEFR credit.</small>
+  </section>
+  <section class="panel article"><h2>Question performance</h2>
+    {% for skill,n,avg,trend in skills %}
+      <h3>{{ skill }} · {{ avg }}</h3>
+      <p>{{ n }} scored items overall · Last 30 days: {{ trend.current }} ({{ trend.count }} items)</p>
+      {% include "trend.html" %}
+    {% endfor %}
+    <small>Average percentage per objective item with a skill label. Speaking and writing questions assess knowledge; extended responses receive separate feedback.</small>
+  </section>
+  <section class="panel article">
+    <h2>Vocabulary retention</h2>
+    <p>{{ established }} words at a review interval of 30 days or longer · {{ due }} due now</p>
+    {% if delayed %}<p>Recalled {{ remembered }} of {{ delayed }} delayed reviews, including self-rated flashcards.</p>{% endif %}
+    <p>Scored rounds in the last 30 days: {{ vocab_trend.count }} · {{ vocab_trend.current }} average, excluding self-ratings.</p>
+    {% include "trend.html" with trend=vocab_trend %}
+  </section>
+  <section class="panel article">
+    <h2>Writing and speaking practice</h2>
+    <p>Reviewed writing submissions: {{ writing }}</p>
+    {% if rated_tasks %}<p>{{ flag_rate|floatformat:1 }} local grammar or mechanics flags per 100 words across {{ rated_tasks }} assignments. Only the latest rated version of each counts.</p>{% endif %}
+    <p>Speaking sessions: {{ speaking }} · {{ finished_sessions }} finished · {{ turns }} responses</p>
+    <small>These measures describe practice and automated checks. They cannot establish writing proficiency or pronunciation accuracy.</small>
+  </section>
+  <section class="panel article"><h2>Recent scores</h2>
+    {% for date,score,title in attempts %}<p>{{ date|date:"j M" }} · <b>{{ score|floatformat:0 }}%</b> · {{ title }}</p>{% empty %}<p>No recorded scores yet.</p>{% endfor %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,143 @@
+#A1|words|Word construction|10|teach teacher paint painter farm farmer work worker
+Start with a base word. The ending -er often names a person who does an action: read → reader. If the base already ends in silent e, add r: write → writer. Some words change spelling: run → runner. Learn each new noun with an example.
+Choose two actions from teach, paint, farm and work. Add -er to make job names. Write one short sentence about each person.
+My [job] can [verb].\nA [job] works [place].
+My teacher can sing. A farmer works in a field.
+Teach is an action; teacher names a person. Use a or an before one countable job name.
+“My teach can sing” → “My teacher can sing.” The possessive my needs a noun here.
+
+#A1|sentences|Sentence writing|15|breakfast eat drink morning tea bread milk fruit
+Build a statement with a subject and a verb. Add an object if the verb needs one: I drink tea. In the present simple, use drinks with he, she or it. Begin with a capital letter and finish with a full stop.
+Write three sentences about breakfast. Name a food, a drink and a person who eats with you.
+I eat [food]. I drink [drink]. [Person] eats with me.
+I eat bread and eggs. I drink warm milk. My sister eats breakfast with me.
+Use have breakfast for the meal and eat bread for a food. Say drink water, tea or milk.
+“she eat rice” → “She eats rice.” Capitalise the subject and add -s for she.
+
+#A1|expand|Sentence expansion|20|walk park school friend day morning after home
+Keep a complete sentence at the centre. Add where after the action, then when: We play → We play outside → We play outside after school. Add one describing word or a companion. Stop when every detail helps the reader picture the event.
+Expand “I walk” with a place, a companion and a time. Add a second sentence about what you see.
+I walk [where] with [person] [when]. We see [description + thing].
+I walk to the park with my friend after school. We see three small birds in a tall tree.
+To shows a destination. Through describes your route inside a place. With introduces a companion.
+“I walk park” → “I walk to the park.” To expresses direction; the identifies the park.
+
+#A2|paragraph|Paragraph construction|45|room read desk chair quiet corner window home
+A paragraph develops one main idea. State it first, add two details and explain why they matter. For example, a lamp and a chair can support an idea about a comfortable reading space. A list of everything in the house loses that focus.
+Describe your favourite place to read at home in one paragraph. Give two details and explain how they help you.
+My favourite place to read is [place]. It has [detail]. [Second detail] helps me [effect]. That is why [closing idea].
+My favourite place to read is a corner of our living room. A tall lamp shines directly on my book. The armchair faces away from the television, so I can concentrate even when my family is watching a film. I often finish a chapter there before dinner.
+Try well-lit for a bright space, peaceful for a calm space and concentrate for giving something your full attention.
+“My room is nice. My chair is nice.” → “A soft chair makes my reading corner comfortable.” One concrete detail explains the opinion.
+
+#A2|description|Descriptive writing|55|market stall fruit smell sound street bread crowd
+Guide the reader’s attention from a wide view to a single object. Use two senses and choose nouns and verbs that carry detail. “Bells clink” tells us more about a sound than “there is noise”. Keep the point of view in one place or show how you move.
+Describe a morning market. Include something you see, a sound and a smell. End on one small detail.
+At [time], [wide view]. Near [place], I hear [sound]. The smell of [item] comes from [source]. On [surface], [small detail].
+At eight, the street market is a long line of green tents. A man calls out the price of oranges. Behind him, a metal spoon taps against a glass. The smell of warm bread comes from the last stall. On the counter, a small brown bird picks up a crumb and flies away.
+Use taps for a light repeated sound, rattles for a quick series of knocks and drifts for a smell moving slowly.
+“The market is very noisy” → “Vendors shout over the rattle of carts.” The new verbs identify two sources of noise.
+
+#A2|informal|Informal writing|45|picnic saturday rain park meet lunch bring sunday
+Write as you would speak to a friend. Open with the reason for writing, include practical details and end with a question the reader can answer. Contractions such as I’m and we’ll suit friendly messages. Use short paragraphs for a change of plan.
+Invite a friend to a weekend picnic. Give a meeting place and time, suggest what to bring and explain your rain plan.
+Hi [name],\nWould you like to [plan]? Let’s meet [time and place]. Could you bring [item]?\nIf it rains, [alternative]. Does that work for you?\n[Name]
+Hi Mo,\nAre you free for a picnic on Saturday? Let’s meet by the park gate at noon. I’ll bring sandwiches. Could you bring some juice?\nIf it rains, we can have lunch at my place instead. Does that work for you?\nSam
+Let’s suggests a shared plan. How about Saturday? offers a time. Instead introduces an alternative.
+“You bring drinks.” → “Could you bring some drinks?” A question makes the invitation sound friendlier.
+
+#B1|narrative|Narrative writing|90|train station lost ticket missed journey passenger platform
+Give a character a goal, introduce a problem and let an action change the outcome. Use the past continuous to set the scene and the simple past for events. A brief line of dialogue can reveal information. Make the last sentence show what changed.
+Tell a story about a train journey that almost went wrong. Describe the problem, how someone helped and the outcome.
+I was [activity] when [problem].\nAt first, [reaction]. Then [person] noticed [clue].\nBy the time [event], [result]. Now I [change].
+I was waiting for the train to Leeds when I noticed that my ticket was missing. The platform clock said I had four minutes left.\n\nI emptied my bag on a bench. A passenger pointed to the paper cup in my hand. “Did you put something under that?” she asked. I lifted the cup. My ticket was stuck to the bottom, with a neat brown ring across the date.\n\nThe conductor could still read the print, and I made the train. These days my tickets travel in a pocket of their own.
+Glanced suggests a quick look; searched suggests deliberate effort. Use eventually for an outcome after some difficulty.
+“I was waiting when I was noticing” → “I was waiting when I noticed.” The shorter event interrupts the background activity.
+
+#B1|expository|Expository writing|85|water bottle plastic reuse refill waste station school
+Expository writing explains how something works. Define the process, describe its steps in order and connect each step to an effect. Keep description separate from personal preference. If a result depends on a condition, state it.
+Explain how a school water refill station can reduce plastic waste. Include how pupils use it and one condition for success.
+A refill station is [definition]. First, [step]. Next, [step].\nThis reduces [problem] because [mechanism]. However, [condition].
+A refill station is a tap with enough space below it for a reusable water bottle. Before school, pupils bring a clean bottle from home. At break, they place it under the tap and press a button to fill it.\n\nEach refill can replace a drink sold in a disposable plastic bottle. As a result, fewer empty bottles go into classroom bins. This system works best when pupils have time to reach the tap between lessons. A long queue may send them back to the shop.
+Reusable means suitable for repeated use. Disposable describes something intended to be thrown away. Replace A with B names the change.
+“It reduces waste. Pupils buy fewer bottles.” → “It reduces waste because pupils buy fewer bottles.” Because identifies the mechanism.
+
+#B1|opinion|Opinion writing|90|homework school weekend rest homework practice students pupils
+State your position early and distinguish it from a fact. Develop one reason through an example, then consider a second perspective. Close with a practical implication. The phrase “in my view” marks a judgement; avoid repeating it in every sentence.
+Should schools set homework at weekends? Give your opinion, an example and a response to a different view.
+I believe [position] because [reason].\nFor example, [situation and result]. Some people argue [alternative].\nI would [recommendation].
+I think schools should keep most weekends free of homework. A regular break gives pupils time to return to a subject with fresh energy.\n\nFor example, after a busy week of tests, I often understand a difficult maths problem more quickly on Monday than I did on Friday evening. Some teachers argue that a little practice every day helps us remember new skills. That may be true, especially for languages.\n\nI would offer optional activities such as a short podcast and leave longer written tasks for the school week.
+Prefer optional for a free choice and compulsory for a requirement. Use in my experience to limit a claim to what you have observed.
+“Everyone hates homework” → “Some pupils find weekend homework tiring.” A qualified claim avoids speaking for everyone.
+
+#B2|email|Professional emails|80|meeting client tuesday thursday reschedule confirm project report
+Use a subject line that identifies the action and date. Put the request in the opening lines, give only the context needed to decide and make the next step easy. Use a named greeting, a courteous closing and an explicit time zone when appropriate.
+Email a client to move Tuesday’s project meeting because a report is delayed. Offer two new times and ask for confirmation.
+Subject: [action and meeting]\nDear [name],\nCould we [request]? [Brief explanation].\nI can offer [option one] or [option two]. Please [next step].\nKind regards,\n[Name]
+Subject: New time for Tuesday’s project meeting\n\nDear Ms Chen,\n\nCould we reschedule Tuesday’s project meeting? Our supplier has delayed the final cost report by two days. I would like you to have the updated figures before we decide on the budget.\n\nI am available on Thursday at 10 am or Friday at 2 pm, both London time. Please confirm which option suits you, or suggest a different time. I apologise for the inconvenience.\n\nKind regards,\nAlex Reed
+Reschedule means change the time. Postpone specifically means move later. Confirm asks the reader to make the arrangement definite.
+“Send me your answer ASAP” → “Could you confirm by Monday afternoon?” A precise deadline is easier to act on.
+
+#B2|letter|Formal writing and letters|120|library hours evening closure residents access students branch
+Formal letters identify the recipient, the issue and the remedy sought. Use specific observations to explain an impact. Acknowledge a constraint and propose an achievable response. In traditional British correspondence, pair Dear Sir or Madam with Yours faithfully and a named greeting with Yours sincerely.
+Write to a library manager about an earlier closing time. Explain its impact on two groups and request a realistic change.
+Dear [title and name],\nI am writing about [decision].\nSince [change], [effect on group one]. [Group two] also [effect].\nI recognise [constraint]. Could you [proposal]?\nYours sincerely,\n[Name]
+Dear Mr Patel,\n\nI am writing about the decision to close the Hill Road library at five every weekday. I understand that the branch needs to reduce its running costs, but the new hours have left some residents with little opportunity to visit.\n\nStudents who travel home by bus now have less than half an hour to use the reference collection. Residents who finish work at five cannot collect reserved books during the week at all.\n\nCould the branch open two hours later on Wednesdays and remain open until seven that evening? This would preserve the number of staffed hours while giving both groups a chance to visit. I would welcome a short trial followed by a review of visitor numbers.\n\nYours sincerely,\nJo Bell
+Use access to for the ability to use a service, accommodate for meeting a need and feasible for a proposal that could work.
+“Your opening hours are ridiculous” → “The revised hours prevent evening students from using the collection.” A specific impact gives the manager a problem to solve.
+
+#B2|persuasion|Persuasive writing|120|garden courtyard volunteers plant neighbours saturday shade community
+Begin with a need your readers recognise. Describe a credible benefit, address what might stop someone taking part and finish with a concrete invitation. Appeal to values without manufacturing a crisis. A small first action is often easier to accept than an open-ended commitment.
+Write a community notice persuading neighbours to help create a courtyard garden. Explain a benefit, answer a concern and ask them to act.
+[Question about shared problem]\nImagine [specific improvement]. [Explain how it works].\nWorried about [objection]? [Practical answer].\nJoin us [time and place] to [action].
+Where can we sit outside while the children play? At present our courtyard offers a fine view of six bins and very little shade. A few planters and a bench could give us a place to meet just outside our doors.\n\nSeveral neighbours have offered pots, and the nursery on King Street can supply herbs that grow well in small spaces. You do not need gardening experience or a free afternoon. We will work in pairs, and even twenty minutes of watering would help the plants settle in.\n\nJoin us at the courtyard gate at ten this Saturday. Bring a pair of gloves if you have one. Together we can plant the first row before lunch.
+Invite readers to contribute time, lend equipment or sign up for a shift. Choose a verb that makes the commitment clear.
+“Everyone must help” → “Could you spare twenty minutes to water the herbs?” Naming a manageable action reduces uncertainty.
+
+#C1|report|Reports|140|visits saturday weekday attendance trial workshop sessions bookings
+Separate purpose, findings, interpretation and recommendations with headings. Give a baseline for every comparison. A rise from 20 to 30 is ten additional visits, or a 50% increase. Describe plausible causes as possibilities unless the design establishes causation.
+Report on a workshop trial. In April, four weekday sessions recorded 80 visits. In May, four Saturday sessions recorded 120. May also included free childcare. Compare attendance, explain a limitation and recommend a next step.
+Purpose\n[Question]\n\nFindings\n[Totals and rates]\n\nLimitations\n[Other explanation]\n\nRecommendation\n[Action and measure]
+Purpose\nThis report examines whether the community centre should continue offering its repair workshops on Saturdays following a two-month trial.\n\nFindings\nThe four weekday sessions in April attracted 80 visits, an average of 20 per session. The four Saturday workshops in May recorded 120 visits, or 30 per session. Average attendance therefore increased by 50 per cent. These totals count visits, so a regular participant may appear more than once.\n\nLimitations\nFree childcare became available in May. The figures cannot establish whether the new timetable, the childcare provision or a combination of the two accounted for the rise.\n\nRecommendation\nRetain childcare for a further month and offer comparable workshops on both weekdays and Saturdays. Record attendance and the number of distinct participants at each session. This comparison would help the centre judge whether the weekend schedule attracts a wider audience.
+Use recorded for observations, may reflect for a tentative explanation and recommend for a proposed action.
+“Saturdays increased attendance by 50%” → “Attendance was 50% higher during the Saturday trial.” This preserves the comparison without asserting causation.
+
+#C1|summary|Summarizing|55|library collection lockers reservations returns users pilot
+Identify the source’s purpose, main result and qualification. Remove anecdotes and minor examples, retain the denominator behind a percentage and attribute claims. Write from notes, then check every number against the original. A summary condenses the argument without evaluating it.
+Summarize this account in 50–65 words: “For six months Mill Library tested lockers outside its entrance. Members could collect reserved books after closing by entering a code. Of 600 reservations during the trial, 180 were collected from lockers. Most locker users surveyed said the service saved a special trip. Several mentioned collecting books after a late shift. The library saw no change in the rate of late returns. Only locker users were surveyed, so the library cannot estimate demand among all members.”
+During [period], [institution] tested [service]. [Main numerical result]. Respondents reported [benefit], while [unchanged outcome]. Because [limitation], [boundary].
+Mill Library tested after-hours collection lockers for six months. Members used them for 180 of 600 reservations. Most respondents said they avoided an extra journey, although the late return rate stayed the same. Since the survey covered only locker users, it cannot establish how popular the service would be across the membership.
+Accounted for introduces a share of a total. Respondents identifies people who answered. Unchanged describes a stable measure.
+“Most members wanted lockers” → “Most surveyed locker users reported saving a trip.” The source limits both the group and the claim.
+
+#C1|paraphrase|Paraphrasing|40|route commuters cycling cycle bicycle car respondents survey
+Separate the proposition from its wording. Note who did what, how often and with what degree of certainty. Change the grammatical structure, then rebuild the sentence with natural phrases. Keep the source visible and preserve any limitation. A paraphrase usually retains more detail than a summary.
+Paraphrase both sentences and attribute them to the transport survey: “Nearly half of the commuters who responded said they would consider cycling if a protected route were built. The survey did not establish how many of those respondents currently travel by car.”
+According to [source], [condition] could lead [group and amount] to [possible action]. [Unknown quantity] remains unclear.
+According to the transport survey, a protected cycle route could prompt just under half of the responding commuters to consider travelling by bicycle. How many people in that group already use a car for their commute remains unknown.
+Consider doing preserves uncertainty. Responding commuters restricts the population. Just under half keeps the direction of the approximation.
+“Half the drivers will switch to bikes” → “Nearly half of respondents would consider cycling.” The original identifies neither a definite switch nor a group composed entirely of drivers.
+
+#C2|argument|Argumentative writing|190|museum admission free charge access funding visitors fees
+Build a contestable thesis and identify the principle behind it. For each example, supply the warrant: the reasoning that makes the example relevant. Present the strongest objection fairly and concede what it gets right. Specify the circumstances in which your recommendation would change.
+Should publicly funded museums charge admission? Defend a policy, address the strongest financial objection and state a condition under which your recommendation might change.
+[Qualified position and principle]\n\n[Mechanism, illustration and warrant]\n\n[Strong objection and concession]. [Response]\n\n[Boundary condition and conclusion]
+Publicly funded museums should normally offer free entry to their permanent collections. The central reason is that a public collection acquires much of its value through repeated use, a pattern that an admission fee can discourage even when the price of a single visit seems modest.\n\nConsider a parent with twenty minutes to spare between school and the bus home. Free entry makes it reasonable to spend those minutes looking closely at one painting. A family ticket turns the same decision into a calculation about whether the visit is long enough to justify the expense. A fee can therefore change the kind of attention a museum invites.\n\nThe strongest objection is that admission revenue pays for conservators and attendants. A collection that cannot be staffed is scarcely accessible. Public funders should consequently budget for ordinary access, leaving museums free to charge for exceptional exhibitions with substantial loan costs.\n\nIf the immediate alternative were the closure of a local branch, I would accept a temporary fee with exemptions and a published review date. Its justification would expire once stable funding returned. The aim of the policy is to keep a collection available for ordinary, repeated encounters.
+Use contingent on for a condition, concede for accepting part of an objection and provision for resources made available.
+“Fees always exclude families” → “A fee may discourage short, repeated visits by families.” The revision identifies a mechanism and narrows the claim.
+
+#C2|academic|Academic writing|160|study recall notes students review test group method
+Distinguish the reported observation, your interpretation and the limits of that interpretation. Integrate sources with reporting verbs that reflect their evidence. A descriptive difference warrants “reported” or “observed”; a causal claim needs a design that excludes competing explanations. Cite the supplied study labels and invent no bibliographic details.
+Synthesize two fictional studies. Study A: 60 volunteers chose handwritten or typed notes; handwritten users recalled 8 of 12 facts on average, typed users 6. Study B: 60 students were randomly assigned a method and given ten minutes to review; both groups recalled 9 of 12. Explain why the findings can coexist and propose a follow-up.
+[Synthesis claim]\n\nStudy A [finding and limit]. By contrast, Study B [finding and design].\n\n[Possible reconciliation]. [Proposed test and prediction].
+The two studies leave open the possibility that the circumstances in which students take and review notes matter as much as the medium itself. Their results address different comparisons.\n\nIn Study A, volunteers who chose handwriting recalled an average of eight of twelve facts, compared with six among those who chose typing. Because the volunteers selected their own method, prior study habits could have contributed to the difference. Study B randomly assigned sixty students to a method and allowed ten minutes for review. Both groups then recalled nine facts on average. Equal means under these conditions do not establish that the methods are interchangeable in every setting.\n\nOne possibility is that review allows typists to reorganise material that they initially recorded with little processing. To test that interpretation, a follow-up study could independently randomise both the note-taking method and the opportunity to review. A smaller difference between methods in the review condition would be consistent with this explanation, although it would leave the precise cognitive mechanism unresolved.
+Self-selection names a possible source of bias. Consistent with signals compatibility. Under these conditions specifies the scope of a result.
+“Study B disproves Study A” → “Study B found equal means under different conditions.” The designs permit different outcomes without logical contradiction.
+
+#C2|essay|Essays|240|city cities buildings old preserve housing demolition reuse neighbourhood
+Use the introduction to define the question and announce a thesis with a decision rule. Give each body paragraph a distinct job. Move from an example to an interpretation, then use the unresolved tension to introduce the next paragraph. Conclude by applying the rule to a hard case. Check the outline by reading only the first sentence of each paragraph.
+Write a balanced essay on whether cities should preserve old buildings when housing is scarce. Compare two approaches, develop a concrete example and defend a decision rule for difficult cases.
+[Define the conflict and state a decision rule]\n\n[Case for preservation with example]\n\n[Case for replacement and its strongest evidence]\n\n[Alternative approach and limits]\n\n[Apply your rule to the example]
+A city short of housing has good reason to question the protection afforded to an empty building. Yet the age of a structure tells us remarkably little about the choice before the city. I would give priority to the proposal that supplies secure homes while retaining those public uses of the site that would be difficult to recreate elsewhere.\n\nThe case for preservation is strongest when a building sustains relationships that depend on its location. Imagine a former market hall whose upper floor stands empty while the ground floor houses small workshops. The traders share tools, attract customers for one another and train apprentices. Moving each firm to a separate industrial unit might preserve the businesses on paper while dissolving the network that makes them viable.\n\nThere is an equally serious cost to treating the existing structure as untouchable. If a deep floor plan prevents daylight from reaching new flats, an elaborate conversion may yield only a handful of expensive homes. Families living in temporary accommodation would bear part of the cost of preserving an attractive roofline.\n\nA third proposal might retain the workshop frontage and replace the rear of the hall with housing around a courtyard. Its merits would depend on enforceable rents, usable daylight and an agreement allowing traders to return after construction. An architectural drawing alone could guarantee none of these.\n\nI would therefore ask the city to compare the number of affordable tenancies secured by each design and the practical arrangements for the workshops. If partial reuse met both tests, it would be my preference. If it failed, the city should be prepared to replace the hall and fund a shared workspace on the new site.
+Adaptive reuse means finding a new function for a building. Displacement refers to people being forced to move. Viable describes an option that can work in practice.
+“Old buildings are good but housing is important” → “Preserve the hall where conversion can provide affordable homes and retain shared workshops.” The revision gives the reader a decision rule.
