@@ -1,0 +1,265 @@
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const main = $("main");
+  if (!window.EnglishCourse) {
+    main.textContent = "The lesson files did not load. Please refresh this page.";
+    return;
+  }
+  const {groups, rows, words, questions} = window.EnglishCourse;
+  const lessons = rows.filter(r => r.lesson);
+  const skills = groups[1][1];
+  const levels = ["A1","A2","B1","B2","C1","C2"];
+  const storageKey = "pyaochi.English.progress.v1";
+  const state = {name:"",level:"A1",goal:30,done:{},scores:{},drafts:{}};
+  const unavailable = () => $("#storage").textContent = "Storage unavailable. Changes will be lost when you reload.";
+  try { Object.assign(state, JSON.parse(localStorage.getItem(storageKey))); } catch { unavailable(); }
+  function save() {
+    try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch { unavailable(); }
+    header();
+  }
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, c =>
+    ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+  const icon = name => `<svg class="icon" aria-hidden="true"><use href="static/icons.svg#${name}"/></svg>`;
+  const link = (to,label,cls="") => `<a class="${cls}" href="#${esc(to)}">${label}</a>`;
+  const text = t => t ? `<p>${esc(t)}</p>` : "";
+  const note = (heading,t) => t ? `<h2>${heading}</h2>${text(t)}` : "";
+  const fold = (heading,t) => t ? `<details><summary>${heading}</summary>${text(t)}</details>` : "";
+  const dateKey = d => [d.getFullYear(),d.getMonth()+1,d.getDate()].join("-");
+  const done = r => Boolean(state.done[r.id]);
+  const complete = () => rows.filter(done).sort((a,b)=>state.done[b.id]-state.done[a.id]);
+  const levelOptions = value => levels.map(l=>`<option ${value===l?"selected":""}>${l}</option>`).join("");
+  const shuffle = a => {
+    const list = [...a];
+    for (let i=list.length-1;i>0;i--) {
+      const j=Math.floor(Math.random()*(i+1));
+      [list[i],list[j]]=[list[j],list[i]];
+    }
+    return list;
+  };
+  // Keep the original course navigation, with browser-only alternatives.
+  groups[0][1].splice(2,0,["course","In-depth lessons","book-open"]);
+  groups[3][1] = groups[3][1].filter(([key])=>key!=="tutor");
+  const names = Object.fromEntries(groups.flatMap(g=>g[1]));
+  $("nav").innerHTML = groups.map(([name,items])=>`<h2>${name}</h2>`+
+    items.map(([k,n,i])=>link(k,icon(i)+n)).join("")).join("");
+  function header(){
+    $("#xp").textContent = `${complete().length*10} XP`;
+    $("#student").textContent = state.name || "Learner";
+  }
+  function cards(){
+    return `<div class="cards">${skills.map(([key,name,i])=>{
+      const set=lessons.filter(r=>r.skill===key), n=set.filter(done).length;
+      const percent=Math.round(n*100/set.length);
+      return link(key,`<div class="tile">${icon(i)}</div>${icon("chevron-right")}<h3>${name}</h3>
+        <div class="between"><small>${n} / ${set.length} lessons</small><b>${percent}%</b></div>
+        <progress aria-label="${name}" value="${percent}" max="100"></progress>`,`panel card ${key}`);
+    }).join("")}</div>`;
+  }
+  function history(limit){
+    const attempts = Object.entries(state.scores).sort((a,b)=>b[1].at-a[1].at).slice(0,limit);
+    return `<section class="panel block progressList"><h3>Recent activity</h3>`+
+      (attempts.map(([id,s])=>{
+        const r=rows.find(r=>r.id===id);
+        return r?`<div class="entry">${link("study/"+id,esc(r.title))}<small>${s.mark} ${done(r)?"✓":""}</small></div>`:"";
+      }).join("") || `<p class="intro">Your results will appear here.</p>${link("course","Explore workshops →")}`)+"</section>";
+  }
+  function dashboard(){
+    const path=lessons.filter(r=>r.level===state.level && r.kind==="Pathway");
+    const next=path.find(r=>!done(r)) || lessons.find(r=>r.level===state.level&&!done(r)) || path[0];
+    const dated=complete().map(r=>dateKey(new Date(state.done[r.id])));
+    const today=dated.filter(d=>d===dateKey(new Date())).length*10;
+    const week=Array.from({length:7},(_,i)=>{
+      const d=new Date();d.setDate(d.getDate()-(d.getDay()+6)%7+i);
+      const active=dated.includes(dateKey(d));
+      return `<div class="${dateKey(d)===dateKey(new Date())?"today":""}">${"MTWTFSS"[i]}<span class="${active?"active":""}">${active?"✓":""}</span></div>`;
+    }).join("");
+    main.innerHTML=`<div class="between welcome"><div><h1>Welcome${dated.length?" back":""}, ${esc(state.name||"learner")}! 👋</h1>
+      <p class="intro">${today>=state.goal?"Daily goal reached!":"Ready to practice your English today?"}</p></div>
+      ${link("settings",icon("graduation-cap")+state.level+icon("chevron-down"),"level")}</div>
+      <div class="focus-grid"><section class="hero"><div class="badge">${icon("book-open")} Up next · ${next.level} ${names[next.skill]}</div>
+      <h2>${esc(next.title)}</h2><p>${esc(next.topic)}</p>
+      <div class="meter"><progress value="${path.filter(done).length}" max="${path.length}"></progress>${path.filter(done).length} / ${path.length} path lessons</div>
+      ${link("study/"+next.id,(dated.length?"Continue learning":"Start learning")+icon("arrow-right"),"primary")}</section>
+      <section class="panel goal"><div class="between"><h3>Daily goal</h3>${link("settings",icon("pen-line")+'<span hidden>Edit goal</span>')}</div>
+      <div class="ring" style="--filled:${Math.min(100,today/state.goal*100)}%"><div><b>${today} / ${state.goal}</b><small>XP today</small></div></div>
+      <div class="week">${week}</div></section></div>
+      <div class="section-heading"><h2>Skill progress</h2>${link("path","Learning path →")}</div>${cards()}
+      <div class="section-heading"><h2>Learning overview</h2>${link("progress",`${lessons.filter(done).length} / ${lessons.length} lessons →`)}</div>
+      <div class="focus-grid">${history(4)}<section class="panel block"><h3>In-depth lessons</h3><p class="intro">Study at your own pace with guided practice and mastery checks.</p>${link("course","Explore all "+rows.filter(r=>r.kind==="Workshop").length+" workshops →")}</section></div>`;
+  }
+  function filterBox(list,render,initial=""){
+    main.insertAdjacentHTML("beforeend",`<div class="finder"><input type="search" aria-label="Search" placeholder="Search by topic or keyword">
+      <select aria-label="CEFR level"><option value="">All levels</option>${levelOptions(initial)}</select></div>
+      <small id="count" role="status"></small><div id="results"></div>`);
+    const search=$(".finder input"),level=$(".finder select");
+    function update(){
+      const q=search.value.trim().toLowerCase();
+      const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
+        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill].join(" ").toLowerCase().includes(q));
+      $("#count").textContent=filtered.length+" results";
+      $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
+    }
+    level.onchange=search.oninput=update;
+    update();
+  }
+  function catalog(page){
+    const kinds={course:"Workshop",path:"Pathway",exams:"Exam",ielts:"IELTS"};
+    const descriptions={course:"Study a topic, practise, then score 8 out of 10 to master it.",path:"Follow the original learning path from A1 to C2.",exams:"Self-marked practice · Results are for study only.",ielts:"Academic and General Training reading practice · No official band scores.",quests:"Complete an unfinished activity at your level for 10 XP.",practice:"Choose a skill activity or revisit a lesson.",library:"Browse lessons, guides and practice across all levels."};
+    let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
+    if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
+    main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>
+      <div class="filters">${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
+    filterBox(list,items=>`<div class="guide-grid">${items.map(r=>link("study/"+r.id,
+      `<small>${r.level} · ${esc(r.kind)} · ${esc(r.skill)}</small><h3>${esc(r.title)}</h3><p>${esc(r.objective||r.topic||r.details?.focus?.slice(0,90))}</p>
+      <strong>${done(r)?"✓ Review":state.scores[r.id]?"Try again":"Open"} →</strong>`,`panel guide-card ${r.skill}`)).join("")}</div>`,page==="quests"?state.level:"");
+  }
+  function dictionary(){
+    main.innerHTML=`<h1>Vocabulary</h1><p class="intro">Open a word to reveal its definition and examples.</p><div class="filters">${link("wordlessons","Vocabulary lessons →")}${link("cards","Study flashcards →")}</div>`;
+    filterBox(words,items=>`<div class="list">${items.map(w=>`<details class="panel reference word"><summary>${esc(w.term)}<small>${w.level_id} · ${esc(w.part_of_speech)}</small></summary>${definition(w)}</details>`).join("")}</div>`);
+  }
+  function definition(w){
+    return text(`${w.ipa} · ${w.pronunciation}`)+`<button class="textlink" data-say="${esc(w.term)}">Listen ${icon("headphones")}</button>`+
+      text(w.definition)+[w.example,w.second_example,w.usage,w.collocations,w.related_forms,w.mistake].map(text).join("")+
+      (w.synonyms?text("Similar: "+w.synonyms):"")+(w.antonyms?text("Contrast: "+w.antonyms):"");
+  }
+  function flashcards(){
+    const deck=shuffle(words); let i=0;
+    function show(){
+      const w=deck[i];
+      main.innerHTML=`<article class="panel article">${link("vocabulary","← Word bank")}<small>${w.level_id} · ${i+1} / ${deck.length}</small>
+      <h1>${esc(w.term)}</h1><details><summary>Reveal meaning</summary>${definition(w)}</details>
+      <button class="primary">Next card →</button></article>`;
+      $(".article button.primary").onclick=()=>{i=(i+1)%deck.length;show();};
+    }
+    show();
+  }
+  function mark(row,score,passed){
+    state.scores[row.id]={mark:score,at:Date.now()};
+    const fresh=passed&&!done(row);
+    if(fresh)state.done[row.id]=Date.now();
+    save();
+    return fresh?" · Completed! +10 XP":passed?" · Completed":"";
+  }
+  function quiz(row,ids,practice){
+    const form=document.createElement("form");
+    const qs=ids.map(id=>questions[id]);
+    form.innerHTML=`<h2>${practice?"Guided practice":row.kind==="Workshop"?"Mastery checkpoint":"Check your answers"}</h2>`+
+      (practice?"":text(`Score ${Math.ceil(qs.length*.8)} out of ${qs.length} to complete this activity.`))+
+      qs.map((q,i)=>`<div>${q.passage&&q.passage!==row.example&&q.passage!==qs[i-1]?.passage?text(q.passage):""}
+        <fieldset><legend>${i+1}. ${esc(q.prompt==="___"?"Choose the correctly written sentence.":q.prompt)}</legend>`+
+        (q.choices.length?shuffle(q.choices).map(c=>`<label><input required type="radio" name="q${i}" value="${esc(c)}">${esc(c)}</label>`).join(""):
+          `<input name="q${i}" required pattern=".*\\S.*" aria-label="Answer ${i+1}" autocomplete="off">`)+
+        `</fieldset></div>`).join("")+`<button class="primary">Check answers</button>`;
+    form.onsubmit=e=>{
+      e.preventDefault();
+      const data=new FormData(form);
+      const normalize=t=>t.trim().toLowerCase().replace(/[’]/g,"'").replace(/\s+/g," ");
+      let score=0;
+      form.querySelectorAll("fieldset").forEach((field,i)=>{
+        const q=qs[i], answer=data.get("q"+i);
+        const ok=q.choices.length?q.keys.includes(answer):q.keys.some(k=>normalize(k)===normalize(answer));
+        score+=Number(ok);
+        field.disabled=true;
+        field.insertAdjacentHTML("beforeend",`<div class="feedback"><b>${ok?"✓ Correct":"Answer: "+esc(q.keys[0])}</b><br>${esc(q.why)}</div>`);
+      });
+      const result=`${score} / ${qs.length}`;
+      const award=practice?"":mark(row,result,score*5>=qs.length*4);
+      form.querySelector("button").remove();
+      form.insertAdjacentHTML("afterbegin",`<section class="notice" role="status">${result} correct${award}<button type="button" class="textlink">Try again</button></section>`);
+      form.querySelector("button").onclick=()=>{form.remove();quiz(row,ids,practice);};
+      form.querySelector(".notice").scrollIntoView();
+    };
+    $("article").insertBefore(form,$("#next"));
+  }
+  function productive(row){
+    const d=row.details;
+    $("article").insertAdjacentHTML("beforeend",(row.kind==="Writing"?
+      text(d.lesson)+note("Your task",d.prompt)+text(d.target?`Word target: ${d.target}`:"")+text(d.vocabulary)+text(d.grammar)+fold("Writing frame",d.template)+
+      `<label for="draft">Your draft</label><textarea id="draft" rows="9" placeholder="Write here…"></textarea><small id="wordCount"></small>`+
+      fold("Sample response",d.sample)+fold("Review your draft",[d.analysis,d.revision,...d.rubric].filter(Boolean).join("\n\n")):
+      text(d.focus)+text(d.practice)+d.examples.map(([line,tip])=>`<button class="textlink" data-say="${esc(line)}">${icon("headphones")}${esc(line)}</button>${text(tip)}`).join("")+
+      d.prompts.map(p=>note("Speak aloud",p.question)+fold("Compare your answer",p.model+"\n"+p.tip)).join(""))+
+      `<button id="reviewed" class="primary">Mark self-review complete</button>`);
+    if($("#draft")){
+      const draft=$("#draft");
+      draft.value=state.drafts[row.id]||"";
+      const count=()=>$("#wordCount").textContent=`${draft.value.match(/\S+/g)?.length||0} words · Browser draft`;
+      draft.oninput=()=>{state.drafts[row.id]=draft.value;save();count();};
+      count();
+    }
+    $("#reviewed").onclick=e=>{
+      e.target.textContent="Self-reviewed"+mark(row,"Self-review",true);
+      e.target.disabled=true;
+    };
+  }
+  function study(row,testing){
+    const back={Pathway:"path",Workshop:"course",Exam:"exams",IELTS:"ielts"}[row.kind]||row.skill;
+    const practice=row.practice?.length&&!testing;
+    main.innerHTML=`<article class="panel article guide-body">${link(back,"← "+names[back])}
+      <small>${row.level} · ${esc(row.topic||row.kind)}</small><h1>${esc(row.title)}</h1></article>`;
+    if(row.details)return productive(row);
+    const audio=row.audio?`<audio controls preload="metadata" src="${esc(row.audio)}"></audio>
+      <label>Playback speed <select id="speed"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>`:"";
+    $("article").insertAdjacentHTML("beforeend",testing&&row.practice?.length?
+      link("study/"+row.id,"Review the lesson")+text(row.reference):
+      text(row.objective)+text(row.concept)+note("How it works",row.rule)+audio+
+      (audio?fold("Transcript",row.example):row.example?`<blockquote>${esc(row.example)}</blockquote>`:"")+
+      (row.skill==="listening"&&!audio&&row.example?`<button class="textlink" data-say="${esc(row.example)}">Listen to example</button>`:"")+
+      text(row.gloss)+note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+fold("Worked solution",row.solution)+note("Remember",row.summary));
+    if(audio)$("#speed").onchange=e=>{$("audio").playbackRate=Number(e.target.value);};
+    quiz(row,practice?row.practice:row.test,practice);
+    const list=rows.filter(r=>r.kind===row.kind&&r.level===row.level),next=list[list.indexOf(row)+1];
+    $("article").insertAdjacentHTML("beforeend",`<div class="actions" id="next">${practice?link("study/"+row.id+"/test","Take assessment →","primary"):next?link("study/"+next.id,"Next: "+esc(next.title)+" →"):link(back,"Back to "+names[back])}</div>`);
+  }
+  function settings(){
+    main.innerHTML=`<form class="panel article account"><h1>Settings</h1>${text("Your name, scores and drafts are stored in this browser. Clearing site data removes them.")}
+      <label>Display name<input maxlength="30" value="${esc(state.name)}"></label>
+      <label>Learning level <select>${levelOptions(state.level)}</select></label>
+      <label>Daily XP goal<input type="number" min="10" max="1000" step="10" value="${state.goal}" required></label>
+      <button class="primary">Save changes</button></form>`;
+    $("form").onsubmit=e=>{
+      e.preventDefault();
+      state.name=$("main input").value.trim();
+      state.level=$("main select").value;
+      state.goal=Number($("input[type=number]").value);
+      save();location.hash="dashboard";
+    };
+  }
+  names.wordlessons="Vocabulary lessons";
+  names.cards="Flashcards";
+  function render(){
+    navigation(false);profile.open=false;
+    window.speechSynthesis?.cancel();
+    const [page,id,section]=location.hash.slice(1).split("/");
+    const row=page==="study"&&rows.find(r=>r.id===id);
+    const active=row?({Pathway:"path",Workshop:"course",Exam:"exams",IELTS:"ielts"}[row.kind]||row.skill):Object.hasOwn(names,page)?page:"dashboard";
+    $("header b").textContent=names[active];
+    document.title=(row?.title||names[active])+" · English Mastery";
+    document.querySelectorAll("nav a").forEach(a=>{
+      if(a.hash==="#"+active)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+    });
+    header();
+    if(row)study(row,section==="test");
+    else if(active==="dashboard")dashboard();
+    else if(active==="settings")settings();
+    else if(active==="progress")main.innerHTML=`<h1>Progress</h1><p class="intro">${lessons.filter(done).length} of ${lessons.length} lessons mastered · ${complete().length} activities completed</p>${cards()}<br>${history(rows.length)}`;
+    else if(active==="vocabulary"||active==="words")dictionary();
+    else if(active==="cards")flashcards();
+    else catalog(active);
+    window.scrollTo(0,0);
+    main.focus({preventScroll:true});
+  }
+  main.addEventListener("click",e=>{
+    const button=e.target.closest("[data-say]");
+    if(!button)return;
+    if(!window.speechSynthesis){button.textContent="Speech unavailable on this device";return;}
+    speechSynthesis.cancel();
+    const voice=new SpeechSynthesisUtterance(button.dataset.say);
+    voice.lang="en-GB";
+    speechSynthesis.speak(voice);
+  });
+  $("nav").addEventListener("click",()=>navigation(false));
+  window.addEventListener("hashchange",render);
+  render();
+})();

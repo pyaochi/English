@@ -1,0 +1,32 @@
+main:focus{outline:none}
+main,.guide-card,.article,header b{overflow-wrap:anywhere}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 28px}
+.article p,blockquote,.feedback{white-space:pre-line}
+.article .primary{color:white}
+.article .primary:hover{text-decoration:none}
+.article .actions,.actions{flex-wrap:wrap}
+.article .actions{margin:18px 0}
+.article details{border-top:1px solid var(--edge);padding-top:14px}
+.article summary:before{content:"+"}
+.article details[open]>summary:before{content:"−"}
+.article audio,textarea{width:100%}
+.article fieldset{min-width:0;border:0;padding:12px 0;margin:16px 0}
+.article legend{font-weight:700}
+.article fieldset label,.article input,.article textarea,.article select{border-radius:10px;border:1px solid var(--edge);background:var(--bg);padding:12px;color:inherit;font:inherit}
+.article fieldset label{cursor:pointer;margin:7px 0}
+.article fieldset label:has(:checked){border-color:var(--brand);background:var(--tint)}
+.article input:not([type=radio]){width:100%}
+.article input[type=radio]{margin-right:10px;accent-color:var(--brand)}
+.feedback{font-size:15px;padding:12px;background:var(--tint);border-radius:12px}
+.guide-grid{margin-top:18px}
+.guide-card strong,.textlink{display:block;color:var(--brand);margin-top:14px;font-size:14px;font-weight:750}
+.cards .card progress{max-width:100%}
+.week span.active{background:var(--brand);color:var(--paper)}
+.progressList .entry{padding:12px 0;border-bottom:1px solid var(--edge)}
+.progressList small{flex:none}
+.hero .primary{max-width:fit-content}
+.profile #student{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.word summary{justify-content:space-between}
+.word .textlink{display:inline-flex}
+.article .notice{margin:20px 0}
+@media(max-width:600px){.welcome{align-items:flex-start}.level{padding:8px}.level .icon{display:none}.article{padding:18px}.hero .primary{max-width:58%}.article fieldset label{font-size:15px}.profile{padding-left:6px}header b{font-size:15px}.guide-grid{grid-template-columns:1fr}}

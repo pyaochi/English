@@ -1,5 +1,20 @@
 # English Mastery — CEFR learning path
 
+**[Open the website on GitHub Pages](https://pyaochi.github.io/English/)**
+
+The browser edition uses `index.html`, relative assets and hash navigation.
+It includes the learning path, workshops, practice exams, reading, writing,
+speaking prompts, listening recordings, IELTS reading workshops and word bank.
+Scores, XP, settings and drafts stay in this browser's local storage. Clearing
+site data removes them. Avoid entering sensitive information on shared devices.
+Answers are visible in the public bundle, so tests are for self-study only.
+Accounts, synced progress, AI feedback and full timed IELTS mocks use Django.
+
+To refresh the Pages curriculum after importing content, run
+`python manage.py export_pages` against a clean curriculum database. Review
+and commit `static/pages-data.js` alongside the content and any new recordings.
+Publish `main` from the repository root. Never publish the SQLite file or keys.
+
 [Installation](#local-setup-windows-powershell) · [Configuration](#environment-variables) · [QA and integration report](QA.md)
 
 The foundation runs as one server-rendered Django 5.2 LTS application. It includes

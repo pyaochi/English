@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>English Mastery · Learn English from A1 to C2</title>
+  <link rel="icon" href="static/logo.svg">
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/dashboard.css">
+  <link rel="stylesheet" href="static/grammar.css">
+  <link rel="stylesheet" href="static/pages.css">
+  <script defer src="static/app.js"></script>
+  <script defer src="static/pages-data.js"></script>
+  <script defer src="static/pages.js"></script>
+</head>
+<body>
+<aside id="sidebar">
+  <a class="brand" href="#dashboard"><img src="static/logo.svg" width="38" alt="">English<span>Mastery</span></a>
+  <nav aria-label="Main"></nav>
+</aside>
+<button class="shade" aria-label="Close navigation"></button>
+<header>
+  <button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation"><svg class="icon"><use href="static/icons.svg#menu"/></svg></button>
+  <b>Dashboard</b>
+  <a class="counter" href="#progress" title="Experience points"><svg width="23" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffbe10" stroke="#efa20a" stroke-linejoin="round" d="M14 1 3 14h8l-1 9 11-14h-8Z"/></svg><strong id="xp">0 XP</strong></a>
+  <button class="theme" aria-label="Toggle color theme"><svg class="icon"><use href="static/icons.svg#moon"/></svg><svg class="icon"><use href="static/icons.svg#sun"/></svg></button>
+  <details class="profile"><summary aria-label="Profile"><span class="avatar"><svg class="icon"><use href="static/icons.svg#user"/></svg></span><span id="student">Learner</span></summary>
+    <div class="dropdown panel"><a href="#settings">Settings</a><a href="#progress">My progress</a></div>
+  </details>
+</header>
+<main tabindex="-1"><h1>English Mastery</h1><p class="intro">Opening your lessons…</p><noscript>Enable JavaScript to use the interactive courses.</noscript></main>
+<footer>GitHub Pages edition · <span id="storage">Progress and drafts stay in this browser. No account required.</span></footer>
+</body>
+</html>
