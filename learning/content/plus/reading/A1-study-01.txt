@@ -1,0 +1,109 @@
+local-001|Meetings and invitations|Sketching boats|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Hi Jo! Let’s draw the boats on Saturday. Meet me at the old bridge at nine. I have pencils for us. Please bring some paper. We can have lunch by the river.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Sketching boats — Where should you meet?|At the old bridge~At the boat shop|Meet me at the old bridge at nine.|The words after the meeting invitation identify the place.
+Sketching boats — When should you be there?|At nine~At noon|Meet me at the old bridge at nine.|This time belongs to the meeting. Check it against any other time in the message.
+Sketching boats — What should you bring?|Some paper~A camera|Please bring some paper.|The requested item is what the reader needs to take along.
+Sketching boats — What does the writer already have?|Pencils~Boat tickets|I have pencils|Jo needs something to draw on, not something to draw with.
+
+local-002|Meetings and invitations|First football practice|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Welcome to the team! We usually play in the park. This week we meet in the school yard after lunch. Wear your blue shirt and bring a bottle of water. We have six balls.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+First football practice — Where should you meet?|In the school yard~In the park|This week we meet in the school yard after lunch.|The words after the meeting invitation identify the place.
+First football practice — When should you be there?|After lunch~Before school|This week we meet in the school yard after lunch.|This time belongs to the meeting. Check it against any other time in the message.
+First football practice — What should you bring?|A bottle of water~A football|Wear your blue shirt and bring a bottle of water.|The requested item is what the reader needs to take along.
+First football practice — Why is a ball unnecessary?|The team has several.~The team is going swimming.|We have six balls|The team can supply the equipment for practice.
+
+local-003|Meetings and invitations|Songs for Grandma|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Can you sing with us on Sunday? We want to surprise Grandma. Come to our kitchen at five. Grandma arrives at seven. Bring your guitar. Keep it a secret!
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Songs for Grandma — Where should you meet?|To our kitchen~To the music room|Come to our kitchen at five.|The words after the meeting invitation identify the place.
+Songs for Grandma — When should you be there?|At five~At seven|Come to our kitchen at five.|This time belongs to the meeting. Check it against any other time in the message.
+Songs for Grandma — What should you bring?|Your guitar~A radio|Bring your guitar.|The requested item is what the reader needs to take along.
+Songs for Grandma — Why keep the singing secret?|It is a surprise.~The kitchen is closed.|surprise Grandma|Grandma should not know the plan before she arrives.
+
+local-004|Meetings and invitations|The kite club|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+The wind is good today. Let’s meet on the hill at two. My dad has two kites. Please bring a hat. There are no trees on the hill. We go home at four.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+The kite club — Where should you meet?|On the hill~By the bus stop|Let’s meet on the hill at two.|The words after the meeting invitation identify the place.
+The kite club — When should you be there?|At two~At four|Let’s meet on the hill at two.|This time belongs to the meeting. Check it against any other time in the message.
+The kite club — What should you bring?|A hat~A kite|Please bring a hat.|The requested item is what the reader needs to take along.
+The kite club — Why is a hat useful?|There is little shade.~The hill is indoors.|There are no trees|Without trees, the group has little protection from the sun.
+
+local-005|Meetings and invitations|Our class photo|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Our class photo is on Tuesday. Please meet outside the library at ten past eight. The camera is ready. Bring your school jacket for the photo. Class starts at eight thirty.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Our class photo — Where should you meet?|Outside the library~Inside the hall|Please meet outside the library at ten past eight.|The words after the meeting invitation identify the place.
+Our class photo — When should you be there?|At ten past eight~At eight thirty|Please meet outside the library at ten past eight.|This time belongs to the meeting. Check it against any other time in the message.
+Our class photo — What should you bring?|Your school jacket~Your sports shoes|Bring your school jacket for the photo.|The requested item is what the reader needs to take along.
+Our class photo — What happens at eight thirty?|Lessons begin.~The class goes home.|Class starts at eight thirty|The photo meeting is earlier than the start of lessons.
+
+local-006|Meetings and invitations|Shells in the sand|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Ava, the sea is calm. Let’s look for shells before it gets hot. Meet me beside the yellow boat at sunrise. Bring a small bag for the shells. I have breakfast for two.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Shells in the sand — Where should you meet?|Beside the yellow boat~Beside the red boat|Meet me beside the yellow boat at sunrise.|The words after the meeting invitation identify the place.
+Shells in the sand — When should you be there?|At sunrise~At sunset|Meet me beside the yellow boat at sunrise.|This time belongs to the meeting. Check it against any other time in the message.
+Shells in the sand — What should you bring?|A small bag~A big towel|Bring a small bag for the shells.|The requested item is what the reader needs to take along.
+Shells in the sand — Who has food for the morning?|The writer~The boat driver|I have breakfast for two|The writer can feed both people.
+
+local-007|Meetings and invitations|Movie night upstairs|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Film club is back! The big room is cold. Meet us in the small room upstairs at six thirty. Bring a cushion to sit on. The film is free and starts at seven.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Movie night upstairs — Where should you meet?|In the small room upstairs~In the big room|Meet us in the small room upstairs at six thirty.|The words after the meeting invitation identify the place.
+Movie night upstairs — When should you be there?|At six thirty~At seven thirty|Meet us in the small room upstairs at six thirty.|This time belongs to the meeting. Check it against any other time in the message.
+Movie night upstairs — What should you bring?|A cushion~A ticket|Bring a cushion to sit on.|The requested item is what the reader needs to take along.
+Movie night upstairs — Why take a cushion?|For a comfortable seat~To keep the camera safe|to sit on|The words after cushion explain its use.
+
+local-008|Meetings and invitations|A picnic for two|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+I made sandwiches for tomorrow. Let’s eat under the apple tree at midday. Can you bring two cups? I have a bottle of juice. We can use the sandwich boxes as plates.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+A picnic for two — Where should you meet?|Under the apple tree~On the school steps|Let’s eat under the apple tree at midday.|The words after the meeting invitation identify the place.
+A picnic for two — When should you be there?|At midday~In the evening|Let’s eat under the apple tree at midday.|This time belongs to the meeting. Check it against any other time in the message.
+A picnic for two — What should you bring?|Two cups~Two plates|Can you bring two cups?|The requested item is what the reader needs to take along.
+A picnic for two — What will serve as plates?|The sandwich boxes~The cups|use the sandwich boxes as plates|The containers have a second use at lunch.
+
+local-009|Meetings and invitations|The blue train|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Our train leaves at eleven. I will wait for you by the ticket office at ten forty. Take your student card with you. I bought our tickets online. Show the card to get the student price.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+The blue train — Where should you meet?|By the ticket office~On the train|I will wait for you by the ticket office at ten forty.|The words after the meeting invitation identify the place.
+The blue train — When should you be there?|At ten forty~At eleven|I will wait for you by the ticket office at ten forty.|This time belongs to the meeting. Check it against any other time in the message.
+The blue train — What should you bring?|Your student card~Some coins|Take your student card with you.|The requested item is what the reader needs to take along.
+The blue train — How long is there between meeting and departure?|Twenty minutes~Forty minutes|at ten forty|From ten forty to eleven is twenty minutes.
+
+local-010|Meetings and invitations|Reading to children|Invitation
+Find a place, a time and something to bring.
+Read the invitation. Mark the words that tell you what happened or what to do.
+Our story day is Friday. Meet the children in the garden after breakfast. Please bring a picture book. Some children cannot read yet. They love looking at animals in stories.
+meet: come together at a place
+Use the details in the text. Read the last question carefully before choosing.
+Reading to children — Where should you meet?|In the garden~In the bookshop|Meet the children in the garden after breakfast.|The words after the meeting invitation identify the place.
+Reading to children — When should you be there?|After breakfast~After dinner|Meet the children in the garden after breakfast.|This time belongs to the meeting. Check it against any other time in the message.
+Reading to children — What should you bring?|A picture book~A toy car|Please bring a picture book.|The requested item is what the reader needs to take along.
+Reading to children — Why are pictures helpful?|Some children are learning to read.~The garden is dark.|Some children cannot read yet|Pictures let children follow a story without knowing every word.

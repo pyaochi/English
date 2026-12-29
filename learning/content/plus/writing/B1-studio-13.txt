@@ -1,0 +1,119 @@
+studio-121|321|The cold display|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+At eight the café display showed the wrong date. You changed it. Another screen may need attention. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+eight, morning, display, café, entrance, showed, menu
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+At eight this morning the display by the café entrance showed yesterday’s menu. I selected today’s date and checked the prices against the printed list. The entrance screen now shows the correct lunch choices. Please check the smaller screen upstairs before the lunch queue forms.
+The printed list supplies a way to check the correction.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+eight morning display café entrance showed menu selected date checked prices printed
+
+studio-122|322|The double booking|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Two clubs arrived at noon for room six. One moved to the library. The calendar needs a check. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+noon, chess, club, film, arrived, room, group
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+At noon the chess club and the film club both arrived for room six. The film group needed the projector, so the chess players agreed to meet in the library. Both sessions began by twelve fifteen. Please check next Friday’s bookings for the same clash.
+The projector explains why the film club stayed.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+noon chess club film arrived room group needed projector players agreed meet
+
+studio-123|323|Labels in the rain|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Rain damaged outdoor labels at the nursery. You moved the trays inside. Three labels are missing. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+rain, washed, several, plant, labels, afternoon, moved
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+Rain washed the ink off several plant labels this afternoon. I moved the trays into the glasshouse and matched most of them to the delivery photos. Three trays still have no names. Please leave them on the back bench until the grower can identify them.
+A precise count prevents the next shift from treating every tray as unidentified.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+rain washed several plant labels afternoon moved trays glasshouse matched most delivery
+
+studio-124|324|Late laundry|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+The towels arrived an hour late. You borrowed a supply from the gym. A return is due. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+clean, towels, arrived, instead, nine, borrowed, twelve
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+The clean towels arrived at ten instead of nine. I borrowed twelve from the gym so the first swimming class could start on time. Our own towels are now on the pool shelves. Please return twelve clean towels to the gym before its evening class.
+The repeated quantity connects the loan with the repayment.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+clean towels arrived instead nine borrowed twelve swimming class start pool shelves
+
+studio-125|325|A missing menu page|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Page two was absent from ten menus. You removed them at breakfast. Replacements need printing. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+during, breakfast, guest, noticed, menu, drinks, page
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+During breakfast a guest noticed that her menu had no drinks page. I checked the other copies and took ten incomplete menus off the tables. We had enough spare copies for breakfast. Please print ten copies of page two and put the menus back together before dinner.
+The report separates a temporary solution from the permanent repair.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+during breakfast guest noticed menu drinks page checked copies took incomplete menus
+
+studio-126|326|The wrong platform sign|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+A sign directed visitors to platform five instead of three. Staff covered it and gave directions. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+four, sign, inside, station, entrance, sent, visitors
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+At four the sign inside the station entrance sent visitors to platform five for the coastal train. I checked with the station manager and covered the sign. Two colleagues are directing passengers to platform three. Please ask the manager when the corrected sign will be ready.
+Checking with the manager gives a reason to trust the new directions.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+four sign inside station entrance sent visitors platform five coastal train checked
+
+studio-127|327|The returned umbrella|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+A visitor claimed a red umbrella using a name label. You returned it. The register is offline. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+visitor, came, reception, closing, described, umbrella, name
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+A visitor came to reception just before closing and described a red umbrella with her name inside the handle. The name matched her card, so I returned the umbrella. The register was offline. Please enter the collection tomorrow using the signed slip beside the computer.
+The signed slip gives the next shift a record to use.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+visitor came reception closing described umbrella name inside handle matched card returned
+
+studio-128|328|Missing subtitles|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+A film began without captions. You restarted it with captions. Check the next screening. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+afternoon, film, started, without, subtitles, viewer, told
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+The afternoon film started without subtitles. A viewer told me during the opening scene, so I stopped the film and selected the captioned version. We started again from the beginning and the viewer confirmed the text was visible. Please check the settings before tonight’s screening.
+Confirmation from a viewer establishes that the change worked.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+afternoon film started without subtitles viewer told during opening scene stopped selected
+
+studio-129|329|Tickets at the side door|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+The main ticket scanner stopped at six. You moved people to the side entrance. Staff need an update. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+main, scanner, stopped, reading, tickets, opened, side
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+At six the main scanner stopped reading tickets. I opened the side entrance and asked a colleague to guide the queue there. Everyone was inside by six twenty. The main scanner is still out of use. Please tell the morning team which entrance to open.
+The last two sentences distinguish a cleared queue from a working scanner.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+main scanner stopped reading tickets opened side entrance asked colleague guide queue
+
+studio-130|330|The silent bell|45
+Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+The desk bell failed during lunch. You put out a sign. A replacement is in storage. Write a short incident report for the next shift. Establish the sequence, record what you did and identify one follow-up.
+Time and observation\nResponse and outcome\nFollow-up
+during, lunch, visitors, waited, desk, hear, bell
+Use the past simple for finished actions. Use the present for the current state and an imperative for the handover.
+We have checked it yesterday. → We checked it yesterday. A finished past time calls for the simple past.
+During lunch two visitors waited at the desk because we could not hear the bell. I tested it twice and put up a sign asking visitors to knock on the office door. This worked for the next group. Please collect the spare bell from storage after lunch.
+The second group provides evidence that the temporary arrangement helped.
+The order of events is unambiguous.|The next shift knows what still needs attention.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+during lunch visitors waited desk hear bell tested twice sign asking knock

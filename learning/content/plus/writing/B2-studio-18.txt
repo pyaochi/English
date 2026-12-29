@@ -1,0 +1,119 @@
+studio-171|371|No seats at the talk|60
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+A lecture sold out after a booking error left twelve confirmed visitors without seats. Offer a repeat session. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+sorry, twelve, visitors, confirmed, tickets, travelled, lecture
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We are sorry that twelve visitors with confirmed tickets travelled to the lecture and could not get a seat. Our booking system counted one row twice, and we could not safely add chairs. We will repeat the talk on Thursday at six. Please contact the box office by Tuesday to reserve a free place or request a refund.
+The apology names the wasted journey before explaining the capacity limit.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+sorry twelve visitors confirmed tickets travelled lecture seat booking system counted twice
+
+studio-172|372|The closed courtyard|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Residents lost their usual shortcut during paving work. The detour is poorly marked. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+understand, courtyard, closure, made, walk, station, longer
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We understand that the courtyard closure has made the walk to the station longer, especially for people using wheels. The new paving needs two more days to set. By lunchtime today we will mark the level route through the east gate. Reception can provide a printed map while the signs are being installed.
+The immediate map covers the period before the signs appear.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+understand courtyard closure made walk station longer especially people using wheels paving
+
+studio-173|373|A missing translation|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+A school issued trip instructions in only one language. Families need time to respond. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+apologise, sending, trip, details, translations, ready, left
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We apologise for sending the trip details before the translations were ready. This left some families with less time to decide. Our translators are checking the travel arrangements and will send the remaining versions on Wednesday. We have extended the reply deadline to the following Monday. Families can request a telephone explanation from the school office today.
+Moving the deadline remedies the loss of decision time.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+apologise sending trip details translations ready left families less decide translators checking
+
+studio-174|374|The early mower|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Garden maintenance woke residents at six. Heat limits afternoon work. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+sorry, mower, woke, neighbours, saturday, crew, needs
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We are sorry that the mower woke neighbours at six on Saturday. The crew needs to finish heavy outdoor work before the afternoon heat, but we can change the order of the jobs. From tomorrow the team will water the beds first and leave mowing until nine. Please report any earlier machinery noise to the park office.
+Changing the sequence accommodates both the crew and residents.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+sorry mower woke neighbours saturday crew needs finish heavy outdoor work afternoon
+
+studio-175|375|The uneven queue|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Online orders received priority at a bakery while walk-in customers waited without information. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+kept, customers, waiting, without, explaining, several, people
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We kept customers waiting without explaining why several people went straight to the counter. Those customers had prepaid for timed collections, but our single queue made the arrangement unclear. Tomorrow we will open a marked collection point beside the door. The main counter will serve customers in arrival order and display the current waiting time.
+The distinction between collection and ordering explains the apparent unfairness.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+kept customers waiting without explaining several people went straight counter prepaid timed
+
+studio-176|376|The invisible fee|60
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+A gallery advertised free entry but a special exhibition required payment. Visitors discovered this at the door. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+apologise, leaving, exhibition, charge, posters, entry, permanent
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We apologise for leaving the exhibition charge off our posters. Entry to the permanent collection is free, while the visiting exhibition has a separate ticket under our agreement with its owners. We will correct the posters this afternoon. Visitors who booked travel using the original advertisement can show it at reception this week for a complimentary exhibition ticket.
+The response defines exactly which part of the visit carries a charge.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+apologise leaving exhibition charge posters entry permanent collection free visiting separate ticket
+
+studio-177|377|The lost rehearsal hour|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+A room change cost a choir an hour of paid rehearsal. The original room has a leaking ceiling. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+choir, lost, hour, rehearsal, gave, room, number
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+Your choir lost an hour of rehearsal because we gave you the new room number too late. We apologise for the delay. The original studio must stay closed while the ceiling is repaired. We have credited an hour to your account. Please call reception before Friday to add it to a rehearsal in the downstairs studio.
+The remedy matches the amount of time lost.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+choir lost hour rehearsal gave room number late apologise delay original studio
+
+studio-178|378|Cancelled market bus|60
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+A vehicle fault cancelled the only market bus. The replacement cannot use a narrow road. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+sorry, cancellation, left, passengers, without, ride, market
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We are sorry that this morning’s cancellation left passengers without a ride to the market. The replacement bus is too wide for Mill Lane. It will leave the school gate at ten and return from the market at one. Anyone unable to reach the gate can call the transport desk by nine thirty to arrange a smaller vehicle.
+The alternative covers passengers excluded by the temporary stop.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+sorry cancellation left passengers without ride market replacement wide mill lane leave
+
+studio-179|379|The silent tour guide|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Headsets failed on a museum tour. Replacement sets arrive next week. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+apologise, everyone, missed, explanations, headsets, failed, sunday
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We apologise to everyone who missed the guide’s explanations when the headsets failed on Sunday. Replacement sets will arrive next week. Until then, we will run smaller tours where visitors can hear the guide directly. Show your Sunday ticket at the information desk for a free return tour or email the desk for an illustrated transcript.
+The transcript provides an alternative for visitors who cannot return.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+apologise everyone missed explanations headsets failed sunday replacement sets arrive week smaller
+
+studio-180|380|No place to refill|55
+Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+The sports hall closed its drinking fountain during repairs and offered only bottled water for sale. Write a public response to a complaint. Acknowledge the specific inconvenience, explain the constraint and offer a practical remedy with a clear time or contact point.
+Impact\nConstraint\nAction and access
+sorry, players, water, during, tournament, drinking, fountain
+Use we for actions the organisation owns. Choose will for a commitment and can for an available option.
+We would definitely fix it tomorrow. → We will fix it tomorrow. Use will for a firm commitment you control.
+We are sorry that players had to buy water during yesterday’s tournament. The drinking fountain must remain closed until the replacement part arrives on Friday. Starting this morning, staff will provide free refills at the café counter whenever the hall is open. Bring your tournament receipt to reception this week for a refund on bottled water.
+The time markers distinguish reimbursement for yesterday from access today.
+The explanation accepts responsibility without blaming the reader.|Someone affected can act on the remedy immediately.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+sorry players water during tournament drinking fountain remain closed replacement part arrives

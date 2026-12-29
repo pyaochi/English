@@ -1,0 +1,47 @@
+studio-271|471|The borrowed house|75
+Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+A memoir repeatedly calls a rented cottage either “our house” or “the house we lived in”. Choose for an edition concerned with childhood belonging. Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+Difference in implication\nAudience and selection\nResidual loss
+house, lived, leaves, ownership, scrupulously, open, sounds
+Use parallel grammatical structures when comparing alternatives. Name the speaker or reader whose perspective justifies the choice.
+The first is warmer than using the second. → The first version is warmer than the second. Compare two versions in parallel.
+“The house we lived in” leaves ownership scrupulously open, but it also sounds like an adult anticipating a question about the lease. “Our house” allows the child to claim the building as casually as a place at the table. I would retain the possessive in this edition and let the later rent dispute disclose its limits. Readers may initially assume legal ownership, a risk worth acknowledging precisely because the child has yet to discover the distinction.
+The later dispute supplies context that makes a temporary misunderstanding productive.
+The note distinguishes implication from literal information.|The decision is tied to the intended audience and concedes a real loss.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+house lived leaves ownership scrupulously open sounds adult anticipating question lease allows
+
+studio-272|472|The station farewell|75
+Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+A subtitle can read “Take care” or “Be careful”. A traveller is leaving after a quarrel; the danger is never specified. Choose for a drama audience. Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+Difference in implication\nAudience and selection\nResidual loss
+careful, directs, attention, towards, possible, danger, leave
+Use parallel grammatical structures when comparing alternatives. Name the speaker or reader whose perspective justifies the choice.
+The first is warmer than using the second. → The first version is warmer than the second. Compare two versions in parallel.
+“Be careful” directs attention towards a possible danger and may leave viewers waiting for an incident the drama never supplies. “Take care” can pass as a routine goodbye or as the first concession after the quarrel. I would choose it for the subtitle, allowing the actor’s pause to determine how much tenderness survives. What disappears is the faint possibility of a warning, particularly for viewers who must rely on the written line alone.
+The decision considers both the actor’s contribution and the limits of access to it.
+The note distinguishes implication from literal information.|The decision is tied to the intended audience and concedes a real loss.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+careful directs attention towards possible danger leave viewers waiting incident drama never
+
+studio-273|473|The reluctant witness|75
+Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+A court interpreter’s memoir offers “I cannot remember” or “I do not recall”. The audience should hear a shift from ordinary speech to an official register. Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+Difference in implication\nAudience and selection\nResidual loss
+cannot, remember, presents, memory, faculty, failed, speaker
+Use parallel grammatical structures when comparing alternatives. Name the speaker or reader whose perspective justifies the choice.
+The first is warmer than using the second. → The first version is warmer than the second. Compare two versions in parallel.
+“I cannot remember” presents memory as a faculty that has failed the speaker. “I do not recall” makes a narrower declaration and carries the familiar cadence of formal testimony. I would use the latter when the witness first turns towards the bench, retaining the plainer phrase in the corridor scene. The change makes the institution audible, at the cost of inviting some readers to suspect calculation where the witness may simply be following an example.
+The note identifies a risk of attributing motive to a shift in register.
+The note distinguishes implication from literal information.|The decision is tied to the intended audience and concedes a real loss.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+cannot remember presents memory faculty failed speaker recall makes narrower declaration carries
+
+studio-274|474|The last bus sign|75
+Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+A bilingual display can say “No further service” or “Last bus has left”. Choose for tired travellers at a rural stop where service resumes tomorrow. Write an editorial note on the translation choice. Explain the effect of both alternatives, choose one for the specified audience and identify a loss your choice cannot avoid.
+Difference in implication\nAudience and selection\nResidual loss
+further, service, compact, visitor, arriving, dark, might
+Use parallel grammatical structures when comparing alternatives. Name the speaker or reader whose perspective justifies the choice.
+The first is warmer than using the second. → The first version is warmer than the second. Compare two versions in parallel.
+“No further service” is compact, yet a visitor arriving after dark might reasonably wonder whether the route has closed permanently. “Last bus has left” anchors the message in a departure and makes the immediate decision clearer: waiting tonight will achieve nothing. I would use the second version beside tomorrow’s timetable. It sacrifices the first version’s ability to cover cancellations as well as departures, so staff will need a separate message when the final bus never ran.
+The distinction between a departed service and a cancelled one defines where the chosen wording ceases to be accurate.
+The note distinguishes implication from literal information.|The decision is tied to the intended audience and concedes a real loss.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+further service compact visitor arriving dark might reasonably wonder whether route closed

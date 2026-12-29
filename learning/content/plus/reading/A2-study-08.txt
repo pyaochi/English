@@ -1,0 +1,109 @@
+local-071|Buying and comparing|Walking shoes|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+The shop has two pairs in my size. The grey shoes cost ten pounds less. I walk across wet fields every morning, so I care most about keeping my feet dry. Only the green pair keeps water out. I will buy the green shoes even though I must wait until payday.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Walking shoes — Which choice costs less?|The grey shoes~The green shoes|The grey shoes cost ten pounds less.|This choice has the lower price in the comparison.
+Walking shoes — Which feature matters most to the writer?|Keeping my feet dry~Matching my coat|I walk across wet fields every morning, so I care most about keeping my feet dry.|This need explains which features influence the decision.
+Walking shoes — Which choice does the writer finally make?|The green shoes~The grey shoes|I will buy the green shoes even though I must wait until payday.|This is the decision the writer makes after comparing the options.
+Walking shoes — Why wait for payday?|The chosen shoes cost more.~The field is closed.|even though I must wait until payday|The waterproof pair costs more than the grey pair.
+
+local-072|Buying and comparing|Two bus passes|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+I travel to college three days a week. The weekly pass has a lower total price for this short visit. I leave town on Friday, so paying only for this week is my priority. I am getting the weekly pass. A longer stay would change my choice.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Two bus passes — Which choice costs less?|The weekly pass~The monthly pass|The weekly pass has a lower total price for this short visit.|This choice has the lower price in the comparison.
+Two bus passes — Which feature matters most to the writer?|Paying only for this week~Travelling all summer|I leave town on Friday, so paying only for this week is my priority.|This need explains which features influence the decision.
+Two bus passes — Which choice does the writer finally make?|The weekly pass~The monthly pass|I am getting the weekly pass.|This is the decision the writer makes after comparing the options.
+Two bus passes — Why might the choice change on a longer visit?|More weeks would need transport.~The college would close.|A longer stay would change my choice|The current comparison covers only a short visit.
+
+local-073|Buying and comparing|The camera bag|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+The cloth bag is cheaper and comes in six colours. I carry my camera through busy stations, so a strong zip matters most. The leather bag has a metal zip and a strap that goes across my body. I have chosen the leather bag. I can use my old strap as a spare.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+The camera bag — Which choice costs less?|The cloth bag~The leather bag|The cloth bag is cheaper and comes in six colours.|This choice has the lower price in the comparison.
+The camera bag — Which feature matters most to the writer?|A strong zip~A bright colour|I carry my camera through busy stations, so a strong zip matters most.|This need explains which features influence the decision.
+The camera bag — Which choice does the writer finally make?|The leather bag~The cloth bag|I have chosen the leather bag.|This is the decision the writer makes after comparing the options.
+The camera bag — What can be kept as a spare?|The old strap~The metal zip|use my old strap as a spare|The new bag already has a strap.
+
+local-074|Buying and comparing|Choosing a room|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+Two rooms are available in the same house. The street room costs less each month. I work at night and sleep during the day, so my main concern is quiet during the day. Buses stop outside every ten minutes. I will rent the garden room and spend less on eating out.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Choosing a room — Which choice costs less?|The street room~The garden room|The street room costs less each month.|This choice has the lower price in the comparison.
+Choosing a room — Which feature matters most to the writer?|Quiet during the day~A view of the shops|I work at night and sleep during the day, so my main concern is quiet during the day.|This need explains which features influence the decision.
+Choosing a room — Which choice does the writer finally make?|The garden room~The street room|I will rent the garden room and spend less on eating out.|This is the decision the writer makes after comparing the options.
+Choosing a room — How will the writer cover the extra rent?|Eat out less~Stop working nights|spend less on eating out|Reducing another expense helps pay for the quieter room.
+
+local-075|Buying and comparing|Swimming lessons|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+Group lessons cost much less per hour. I already know how to swim, but I give up easily when I practise alone. The most important thing for me is meeting other swimmers. I have signed up for group lessons. Two classmates live nearby, so we can go together.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Swimming lessons — Which choice costs less?|Group lessons~Private lessons|Group lessons cost much less per hour.|This choice has the lower price in the comparison.
+Swimming lessons — Which feature matters most to the writer?|Meeting other swimmers~Getting individual attention|The most important thing for me is meeting other swimmers.|This need explains which features influence the decision.
+Swimming lessons — Which choice does the writer finally make?|Group lessons~Private lessons|I have signed up for group lessons.|This is the decision the writer makes after comparing the options.
+Swimming lessons — What is an extra benefit of the class?|Travelling with classmates~Free private coaching|we can go together|The classmates live nearby and can share the journey.
+
+local-076|Buying and comparing|An oven for a small kitchen|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+I found two ovens on sale. The large oven is cheaper this weekend only. The space by our sink is narrow, so fitting the available space matters most. We measured twice. Only one will fit, so we ordered the small oven. It arrives on Monday.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+An oven for a small kitchen — Which choice costs less?|The large oven~The small oven|The large oven is cheaper this weekend only.|This choice has the lower price in the comparison.
+An oven for a small kitchen — Which feature matters most to the writer?|Fitting the available space~Baking six loaves at once|The space by our sink is narrow, so fitting the available space matters most.|This need explains which features influence the decision.
+An oven for a small kitchen — Which choice does the writer finally make?|The small oven~The large oven|Only one will fit, so we ordered the small oven.|This is the decision the writer makes after comparing the options.
+An oven for a small kitchen — What settled the choice?|The measurements~The sale date|We measured twice|Only the smaller oven fits the available space.
+
+local-077|Buying and comparing|Books for a long trip|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+I could buy a paper guide or a phone guide. The phone guide is half the price. My phone battery lasts only a few hours, though. I care most about reading without power. I chose the paper guide. I can mark our stops with a pencil.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Books for a long trip — Which choice costs less?|The phone guide~The paper guide|The phone guide is half the price.|This choice has the lower price in the comparison.
+Books for a long trip — Which feature matters most to the writer?|Reading without power~Having the newest photos|I care most about reading without power.|This need explains which features influence the decision.
+Books for a long trip — Which choice does the writer finally make?|The paper guide~The phone guide|I chose the paper guide.|This is the decision the writer makes after comparing the options.
+Books for a long trip — How will the writer mark stops?|With a pencil~By taking screenshots|mark our stops with a pencil|Paper can be marked without a battery.
+
+local-078|Buying and comparing|The concert seats|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+The back rows are cheaper. My sister plays the drums and wants to watch the drummer closely. For us a clear view is more important than the price. I bought two seats in the front rows. We will take ear protection because the speakers are nearby.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+The concert seats — Which choice costs less?|The back rows~The front rows|The back rows are cheaper.|This choice has the lower price in the comparison.
+The concert seats — Which feature matters most to the writer?|A clear view~A quick exit|For us a clear view is more important than the price.|This need explains which features influence the decision.
+The concert seats — Which choice does the writer finally make?|The front rows~The back rows|I bought two seats in the front rows.|This is the decision the writer makes after comparing the options.
+The concert seats — What precaution will the pair take?|Protect their ears~Leave before the drums begin|take ear protection|The seats are close to the speakers.
+
+local-079|Buying and comparing|Picking a language course|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+The video course costs less. I need to prepare for an interview, and live speaking practice is my first priority. The evening course has a partner activity every day. I chose the evening course, although I will need to take a later bus home.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Picking a language course — Which choice costs less?|The video course~The evening course|The video course costs less.|This choice has the lower price in the comparison.
+Picking a language course — Which feature matters most to the writer?|Live speaking practice~Working at any hour|I need to prepare for an interview, and live speaking practice is my first priority.|This need explains which features influence the decision.
+Picking a language course — Which choice does the writer finally make?|The evening course~The video course|I chose the evening course, although I will need to take a later bus home.|This is the decision the writer makes after comparing the options.
+Picking a language course — What is a disadvantage of the chosen course?|A later journey home~No partner activities|take a later bus home|The live practice affects the writer’s travel time.
+
+local-080|Buying and comparing|Keeping lunch cold|Comparison
+Compare options and use the writer’s priorities to explain a choice.
+Read the comparison. Mark the words that tell you what happened or what to do.
+The blue lunch box is cheaper and much lighter. I spend six hours outside, so keeping food cool is what matters most. The blue box kept my test drink cold until dinner. I am buying the blue lunch box. The steel one looks smart but gets warm quickly.
+priority: the thing that matters most when you choose
+Use the details in the text. Read the last question carefully before choosing.
+Keeping lunch cold — Which choice costs less?|The blue lunch box~The steel lunch box|The blue lunch box is cheaper and much lighter.|This choice has the lower price in the comparison.
+Keeping lunch cold — Which feature matters most to the writer?|Keeping food cool~Carrying a light bag|I spend six hours outside, so keeping food cool is what matters most.|This need explains which features influence the decision.
+Keeping lunch cold — Which choice does the writer finally make?|The blue lunch box~The steel lunch box|I am buying the blue lunch box.|This is the decision the writer makes after comparing the options.
+Keeping lunch cold — What evidence supports the decision?|A drink stayed cold until dinner.~The box looked smart.|kept my test drink cold until dinner|The test measured the property that mattered most.

@@ -1,0 +1,109 @@
+local-091|Requests and conditions|Borrowing a tent|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+I would like to borrow the club tent for a weekend trip. The club says I must pay a deposit before I take it. I get the money back if everything is clean. The latest return is Monday at noon. The club needs time to check the poles before the next trip.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+Borrowing a tent — What does the writer want to use?|The club tent~The club van|I would like to borrow the club tent for a weekend trip.|This is the item requested for temporary use.
+Borrowing a tent — What must happen first?|Pay a deposit~Show a train ticket|The club says I must pay a deposit before I take it.|This is a requirement before collection or use.
+Borrowing a tent — What is the final time or date for the return?|Monday at noon~Friday at noon|The latest return is Monday at noon.|The return deadline is the last permitted time, not the start of the loan.
+Borrowing a tent — How can the borrower get the deposit back?|Return the equipment clean~Keep the poles|if everything is clean|The refund depends on the condition of the equipment.
+
+local-092|Requests and conditions|The camera cupboard|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+I need a video camera for our class project. Mrs Lee agrees, provided I get my teacher’s signature before collecting it. The camera must be back by Thursday afternoon. Our film is due on Friday, so we will edit it on the school computer after returning the equipment.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+The camera cupboard — What does the writer want to use?|A video camera~A new computer|I need a video camera for our class project.|This is the item requested for temporary use.
+The camera cupboard — What must happen first?|Get my teacher’s signature~Finish the film|Mrs Lee agrees, provided I get my teacher’s signature before collecting it.|This is a requirement before collection or use.
+The camera cupboard — What is the final time or date for the return?|Thursday afternoon~Friday afternoon|The camera must be back by Thursday afternoon.|The return deadline is the last permitted time, not the start of the loan.
+The camera cupboard — Why can editing continue on Friday?|A school computer is available.~The camera can be kept another day.|edit it on the school computer|The recording device is unnecessary for editing the file.
+
+local-093|Requests and conditions|A bike for visitors|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+My cousin wants a city bike while she visits. At the desk she must show photo ID before taking the bike. Helmets are free. The last return time is eight tonight. The desk stays open until ten for questions, but staff lock the bike store earlier.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+A bike for visitors — What does the writer want to use?|A city bike~A bus pass|My cousin wants a city bike while she visits.|This is the item requested for temporary use.
+A bike for visitors — What must happen first?|Show photo ID~Pay for a helmet|At the desk she must show photo ID before taking the bike.|This is a requirement before collection or use.
+A bike for visitors — What is the final time or date for the return?|Eight tonight~Ten tonight|The last return time is eight tonight.|The return deadline is the last permitted time, not the start of the loan.
+A bike for visitors — Can a visitor return the bike at nine tonight?|No~Yes|staff lock the bike store earlier|The desk is open for questions after the bike store closes.
+
+local-094|Requests and conditions|Costumes for a dance|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+Our group hopes to borrow six green skirts for the dance. The theatre has agreed if we send a list of sizes before Friday. Everything must come back by the following Tuesday. We perform on Sunday and can wash the costumes on Monday. The theatre does not need the shoes.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+Costumes for a dance — What does the writer want to use?|Six green skirts~Six white shirts|Our group hopes to borrow six green skirts for the dance.|This is the item requested for temporary use.
+Costumes for a dance — What must happen first?|Send a list of sizes~Buy new shoes|The theatre has agreed if we send a list of sizes before Friday.|This is a requirement before collection or use.
+Costumes for a dance — What is the final time or date for the return?|The following Tuesday~The following Sunday|Everything must come back by the following Tuesday.|The return deadline is the last permitted time, not the start of the loan.
+Costumes for a dance — What can the group do on Monday?|Wash the costumes~Perform the dance|can wash the costumes on Monday|Monday falls between the performance and return day.
+
+local-095|Requests and conditions|The garden tools|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+We asked for two large spades to plant trees at school. The gardener says an adult must sign the loan book before we begin. Return the tools no later than three on planting day. They belong to another group that meets at four. Clean off the soil first.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+The garden tools — What does the writer want to use?|Two large spades~A bag of seeds|We asked for two large spades to plant trees at school.|This is the item requested for temporary use.
+The garden tools — What must happen first?|Sign the loan book~Dig every hole|The gardener says an adult must sign the loan book before we begin.|This is a requirement before collection or use.
+The garden tools — What is the final time or date for the return?|Three on planting day~The next morning|Return the tools no later than three on planting day.|The return deadline is the last permitted time, not the start of the loan.
+The garden tools — Why is the deadline strict?|Another group needs the tools.~The garden closes for winter.|another group that meets at four|The tools must be ready before the next session.
+
+local-096|Requests and conditions|An extra table|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+For the book sale I need a folding table. Our neighbour can lend one if we collect it ourselves. She has no car this week. It must be back by six on Saturday. She needs it for a family lunch the next day. We can use the school van.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+An extra table — What does the writer want to use?|A folding table~A desk lamp|For the book sale I need a folding table.|This is the item requested for temporary use.
+An extra table — What must happen first?|Collect it ourselves~Pay a weekly fee|Our neighbour can lend one if we collect it ourselves.|This is a requirement before collection or use.
+An extra table — What is the final time or date for the return?|Six on Saturday~Noon on Sunday|It must be back by six on Saturday.|The return deadline is the last permitted time, not the start of the loan.
+An extra table — Why does the owner need the table back?|For a family meal~For the book sale|a family lunch the next day|The sale is the borrower’s event, not the owner’s.
+
+local-097|Requests and conditions|The piano room key|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+I asked for the practice room key to rehearse before the festival. The office needs me to book a time online before I collect it. I must hand it back by five thirty. Practice starts at four thirty, so I should have nearly an hour if I leave time to walk back.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+The piano room key — What does the writer want to use?|The practice room key~A concert ticket|I asked for the practice room key to rehearse before the festival.|This is the item requested for temporary use.
+The piano room key — What must happen first?|Book a time online~Bring my own piano|The office needs me to book a time online before I collect it.|This is a requirement before collection or use.
+The piano room key — What is the final time or date for the return?|Five thirty~Four thirty|I must hand it back by five thirty.|The return deadline is the last permitted time, not the start of the loan.
+The piano room key — Why is practice time under an hour?|The return walk takes time.~The piano needs repair.|leave time to walk back|The key must reach the office before the deadline.
+
+local-098|Requests and conditions|A spare charger|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+My phone is almost empty. I want to use a library charger. First I have to leave my library card with the assistant. I can take the charger to my desk. It has to be back by seven this evening. The assistant will give me my card when I return it.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+A spare charger — What does the writer want to use?|A library charger~A library tablet|I want to use a library charger.|This is the item requested for temporary use.
+A spare charger — What must happen first?|Leave my library card~Leave my phone|First I have to leave my library card with the assistant.|This is a requirement before collection or use.
+A spare charger — What is the final time or date for the return?|Seven this evening~Nine tomorrow|It has to be back by seven this evening.|The return deadline is the last permitted time, not the start of the loan.
+A spare charger — How will the writer get the card back?|Return the charger~Buy a phone|give me my card when I return it|The card stays at the desk for the length of the loan.
+
+local-099|Requests and conditions|The science display|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+For our open day we want the model bridge from the science room. The teacher wants us to prepare a safe space before we move it. She needs it back by Monday morning, when her first class begins. We will carry it on a board because the legs are thin.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+The science display — What does the writer want to use?|The model bridge~The glass cabinet|For our open day we want the model bridge from the science room.|This is the item requested for temporary use.
+The science display — What must happen first?|Prepare a safe space~Paint the model|The teacher wants us to prepare a safe space before we move it.|This is a requirement before collection or use.
+The science display — What is the final time or date for the return?|Monday morning~Monday evening|She needs it back by Monday morning, when her first class begins.|The return deadline is the last permitted time, not the start of the loan.
+The science display — Why use a board to move the display?|To support thin legs~To change its colour|because the legs are thin|The board helps carry a delicate model safely.
+
+local-100|Requests and conditions|Sharing a sewing machine|Loan agreement
+Match a request to the condition and deadline that control it.
+Read the loan agreement. Mark the words that tell you what happened or what to do.
+I hope to borrow a sewing machine to repair my jacket. The shop asks all new users to watch a short lesson before their first loan. The machine must be back by the end of the month. I have three weeks, so I may also repair my curtains.
+deadline: the latest time allowed
+Use the details in the text. Read the last question carefully before choosing.
+Sharing a sewing machine — What does the writer want to use?|A sewing machine~A wedding dress|I hope to borrow a sewing machine to repair my jacket.|This is the item requested for temporary use.
+Sharing a sewing machine — What must happen first?|Watch a short lesson~Buy a new jacket|The shop asks all new users to watch a short lesson before their first loan.|This is a requirement before collection or use.
+Sharing a sewing machine — What is the final time or date for the return?|The end of the month~The start of next summer|The machine must be back by the end of the month.|The return deadline is the last permitted time, not the start of the loan.
+Sharing a sewing machine — What else might the writer repair?|Curtains~Shoes|may also repair my curtains|The jacket comes first. The curtains are a possible extra job.

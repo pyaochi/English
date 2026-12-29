@@ -1,0 +1,109 @@
+local-011|Shopping and orders|Rolls for the office|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+Please save brown rolls for our office. I need six this time. Two people are away. I can collect them on Friday before work. Please put them in one bag.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Rolls for the office — Which item does the customer want?|Brown rolls~White rolls|Please save brown rolls for our office.|This is the product named in the order.
+Rolls for the office — How many should the shop prepare?|Six~Eight|I need six this time.|The number goes with the product requested.
+Rolls for the office — When will the customer collect the order?|On Friday~On Thursday|I can collect them on Friday before work.|The collection time tells the shop when the customer will come.
+Rolls for the office — Why is the order smaller?|Some colleagues are away.~The rolls cost more.|Two people are away|Fewer people in the office means fewer rolls are needed.
+
+local-012|Shopping and orders|Gifts for the twins|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+My sisters like drawing. I want green notebooks for their birthday. Can you keep two for me? Please write their names on the front. I will come on Monday.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Gifts for the twins — Which item does the customer want?|Green notebooks~Blue pens|I want green notebooks for their birthday.|This is the product named in the order.
+Gifts for the twins — How many should the shop prepare?|Two~Three|Can you keep two for me?|The number goes with the product requested.
+Gifts for the twins — When will the customer collect the order?|On Monday~On Sunday|I will come on Monday.|The collection time tells the shop when the customer will come.
+Gifts for the twins — What should go on the covers?|Names~Prices|write their names on the front|Each sister can recognise her own gift.
+
+local-013|Shopping and orders|Plants for a balcony|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+Do you still have tomato plants? My balcony is small, so I only want three. Please keep them by the door. My daughter and I will pick them up tomorrow morning.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Plants for a balcony — Which item does the customer want?|Tomato plants~Lemon trees|Do you still have tomato plants?|This is the product named in the order.
+Plants for a balcony — How many should the shop prepare?|Three~Five|My balcony is small, so I only want three.|The number goes with the product requested.
+Plants for a balcony — When will the customer collect the order?|Tomorrow morning~This afternoon|My daughter and I will pick them up tomorrow morning.|The collection time tells the shop when the customer will come.
+Plants for a balcony — Why is the order small?|There is little space.~The shop is far away.|My balcony is small|Only a few plants will fit.
+
+local-014|Shopping and orders|New school shirts|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+The old shirts are too small. I want white shirts in the next size. Please order four. School starts on Monday. I can visit the shop on Saturday with my son.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+New school shirts — Which item does the customer want?|White shirts~White shoes|I want white shirts in the next size.|This is the product named in the order.
+New school shirts — How many should the shop prepare?|Four~Two|Please order four.|The number goes with the product requested.
+New school shirts — When will the customer collect the order?|On Saturday~On Monday|I can visit the shop on Saturday with my son.|The collection time tells the shop when the customer will come.
+New school shirts — What was wrong with the old clothes?|They no longer fit.~They were the wrong colour.|too small|The next size will give the child more room.
+
+local-015|Shopping and orders|Light for the party|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+For our party I need paper lamps. Please make ten in different colours. We have plates at home. I will get the lamps next Wednesday. The party is on Saturday.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Light for the party — Which item does the customer want?|Paper lamps~Paper plates|For our party I need paper lamps.|This is the product named in the order.
+Light for the party — How many should the shop prepare?|Ten~Twelve|Please make ten in different colours.|The number goes with the product requested.
+Light for the party — When will the customer collect the order?|Next Wednesday~Next weekend|I will get the lamps next Wednesday.|The collection time tells the shop when the customer will come.
+Light for the party — What is already at home?|Plates~Paper lamps|We have plates at home|The customer needs decorations rather than tableware.
+
+local-016|Shopping and orders|New keys for the flat|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+We share a flat near the station. Can you make door keys for us? We need five, one for each person. I can leave the old key today and come back tomorrow for the new ones.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+New keys for the flat — Which item does the customer want?|Door keys~Car keys|Can you make door keys for us?|This is the product named in the order.
+New keys for the flat — How many should the shop prepare?|Five~Four|We need five, one for each person.|The number goes with the product requested.
+New keys for the flat — When will the customer collect the order?|Tomorrow~Today|I can leave the old key today and come back tomorrow for the new ones.|The collection time tells the shop when the customer will come.
+New keys for the flat — How many people share the flat?|Five~Two|one for each person|The order asks for five keys with one per person.
+
+local-017|Shopping and orders|Warm feet|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+My football team needs red socks. Please keep seven pairs for us. We play on Sunday, but I can collect the order on Thursday. Each pair needs a name tag.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Warm feet — Which item does the customer want?|Red socks~Red hats|My football team needs red socks.|This is the product named in the order.
+Warm feet — How many should the shop prepare?|Seven pairs~Nine pairs|Please keep seven pairs for us.|The number goes with the product requested.
+Warm feet — When will the customer collect the order?|On Thursday~On Sunday|We play on Sunday, but I can collect the order on Thursday.|The collection time tells the shop when the customer will come.
+Warm feet — What should identify each pair?|A name tag~A number on the box|Each pair needs a name tag|Names help players find their socks.
+
+local-018|Shopping and orders|A sweet thank you|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+I would like small cakes for my teachers. Please make twelve. I need a box with a blue top. I will come on Tuesday morning. Could you write “Thank you” on the box?
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+A sweet thank you — Which item does the customer want?|Small cakes~Large pies|I would like small cakes for my teachers.|This is the product named in the order.
+A sweet thank you — How many should the shop prepare?|Twelve~Ten|Please make twelve.|The number goes with the product requested.
+A sweet thank you — When will the customer collect the order?|On Tuesday morning~On Monday morning|I will come on Tuesday morning.|The collection time tells the shop when the customer will come.
+A sweet thank you — Who will receive the cakes?|Teachers~Drivers|for my teachers|The cakes are gifts for the people who teach the customer.
+
+local-019|Shopping and orders|Prints for a wall|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+Can I order black and white photos of the town? Please print eight for the café wall. We open on Friday. I will collect the pictures on Wednesday at noon.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Prints for a wall — Which item does the customer want?|Black and white photos~Colour photos|Can I order black and white photos of the town?|This is the product named in the order.
+Prints for a wall — How many should the shop prepare?|Eight~Four|Please print eight for the café wall.|The number goes with the product requested.
+Prints for a wall — When will the customer collect the order?|On Wednesday~On Friday|I will collect the pictures on Wednesday at noon.|The collection time tells the shop when the customer will come.
+Prints for a wall — Where will the pictures hang?|In a café~In a school|for the café wall|The opening date refers to the café.
+
+local-020|Shopping and orders|Lunch for the drivers|Order note
+Match a product with its quantity and collection day.
+Read the order note. Mark the words that tell you what happened or what to do.
+Our drivers want cheese sandwiches today. Please make nine and put each one in a bag. I will collect them at eleven. The drivers eat at one. They have their own drinks.
+collect: come and take something that is ready
+Use the details in the text. Read the last question carefully before choosing.
+Lunch for the drivers — Which item does the customer want?|Cheese sandwiches~Chicken sandwiches|Our drivers want cheese sandwiches today.|This is the product named in the order.
+Lunch for the drivers — How many should the shop prepare?|Nine~Six|Please make nine and put each one in a bag.|The number goes with the product requested.
+Lunch for the drivers — When will the customer collect the order?|At eleven~At one|I will collect them at eleven.|The collection time tells the shop when the customer will come.
+Lunch for the drivers — Why are no drinks needed?|The drivers have their own.~The drivers dislike drinks.|They have their own drinks|The order only needs to cover food.

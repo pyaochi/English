@@ -1,0 +1,109 @@
+local-081|Small problems solved|The dark screen|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+On Monday I found that my screen stayed dark. I could hear the computer start. First I checked the power cable, but it was already in place. A friend showed me the sun symbol on the keyboard. Turning up the brightness solved the problem. Now I know what that key does.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+The dark screen — What problem did the writer notice?|My screen stayed dark~My keys were missing|On Monday I found that my screen stayed dark.|This is the difficulty before any attempt to fix it.
+The dark screen — What did the writer try first?|Checked the power cable~Ordered a new screen|First I checked the power cable, but it was already in place.|This attempt comes before the solution that worked.
+The dark screen — What finally helped?|Turning up the brightness~Buying new speakers|Turning up the brightness solved the problem.|This action leads to the improvement described at the end.
+The dark screen — What suggested the computer had power?|The sound of it starting~A new cable|hear the computer start|The sound showed that at least part of the computer worked.
+
+local-082|Small problems solved|Flour on the floor|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+I was making bread when the flour bag split. I tried to hold the bag closed, but flour kept falling out. Putting the bag inside a bowl saved the rest. I had enough for one small loaf. Next time I will move the whole bag on a tray.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+Flour on the floor — What problem did the writer notice?|The flour bag split~The oven stopped working|I was making bread when the flour bag split.|This is the difficulty before any attempt to fix it.
+Flour on the floor — What did the writer try first?|Tried to hold the bag closed~Turned off the oven|I tried to hold the bag closed, but flour kept falling out.|This attempt comes before the solution that worked.
+Flour on the floor — What finally helped?|Putting the bag inside a bowl~Opening the window|Putting the bag inside a bowl saved the rest.|This action leads to the improvement described at the end.
+Flour on the floor — How much bread could the writer still make?|One small loaf~None|enough for one small loaf|Some flour was saved despite the accident.
+
+local-083|Small problems solved|A lost voice in the hall|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+During practice people at the back could not hear me. First I spoke faster to finish my talk quickly. That made it worse. Pausing and facing the audience helped everyone follow the next part. I asked the last row a question and they answered at once.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+A lost voice in the hall — What problem did the writer notice?|People at the back could not hear me~The room was empty|During practice people at the back could not hear me.|This is the difficulty before any attempt to fix it.
+A lost voice in the hall — What did the writer try first?|Spoke faster~Changed the chairs|First I spoke faster to finish my talk quickly.|This attempt comes before the solution that worked.
+A lost voice in the hall — What finally helped?|Pausing and facing the audience~Reading from a smaller page|Pausing and facing the audience helped everyone follow the next part.|This action leads to the improvement described at the end.
+A lost voice in the hall — How did the writer check the result?|Asked the last row a question~Counted the chairs|they answered at once|A quick answer shows the audience heard the question.
+
+local-084|Small problems solved|The icy window|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+This morning I could not see through the car window. I wiped the inside with a cloth, but the ice was outside. Using a plastic scraper cleared the glass. I waited until I could see in every direction before driving away.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+The icy window — What problem did the writer notice?|I could not see through the car window~My keys would not turn|This morning I could not see through the car window.|This is the difficulty before any attempt to fix it.
+The icy window — What did the writer try first?|Wiped the inside with a cloth~Drove to the garage|I wiped the inside with a cloth, but the ice was outside.|This attempt comes before the solution that worked.
+The icy window — What finally helped?|Using a plastic scraper~Opening the glove box|Using a plastic scraper cleared the glass.|This action leads to the improvement described at the end.
+The icy window — When did the writer start driving?|After the view was clear~As soon as the engine started|see in every direction before driving|The writer waited for a clear view.
+
+local-085|Small problems solved|An empty bird table|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+I noticed that no birds visited the table. I bought different seeds first, but the food stayed there. A cat often sat under the table. Moving it away from the low wall made a difference. The next morning three small birds came to eat.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+An empty bird table — What problem did the writer notice?|No birds visited the table~The birds ate too much|I noticed that no birds visited the table.|This is the difficulty before any attempt to fix it.
+An empty bird table — What did the writer try first?|Bought different seeds~Cut down the tree|I bought different seeds first, but the food stayed there.|This attempt comes before the solution that worked.
+An empty bird table — What finally helped?|Moving it away from the low wall~Adding a second bowl|Moving it away from the low wall made a difference.|This action leads to the improvement described at the end.
+An empty bird table — What may have kept the birds away?|A cat nearby~A lack of trees|A cat often sat under the table|The cat is a possible explanation, not a proven cause.
+
+local-086|Small problems solved|A noisy chair|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+Every time I moved, my chair made a loud sound. I put a rug under it, thinking the floor was the problem. The sound continued. Tightening a loose screw did the trick. The chair is quiet again and I can study without waking my brother.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+A noisy chair — What problem did the writer notice?|My chair made a loud sound~The lamp turned off|Every time I moved, my chair made a loud sound.|This is the difficulty before any attempt to fix it.
+A noisy chair — What did the writer try first?|Put a rug under it~Changed the light bulb|I put a rug under it, thinking the floor was the problem.|This attempt comes before the solution that worked.
+A noisy chair — What finally helped?|Tightening a loose screw~Buying a thicker rug|Tightening a loose screw did the trick.|This action leads to the improvement described at the end.
+A noisy chair — Why was the noise a problem?|Someone nearby was sleeping.~The rug was new.|without waking my brother|A quieter chair lets the writer study while the brother sleeps.
+
+local-087|Small problems solved|Too much salt|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+While cooking for my friends I realised the soup was too salty. First I added a little water, but the taste was still strong. Mixing in plain cooked potatoes made the soup much better. We ate it with bread and nobody left any in the bowl.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+Too much salt — What problem did the writer notice?|The soup was too salty~The rice was cold|While cooking for my friends I realised the soup was too salty.|This is the difficulty before any attempt to fix it.
+Too much salt — What did the writer try first?|Added a little water~Turned up the heat|First I added a little water, but the taste was still strong.|This attempt comes before the solution that worked.
+Too much salt — What finally helped?|Mixing in plain cooked potatoes~Adding more salt|Mixing in plain cooked potatoes made the soup much better.|This action leads to the improvement described at the end.
+Too much salt — How do we know the guests finished the soup?|Their bowls were empty.~They asked for more salt.|nobody left any in the bowl|Nothing remaining means the guests finished the soup.
+
+local-088|Small problems solved|The quiet alarm|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+I woke up late twice because my alarm was too quiet. I set a second alarm, but both sounds were low. Changing the alarm volume fixed it. The phone has separate controls for calls and alarms. I tested it before going to bed.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+The quiet alarm — What problem did the writer notice?|My alarm was too quiet~My clock was an hour fast|I woke up late twice because my alarm was too quiet.|This is the difficulty before any attempt to fix it.
+The quiet alarm — What did the writer try first?|Set a second alarm~Bought a watch|I set a second alarm, but both sounds were low.|This attempt comes before the solution that worked.
+The quiet alarm — What finally helped?|Changing the alarm volume~Moving the phone farther away|Changing the alarm volume fixed it.|This action leads to the improvement described at the end.
+The quiet alarm — Why might a loud phone call fail to prove the alarm is loud?|They have separate settings.~The phone has no alarm.|separate controls for calls and alarms|Changing one control may leave the other unchanged.
+
+local-089|Small problems solved|A page in the wrong place|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+At the print shop I saw that the pages were in the wrong order. I printed another copy, but it looked the same. Sorting the original file by page number put the story back in order. I read the first and last lines of each page to check.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+A page in the wrong place — What problem did the writer notice?|The pages were in the wrong order~The pictures had no colour|At the print shop I saw that the pages were in the wrong order.|This is the difficulty before any attempt to fix it.
+A page in the wrong place — What did the writer try first?|Printed another copy~Changed the ink|I printed another copy, but it looked the same.|This attempt comes before the solution that worked.
+A page in the wrong place — What finally helped?|Sorting the original file by page number~Using larger paper|Sorting the original file by page number put the story back in order.|This action leads to the improvement described at the end.
+A page in the wrong place — How was the final order checked?|By reading page boundaries~By counting colours|first and last lines of each page|The end of one page should lead into the next.
+
+local-090|Small problems solved|The wet plant|Personal story
+Put a problem, a first attempt and a successful solution in order.
+Read the personal story. Mark the words that tell you what happened or what to do.
+The leaves on my plant turned yellow. I saw that the soil stayed wet. First I moved it closer to the window, but that did little. Using a pot with holes let water run out. After a few weeks the new leaves looked healthy.
+attempt: something you try when you want a result
+Use the details in the text. Read the last question carefully before choosing.
+The wet plant — What problem did the writer notice?|The soil stayed wet~The pot was empty|I saw that the soil stayed wet.|This is the difficulty before any attempt to fix it.
+The wet plant — What did the writer try first?|Moved it closer to the window~Added more water|First I moved it closer to the window, but that did little.|This attempt comes before the solution that worked.
+The wet plant — What finally helped?|Using a pot with holes~Putting a cover over the plant|Using a pot with holes let water run out.|This action leads to the improvement described at the end.
+The wet plant — Was the improvement immediate?|No, it took weeks.~Yes, it happened at once.|After a few weeks|The healthy leaves appeared over time.

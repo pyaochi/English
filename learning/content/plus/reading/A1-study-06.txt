@@ -1,0 +1,109 @@
+local-051|Community notices|A bike check|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+This Saturday students can visit our bike shop. We offer a safety check for free. We can also change a wheel, but you must pay for new parts. Bring your school card.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+A bike check — Who can use this offer?|Students~Teachers|This Saturday students can visit our bike shop.|This phrase sets the condition for getting the offer.
+A bike check — What is free?|A safety check~A new bicycle|We offer a safety check for free.|This is the benefit provided without payment.
+A bike check — What costs extra?|New parts~The first check|We can also change a wheel, but you must pay for new parts.|Payment applies to this additional item or service.
+A bike check — What shows that you are a student?|A school card~A bike key|Bring your school card|The card identifies someone who can use the offer.
+
+local-052|Community notices|Library cards|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+Our offer is for new members. You get your first card at no cost. If you lose it, we charge for a second card. Write your name clearly on the form.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Library cards — Who can use this offer?|New members~Library staff|Our offer is for new members.|This phrase sets the condition for getting the offer.
+Library cards — What is free?|Your first card~A shopping bag|You get your first card at no cost.|This is the benefit provided without payment.
+Library cards — What costs extra?|A second card~Reading a book|If you lose it, we charge for a second card.|Payment applies to this additional item or service.
+Library cards — What makes another card necessary?|Losing the first one~Reading a second book|If you lose it|The charge applies to a replacement card.
+
+local-053|Community notices|Family farm day|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+On Sunday children under ten can enjoy a pony ride for free. Please come before four. The farmer sells bags of animal food for two pounds each. Do not give the animals your lunch.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Family farm day — Who can use this offer?|Children under ten~All adults|On Sunday children under ten can enjoy a pony ride for free.|This phrase sets the condition for getting the offer.
+Family farm day — What is free?|A pony ride~A tractor ride|On Sunday children under ten can enjoy a pony ride for free.|This is the benefit provided without payment.
+Family farm day — What costs extra?|Bags of animal food~Entry forms|The farmer sells bags of animal food for two pounds each.|Payment applies to this additional item or service.
+Family farm day — Can a nine-year-old use the offer?|Yes~No|under ten|Nine is below the age limit.
+
+local-054|Community notices|On the train|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+This offer is for passengers with a day ticket. Ask for a cup of tea at no cost. You can buy a slice of cake for one pound. The café closes at three.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+On the train — Who can use this offer?|Passengers with a day ticket~People without a ticket|This offer is for passengers with a day ticket.|This phrase sets the condition for getting the offer.
+On the train — What is free?|A cup of tea~A hot meal|Ask for a cup of tea at no cost.|This is the benefit provided without payment.
+On the train — What costs extra?|A slice of cake~A seat by the window|You can buy a slice of cake for one pound.|Payment applies to this additional item or service.
+On the train — When must you get your drink?|Before three~After four|The café closes at three|A closed café cannot serve the free drink.
+
+local-055|Community notices|Photographs at the finish|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+All race runners can get a photo by email for free. A small fee buys a printed copy. Tell us your race number and email address at the desk.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Photographs at the finish — Who can use this offer?|Race runners~Race visitors|All race runners can get a photo by email for free.|This phrase sets the condition for getting the offer.
+Photographs at the finish — What is free?|A photo by email~A paper photo|All race runners can get a photo by email for free.|This is the benefit provided without payment.
+Photographs at the finish — What costs extra?|A printed copy~A race number|A small fee buys a printed copy.|Payment applies to this additional item or service.
+Photographs at the finish — What information identifies your picture?|Your race number~Your shoe size|Tell us your race number|The team matches a number to each runner.
+
+local-056|Community notices|Music in the park|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+This week local families can enjoy an outdoor concert for free. Bring a blanket to sit on. We ask for a small payment for a chair. The music starts at six.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Music in the park — Who can use this offer?|Local families~Tour groups|This week local families can enjoy an outdoor concert for free.|This phrase sets the condition for getting the offer.
+Music in the park — What is free?|An outdoor concert~A music lesson|This week local families can enjoy an outdoor concert for free.|This is the benefit provided without payment.
+Music in the park — What costs extra?|A chair~A place on the grass|We ask for a small payment for a chair.|Payment applies to this additional item or service.
+Music in the park — How can you avoid the chair fee?|Sit on a blanket.~Bring a ticket.|Bring a blanket to sit on|A blanket gives you a free place to sit.
+
+local-057|Community notices|The new gym|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+During May people over sixty can try a morning class without paying. There is a fee for a locker. Bring your own towel and wear soft shoes.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+The new gym — Who can use this offer?|People over sixty~Young children|During May people over sixty can try a morning class without paying.|This phrase sets the condition for getting the offer.
+The new gym — What is free?|A morning class~A private lesson|During May people over sixty can try a morning class without paying.|This is the benefit provided without payment.
+The new gym — What costs extra?|A locker~A place in class|There is a fee for a locker.|Payment applies to this additional item or service.
+The new gym — What must you supply for drying yourself?|A towel~A locker|Bring your own towel|The gym expects visitors to supply this item.
+
+local-058|Community notices|Dogs at the park|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+Our club welcomes dog owners on Fridays. We give a short training lesson free of charge. You can pay for a bag of dog treats at the gate. Keep dogs on leads.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Dogs at the park — Who can use this offer?|Dog owners~Cat owners|Our club welcomes dog owners on Fridays.|This phrase sets the condition for getting the offer.
+Dogs at the park — What is free?|A short training lesson~A new lead|We give a short training lesson free of charge.|This is the benefit provided without payment.
+Dogs at the park — What costs extra?|A bag of dog treats~A place in the park|You can pay for a bag of dog treats at the gate.|Payment applies to this additional item or service.
+Dogs at the park — Can the dogs run without leads?|No~Yes|Keep dogs on leads|The rule applies during the visit.
+
+local-059|Community notices|Language lunch|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+Our Monday table is for English learners. We provide conversation practice at no cost. Please pay for your own food at the counter. Sit by the English sign.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+Language lunch — Who can use this offer?|English learners~Restaurant workers|Our Monday table is for English learners.|This phrase sets the condition for getting the offer.
+Language lunch — What is free?|Conversation practice~A full lunch|We provide conversation practice at no cost.|This is the benefit provided without payment.
+Language lunch — What costs extra?|Your own food~A conversation partner|Please pay for your own food at the counter.|Payment applies to this additional item or service.
+Language lunch — Where can you find the group?|By the English sign~In the kitchen|Sit by the English sign|The sign marks the conversation table.
+
+local-060|Community notices|At the bus museum|Notice
+Separate a free service from something you must pay for.
+Read the notice. Mark the words that tell you what happened or what to do.
+This weekend bus drivers get a museum ticket for free. Please show a work card. We sell model buses in the shop. Every visitor gets a map on arrival.
+extra: added to the usual price
+Use the details in the text. Read the last question carefully before choosing.
+At the bus museum — Who can use this offer?|Bus drivers~Train drivers|This weekend bus drivers get a museum ticket for free.|This phrase sets the condition for getting the offer.
+At the bus museum — What is free?|A museum ticket~A souvenir book|This weekend bus drivers get a museum ticket for free.|This is the benefit provided without payment.
+At the bus museum — What costs extra?|Model buses~Museum maps|We sell model buses in the shop.|Payment applies to this additional item or service.
+At the bus museum — What does every visitor receive?|A map~A toy bus|Every visitor gets a map|The map is available even to visitors without a work card.

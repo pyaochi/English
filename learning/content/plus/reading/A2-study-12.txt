@@ -1,0 +1,109 @@
+local-111|Short travel reviews|The glass roof train|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+I took the mountain train last July. The view through the roof was wonderful. However, the sun made my seat hot. I moved to the other side after lunch and felt much better. My advice is to take a hat. The train provides water, but there is little shade.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The glass roof train — What did the reviewer like?|The view through the roof~The station café|The view through the roof was wonderful.|This is the positive part of the experience.
+The glass roof train — What caused difficulty?|The sun made my seat hot~The train arrived late|However, the sun made my seat hot.|The reviewer identifies this as a problem during the visit.
+The glass roof train — What advice does the reviewer give?|Take a hat~Buy a second ticket|My advice is to take a hat.|This suggestion is for someone planning a future visit.
+The glass roof train — Is free water enough to solve the main problem?|No, shade is also limited.~Yes, it blocks the sun.|there is little shade|Water helps with thirst but does not block sunlight.
+
+local-112|Short travel reviews|The old town hostel|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+I spent two nights at this hostel. I loved the friendly staff. They gave me a free map and marked a walking route on it. Unfortunately the street was noisy at night. I would ask for a room at the back next time. The garden side was quiet.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The old town hostel — What did the reviewer like?|The friendly staff~The expensive breakfast|I loved the friendly staff.|This is the positive part of the experience.
+The old town hostel — What caused difficulty?|The street was noisy at night~My room had no bed|Unfortunately the street was noisy at night.|The reviewer identifies this as a problem during the visit.
+The old town hostel — What advice does the reviewer give?|Ask for a room at the back~Bring a map from home|I would ask for a room at the back next time.|This suggestion is for someone planning a future visit.
+The old town hostel — Which side would suit a light sleeper?|The garden side~The street side|The garden side was quiet|Noise is less likely to disturb sleep there.
+
+local-113|Short travel reviews|The cliff path|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+The sea views were the best part of this walk. There were birds everywhere. The only problem was that the last section was muddy. A few people in sandals turned back. I recommend that you wear strong shoes. Take your camera too, especially in the morning.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The cliff path — What did the reviewer like?|The sea views~The souvenir shops|The sea views were the best part of this walk.|This is the positive part of the experience.
+The cliff path — What caused difficulty?|The last section was muddy~We could not see the sea|The only problem was that the last section was muddy.|The reviewer identifies this as a problem during the visit.
+The cliff path — What advice does the reviewer give?|Wear strong shoes~Leave your shoes at home|I recommend that you wear strong shoes.|This suggestion is for someone planning a future visit.
+The cliff path — Why did some walkers turn back?|Their footwear was unsuitable.~The sea had disappeared.|people in sandals turned back|Sandals were a poor choice for the muddy ground.
+
+local-114|Short travel reviews|The evening ferry|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+I enjoyed watching the harbour lights from the open deck. The boat left on time, but the wind became cold halfway across. The indoor seats were already full. If you want the same view, bring a warm jacket even on a summer evening.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The evening ferry — What did the reviewer like?|Watching the harbour lights~Shopping on board|I enjoyed watching the harbour lights from the open deck.|This is the positive part of the experience.
+The evening ferry — What caused difficulty?|The wind became cold~The lights went out|The boat left on time, but the wind became cold halfway across.|The reviewer identifies this as a problem during the visit.
+The evening ferry — What advice does the reviewer give?|Bring a warm jacket~Stand inside the café|If you want the same view, bring a warm jacket even on a summer evening.|This suggestion is for someone planning a future visit.
+The evening ferry — Why was moving inside difficult?|All indoor seats were taken.~The boat had no indoor area.|indoor seats were already full|The alternative seating was unavailable.
+
+local-115|Short travel reviews|The garden café|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+The garden café is near the museum. The fresh bread was excellent and arrived warm. We waited because the café had only one server. The queue grew after twelve. I suggest you arrive before noon. We saw empty tables when we passed at eleven.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The garden café — What did the reviewer like?|The fresh bread~The loud music|The fresh bread was excellent and arrived warm.|This is the positive part of the experience.
+The garden café — What caused difficulty?|The café had only one server~The kitchen was closed|We waited because the café had only one server.|The reviewer identifies this as a problem during the visit.
+The garden café — What advice does the reviewer give?|Arrive before noon~Come just after twelve|I suggest you arrive before noon.|This suggestion is for someone planning a future visit.
+The garden café — What time looks promising for a table?|Eleven~One in the afternoon|empty tables when we passed at eleven|The queue grew after twelve, so eleven is the better bet.
+
+local-116|Short travel reviews|A day on the island|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+I liked the quiet beaches best. We found a small beach with just two other people on it. On the way back the last bus was full. We had to walk for forty minutes. My tip is to catch an earlier bus. The trip itself is short.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+A day on the island — What did the reviewer like?|The quiet beaches~The busy roads|I liked the quiet beaches best.|This is the positive part of the experience.
+A day on the island — What caused difficulty?|The last bus was full~The road was closed|On the way back the last bus was full.|The reviewer identifies this as a problem during the visit.
+A day on the island — What advice does the reviewer give?|Catch an earlier bus~Wait until the last minute|My tip is to catch an earlier bus.|This suggestion is for someone planning a future visit.
+A day on the island — How much walking did the missed ride add?|Forty minutes~Four minutes|walk for forty minutes|The full bus forced the visitors to continue on foot.
+
+local-117|Short travel reviews|The craft museum|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+We really enjoyed the chance to make a clay cup. The teacher showed us each step slowly. The problem was that the cup needed a day to dry. We had to leave town that evening. I would visit early in your holiday so you can collect your work later.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The craft museum — What did the reviewer like?|The chance to make a clay cup~The film about trains|We really enjoyed the chance to make a clay cup.|This is the positive part of the experience.
+The craft museum — What caused difficulty?|The cup needed a day to dry~The clay cost too much|The problem was that the cup needed a day to dry.|The reviewer identifies this as a problem during the visit.
+The craft museum — What advice does the reviewer give?|Visit early in your holiday~Book on your last day|I would visit early in your holiday so you can collect your work later.|This suggestion is for someone planning a future visit.
+The craft museum — Why could the reviewer not take the cup home?|They left that evening.~They did not pay.|leave town that evening|The cup needed another day to dry.
+
+local-118|Short travel reviews|A tour by bicycle|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+The best part was the guide’s local stories. We stopped at places I would never find alone. But the group moved too fast on the hills. I arrived after the start of two stories. I recommend you choose the beginner tour if you rarely cycle.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+A tour by bicycle — What did the reviewer like?|The guide’s local stories~The free lunch|The best part was the guide’s local stories.|This is the positive part of the experience.
+A tour by bicycle — What caused difficulty?|The group moved too fast~The guide spoke too softly|But the group moved too fast on the hills.|The reviewer identifies this as a problem during the visit.
+A tour by bicycle — What advice does the reviewer give?|Choose the beginner tour~Book the fastest tour|I recommend you choose the beginner tour if you rarely cycle.|This suggestion is for someone planning a future visit.
+A tour by bicycle — What did the rider miss on the hills?|The beginning of two stories~All of the cycling tour|after the start of two stories|Arriving late meant missing the opening words.
+
+local-119|Short travel reviews|The night market|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+The choice of food made this visit special. I tried dishes from three different islands. I had trouble paying because some stalls took only cash. Luckily a friend had some coins. Visitors should bring small notes and coins. The nearest bank is a long walk away.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The night market — What did the reviewer like?|The choice of food~The car park|The choice of food made this visit special.|This is the positive part of the experience.
+The night market — What caused difficulty?|Some stalls took only cash~My wallet was empty|I had trouble paying because some stalls took only cash.|The reviewer identifies this as a problem during the visit.
+The night market — What advice does the reviewer give?|Bring small notes and coins~Leave all their cash at home|Visitors should bring small notes and coins.|This suggestion is for someone planning a future visit.
+The night market — Who helped the writer pay?|A friend~The bank manager|a friend had some coins|Cash from a friend solved the immediate payment problem.
+
+local-120|Short travel reviews|The forest cabin|Review
+Distinguish a positive observation, a problem and a recommendation.
+Read the review. Mark the words that tell you what happened or what to do.
+We loved the sound of birds outside our cabin at dawn. We wanted to follow a walking map, but our phones had no signal. The owner drew a route on paper for us. Before you go, save a map on your phone so you can use it offline.
+recommend: say what you think another person should do
+Use the details in the text. Read the last question carefully before choosing.
+The forest cabin — What did the reviewer like?|The sound of birds~The fast internet|We loved the sound of birds outside our cabin at dawn.|This is the positive part of the experience.
+The forest cabin — What caused difficulty?|Our phones had no signal~The forest was closed|We wanted to follow a walking map, but our phones had no signal.|The reviewer identifies this as a problem during the visit.
+The forest cabin — What advice does the reviewer give?|Save a map on your phone~Buy a new phone|Before you go, save a map on your phone so you can use it offline.|This suggestion is for someone planning a future visit.
+The forest cabin — How did the owner help?|Drew a paper route~Installed internet access|drew a route on paper|The paper route worked without a phone signal.

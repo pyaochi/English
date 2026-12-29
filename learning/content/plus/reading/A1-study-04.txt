@@ -1,0 +1,109 @@
+local-031|Daily routines|Before the bakery opens|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I wash my hands when I get up. Then I pack a clean shirt. I go to the bakery by bicycle. I turn on the lights and put out the bread. Last, I open the front door.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+Before the bakery opens — What happens first in this routine?|Wash my hands~Check my phone|I wash my hands when I get up.|This action comes before the journey.
+Before the bakery opens — How does the writer travel?|By bicycle~By car|I go to the bakery by bicycle.|This part explains how the writer travels.
+Before the bakery opens — What does the writer do at the end of the routine?|Open the front door~Make coffee|Last, I open the front door.|This action closes the routine after the main activity.
+Before the bakery opens — Where does the writer work?|At a bakery~At a bike shop|go to the bakery|Putting out bread also fits this workplace.
+
+local-032|Daily routines|My music lesson|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+On Wednesdays I finish my homework before music class. I go to my teacher’s house on foot. We practise two old songs. At the end I choose a new song for next week.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+My music lesson — What happens first in this routine?|Finish my homework~Play football|On Wednesdays I finish my homework before music class.|This action comes before the journey.
+My music lesson — How does the writer travel?|On foot~By bus|I go to my teacher’s house on foot.|This part explains how the writer travels.
+My music lesson — What does the writer do at the end of the routine?|Choose a new song~Play a game|At the end I choose a new song for next week.|This action closes the routine after the main activity.
+My music lesson — How many old songs are practised?|Two~Three|two old songs|The new song is chosen for a later lesson.
+
+local-033|Daily routines|A day with the boats|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+Every morning I read the weather report. I go to the lake by bus. Dad and I take people out on the water. After the last trip I count the life jackets.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+A day with the boats — What happens first in this routine?|Read the weather report~Wash the boat|Every morning I read the weather report.|This action comes before the journey.
+A day with the boats — How does the writer travel?|By bus~By train|I go to the lake by bus.|This part explains how the writer travels.
+A day with the boats — What does the writer do at the end of the routine?|Count the life jackets~Buy a ticket|After the last trip I count the life jackets.|This action closes the routine after the main activity.
+A day with the boats — Who works with the writer?|Dad~A classmate|Dad and I|The two people take passengers out together.
+
+local-034|Daily routines|My night job|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I have dinner at six in the evening. I travel to the hotel by train. I help guests find their rooms all night. Before I leave, I write a note for the morning team.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+My night job — What happens first in this routine?|Have dinner~Eat breakfast|I have dinner at six in the evening.|This action comes before the journey.
+My night job — How does the writer travel?|By train~By bicycle|I travel to the hotel by train.|This part explains how the writer travels.
+My night job — What does the writer do at the end of the routine?|Write a note for the morning team~Clean every room|Before I leave, I write a note for the morning team.|This action closes the routine after the main activity.
+My night job — When is the writer at work?|During the night~Only at breakfast|all night|Dinner comes before work and the morning team comes later.
+
+local-035|Daily routines|Market morning|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I pick fresh flowers in the garden at five. My sister takes me to the market in her van. We sell flowers until noon. At the end I give the last flowers to a friend.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+Market morning — What happens first in this routine?|Pick fresh flowers~Buy vegetables|I pick fresh flowers in the garden at five.|This action comes before the journey.
+Market morning — How does the writer travel?|In her van~On her bike|My sister takes me to the market in her van.|This part explains how the writer travels.
+Market morning — What does the writer do at the end of the routine?|Give the last flowers to a friend~Take them all home|At the end I give the last flowers to a friend.|This action closes the routine after the main activity.
+Market morning — When do sales end?|At noon~At five in the morning|sell flowers until noon|Five is the picking time, not the end of sales.
+
+local-036|Daily routines|Clothes for the show|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I check my list before I leave home. I travel to the theatre by taxi with three large bags. I help the actors get ready. After the show I pack the clothes again.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+Clothes for the show — What happens first in this routine?|Check my list~Put on a dress|I check my list before I leave home.|This action comes before the journey.
+Clothes for the show — How does the writer travel?|By taxi~By boat|I travel to the theatre by taxi with three large bags.|This part explains how the writer travels.
+Clothes for the show — What does the writer do at the end of the routine?|Pack the clothes again~Sell the clothes|After the show I pack the clothes again.|This action closes the routine after the main activity.
+Clothes for the show — Who gets help before the show?|The actors~The taxi drivers|help the actors get ready|The clothes are for people performing on stage.
+
+local-037|Daily routines|My Saturday team|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I make a big breakfast at seven. I go to the field by car with two friends. We play for an hour. After the game I wash the team shirts at home.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+My Saturday team — What happens first in this routine?|Make a big breakfast~Put on my boots|I make a big breakfast at seven.|This action comes before the journey.
+My Saturday team — How does the writer travel?|By car~On foot|I go to the field by car with two friends.|This part explains how the writer travels.
+My Saturday team — What does the writer do at the end of the routine?|Wash the team shirts~Clean the car|After the game I wash the team shirts at home.|This action closes the routine after the main activity.
+My Saturday team — How long does the game last?|One hour~Two hours|play for an hour|The number of friends does not tell us the playing time.
+
+local-038|Daily routines|Island school|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I put my books in a bag before sunrise. Then I go to school by boat. I study with ten other children. Before the boat leaves for home, I help clean the classroom.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+Island school — What happens first in this routine?|Put my books in a bag~Visit the shop|I put my books in a bag before sunrise.|This action comes before the journey.
+Island school — How does the writer travel?|By boat~By train|Then I go to school by boat.|This part explains how the writer travels.
+Island school — What does the writer do at the end of the routine?|Help clean the classroom~Go swimming|Before the boat leaves for home, I help clean the classroom.|This action closes the routine after the main activity.
+Island school — How many other children study with the writer?|Ten~Three|ten other children|The question excludes the writer from the count.
+
+local-039|Daily routines|At the fruit shop|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I feed my cat before work. I go to the fruit shop on my scooter. I put apples and pears on the shelves. Before I go home I check the prices for tomorrow.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+At the fruit shop — What happens first in this routine?|Feed my cat~Make a shopping list|I feed my cat before work.|This action comes before the journey.
+At the fruit shop — How does the writer travel?|On my scooter~In a taxi|I go to the fruit shop on my scooter.|This part explains how the writer travels.
+At the fruit shop — What does the writer do at the end of the routine?|Check the prices~Close the street|Before I go home I check the prices for tomorrow.|This action closes the routine after the main activity.
+At the fruit shop — What goes on the shelves?|Apples and pears~Cat food|put apples and pears on the shelves|The cat is at home rather than at the fruit shop.
+
+local-040|Daily routines|Books on wheels|Routine
+Follow the order of actions in a short personal account.
+Read the routine. Mark the words that tell you what happened or what to do.
+I choose books for children early on Monday. I travel to three villages in a library van. Children give back old books and take new ones. At the end I write down the number of books.
+then: after the action just mentioned
+Use the details in the text. Read the last question carefully before choosing.
+Books on wheels — What happens first in this routine?|Choose books for children~Repair a car|I choose books for children early on Monday.|This action comes before the journey.
+Books on wheels — How does the writer travel?|In a library van~On a bus|I travel to three villages in a library van.|This part explains how the writer travels.
+Books on wheels — What does the writer do at the end of the routine?|Write down the number of books~Teach a class|At the end I write down the number of books.|This action closes the routine after the main activity.
+Books on wheels — How many villages receive books?|Three~Ten|three villages|The number describes stops on the library route.

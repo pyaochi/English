@@ -1,0 +1,119 @@
+studio-251|451|The value of an empty bench|80
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that an unused public bench represents wasted space. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+empty, bench, occupies, ground, serve, purpose, persistent
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+An empty bench occupies ground that could serve another purpose, and persistent vacancy is a legitimate reason to examine its location. Yet a steep route may be walkable for an older resident precisely because a seat is available halfway up, even on days when she passes it without stopping. Counting seated bodies would miss the journeys that possibility sustains. Judge the bench by the access it enables, including the routes people would abandon if the option of resting disappeared.
+The boundary case introduces the value of an available option even when nobody exercises it.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+empty bench occupies ground serve purpose persistent vacancy legitimate reason examine location
+
+studio-252|452|The perfect transcript|85
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that a transcript becomes more faithful with every hesitation it records. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+hesitation, reveal, uncertainty, polished, sentence, conceals, investigation
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+A hesitation can reveal uncertainty that a polished sentence conceals. In an investigation of how a decision was reached, its omission might materially change the evidence. A witness who pauses to wait for a passing train, however, may appear evasive if the pause survives on the page and the train does not. Fidelity requires an account of the circumstances that give a feature meaning. The more interpretive weight a transcript invites a reader to place on silence, the more context it owes that reader.
+The same pause acquires competing meanings depending on what else the transcript records.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+hesitation reveal uncertainty polished sentence conceals investigation decision reached omission might materially
+
+studio-253|453|An efficient queue|80
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that serving the quickest requests first produces the fairest queue. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+giving, priority, brief, transactions, sharply, reduce, total
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+Giving priority to brief transactions can sharply reduce the total time people spend waiting. That is a substantial gain where requests differ little in urgency and every customer will eventually be served. At a desk receiving a continuous stream of quick enquiries, however, the person with a complicated case may never reach the counter. A defensible priority rule must therefore set a maximum wait, beyond which time already spent in the queue outweighs the convenience of clearing another short request.
+Continuous arrivals expose a failure hidden by a finite example.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+giving priority brief transactions sharply reduce total people spend waiting substantial gain
+
+studio-254|454|The price of restoration|80
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that a restored building should look exactly as it did on opening day. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+opening, offers, restorers, documented, point, reference, protection
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+Opening day offers restorers a documented point of reference and some protection against the fashions of the present. In a town hall whose entrance was later widened by public subscription to admit wheelchair users, however, returning to that date would erase an achievement central to the building’s civic history. A restoration brief should identify the history each surviving alteration carries before selecting a reference date. Architectural coherence deserves weight, but it cannot by itself determine which public the building remembers.
+The altered entrance makes both historical and practical consequences visible.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+opening offers restorers documented point reference protection fashions present town hall whose
+
+studio-255|455|A universal deadline|75
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that identical deadlines ensure equal treatment in a competition. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+common, deadline, makes, favouritism, easier, detect, gives
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+A common deadline makes favouritism easier to detect and gives competitors a clear basis for planning. Its fairness nevertheless depends on when the work can begin. If an essential document appears in one language a week before the authorised translation, a single closing date gives one group less usable time. Preserve the public deadline by releasing the complete materials together, or calculate the preparation period from the point at which each entrant can reasonably use them.
+The argument distinguishes a shared endpoint from an equal working interval.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+common deadline makes favouritism easier detect gives competitors clear basis planning fairness
+
+studio-256|456|The generous archive|80
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that digitising a collection makes it equally accessible to everyone. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+digitisation, removes, cost, travelling, reading, room, allows
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+Digitisation removes the cost of travelling to a reading room and allows fragile documents to be consulted simultaneously. A searchable catalogue of handwritten letters, however, may return only the names a cataloguer thought worth recording. A reader investigating servants mentioned in the margins will encounter a different archive from one tracing the correspondents. Claims about access should specify what readers can discover as well as what they can open, and describe how omissions in the index can be challenged.
+The difference between discovery and retrieval narrows the claim without dismissing digitisation.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+digitisation removes cost travelling reading room allows fragile documents consulted simultaneously searchable
+
+studio-257|457|The silent classroom|80
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that a quiet classroom is evidence of sustained attention. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+quiet, protect, long, stretch, concentration, difficult, proof
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+Quiet can protect the long stretch of concentration a difficult proof demands. Its attraction as evidence is that an observer can register it without interrupting the lesson. A pupil who has lost the thread, however, may be particularly anxious to escape notice. Silence tells us something about the conditions available for attention and remarkably little about its distribution. A short request to explain the next step would test understanding while preserving most of the quiet that made it possible.
+The revised principle assigns silence a limited evidential role and offers a complementary check.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+quiet protect long stretch concentration difficult proof demands attraction evidence observer register
+
+studio-258|458|The shortest possible sign|75
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that removing words always makes public signs clearer. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+busy, junction, unnecessary, word, competes, seconds, driver
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+At a busy junction, every unnecessary word competes with the few seconds a driver has to decide. Yet a sign reading “Exit closed” may force a hurried detour if the closure applies only to heavy vehicles. Two additional words can remove an entire class of mistaken decisions. The appropriate test of brevity is how quickly the intended reader can determine whether the instruction applies and what action follows, allowing for the cost of a wrong turn.
+A terse sign supplies a counterexample whose practical consequence is easy to picture.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+busy junction unnecessary word competes seconds driver decide sign reading exit closed
+
+studio-259|459|The independent learner|75
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that learners become independent by asking fewer questions. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+learner, once, needed, help, instruction, indeed, fewer
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+A learner who once needed help with every instruction may indeed ask fewer questions as familiar procedures become routine. At the edge of a subject, however, increasing expertise often makes it possible to articulate a difficulty that a beginner would pass over in silence. Independence is better judged by the work a question performs: whether the learner can locate the obstacle, explain what has already been tried and use the answer to make the next decision unaided.
+The revision replaces frequency with observable features of purposeful questions.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+learner once needed help instruction indeed fewer questions familiar procedures become routine
+
+studio-260|460|The impartial draw|70
+Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Assess the claim that a lottery is always the fairest way to allocate scarce rehearsal rooms. Write the central paragraph of a critical essay. Present the most persuasive version of the claim, test it against a boundary case and reformulate it so that it survives the objection.
+Charitable account\nBoundary case\nRevised principle
+lottery, gives, comparable, applicants, equal, chance, leaves
+Use a concessive clause to preserve a valid premise while narrowing a conclusion. Keep the subject of a reduced clause explicit.
+While accepting the premise, the conclusion is doubtful. → While accepting the premise, I question the conclusion. The introductory clause needs a subject capable of accepting the premise.
+A lottery gives comparable applicants an equal chance and leaves little scope for personal preference. Its neutrality is less convincing when one ensemble can rehearse in any room and another needs the building’s only accessible piano. Drawing that room first may leave the second ensemble unable to practise while an equivalent room stands empty. Allocate facilities with no usable substitute first, then draw lots among applicants whose remaining options are genuinely interchangeable.
+The principle survives for equivalent choices after a minimum access condition has been met.
+The boundary case challenges the reasoning rather than changing the subject.|The revision preserves a useful claim and specifies its limits.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+lottery gives comparable applicants equal chance leaves scope personal preference neutrality less

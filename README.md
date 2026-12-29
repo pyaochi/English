@@ -84,6 +84,14 @@ to check content, scoring, scheduling and privacy.
 
 ## Reading comprehension
 
+The [reading library](https://pyaochi.github.io/English/#reading) includes
+500 exercises and 2,042 scored questions: 18 original papers and 482 reading
+workshops. The four IELTS workshops are counted separately. New A1–A2
+activities use everyday texts. B1–C2 archive questions use historical
+Wikipedia excerpts via SQuAD 1.1, adapted under [CC BY-SA 4.0](static/reading-credits.txt).
+Archive levels are estimates. Automated checks establish evidence locations,
+not the accuracy of every source sentence or the suitability of every alternative.
+
 The [Reading Comprehension Center](http://127.0.0.1:8000/reading/) offers
 18 original passages, 114 questions and ten worked reading strategies.
 Each level from A1 to C2 includes a short (3 questions), medium (6) and
@@ -107,7 +115,12 @@ lessons remain available under `/reading/lessons/`. Run
 ## Writing development
 
 Open the [Writing Development Center](http://127.0.0.1:8000/writing/) for
-26 guided assignments, four each at A1–B2 and five each at C1–C2 after expansion. The original course
+300 guided assignments after expansion, also available in the [public writing
+library](https://pyaochi.github.io/English/#writing). The new tasks include
+short replies, reports, proposals, evidence analysis and literary writing.
+Migration 0034 adds grammar notes, sample analysis and review criteria to the
+18 original tasks. Keep `learning/content/writing_notes_v1.txt` with it.
+The original course
 lessons are linked under `/writing/lessons/`. Each assignment includes
 instruction, a task, a template, vocabulary guidance, a worked correction
 and an original sample. The editor starts with the latest version. Open

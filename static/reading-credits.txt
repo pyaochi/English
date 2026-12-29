@@ -1,0 +1,19 @@
+English Mastery • Archive reading practice
+
+The numbered encyclopedia extracts and adapted questions in archive-* are
+licensed under Creative Commons Attribution-ShareAlike 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Source: Wikipedia contributors, via SQuAD 1.1, Pranav Rajpurkar, Jian Zhang,
+Konstantin Lopyrev and Percy Liang (2016), training and development sets.
+https://rajpurkar.github.io/SQuAD-explorer/
+https://aclanthology.org/D16-1264/
+
+Article links accompany the exercises. See the article history for authors.
+Source article URLs and original question IDs, indexed by exercise:
+https://github.com/pyaochi/English/blob/main/learning/content/plus/reading/sources.tsv
+
+Changes: selection, sentence numbering, learning objectives, multiple choice
+and evidence-location tasks, distractors, vocabulary questions and feedback.
+These are historical extracts; use the text as the basis for answers. Some
+figures, names and institutional arrangements may have changed.

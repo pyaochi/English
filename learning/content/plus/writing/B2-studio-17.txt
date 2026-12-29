@@ -1,0 +1,119 @@
+studio-161|361|Visitors per opening hour|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Library visits rose from 300 to 360 a day when opening hours rose from six to eight. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+daily, visits, rose, timetable, changed, however, library
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+Daily visits rose by 60 after the timetable changed. However, the library received 45 visitors per opening hour, down from 50. Longer hours may have spread the same demand more thinly. Count unique visitors and record arrivals during the two additional hours before deciding whether the new timetable reaches a wider audience.
+Dividing each total by its own opening hours reverses the direction of the comparison.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+daily visits rose timetable changed however library received visitors opening hour longer
+
+studio-162|362|The smaller bus|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+A route carried 30 passengers in 50 seats on Monday and 27 in 30 seats on Tuesday. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+share, seats, occupied, rose, monday, tuesday, although
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The share of seats occupied rose from 60% on Monday to 90% on Tuesday, although three fewer people travelled. The smaller bus explains why the figures move in opposite directions. Record how many people are left waiting at each stop over several weeks before deciding whether 30 seats are sufficient.
+Occupancy and passenger numbers answer different questions about the service.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+share seats occupied rose monday tuesday although three fewer people travelled smaller
+
+studio-163|363|Fewer returns|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+A store recorded 20 returns from 400 sales in May and 18 from 300 in June. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+number, returns, fell, june, return, rate, increased
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The number of returns fell by two in June, yet the return rate increased from 5% to 6% of sales. Lower sales make the raw count a poor guide to product quality. Compare return rates for the same product lines and allow customers the same amount of time to return each purchase.
+The recommendation controls for both product mix and follow-up time.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+number returns fell june return rate increased sales lower count poor guide
+
+studio-164|364|Newsletter reach|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+A newsletter went from 500 subscribers and 200 opens to 800 subscribers and 240 opens. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+forty, subscribers, opened, second, newsletter, proportion, opening
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+Forty more subscribers opened the second newsletter, but the proportion opening it fell from 40% to 30%. The mailing list grew faster than the readership. New subscribers may be less familiar with the sender. Compare the behaviour of new and existing readers over the next three issues before changing the subject line.
+The proposed comparison tests a possible explanation without treating it as fact.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+forty subscribers opened second newsletter proportion opening fell mailing list grew faster
+
+studio-165|365|Delivery delays|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Average delivery time dropped from five days to four. Late orders rose from eight to twelve. Order totals are missing. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+average, delivery, faster, number, late, orders, rose
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The average delivery was a day faster, while the number of late orders rose by half. These figures can both be accurate if most orders arrive sooner but a few take much longer. Without order totals we cannot compare late delivery rates. Record the proportion missing the promised date in each period.
+The paragraph distinguishes mean delivery time from the probability of missing a deadline.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+average delivery faster number late orders rose half figures accurate most arrive
+
+studio-166|366|Less waste per meal|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+A canteen served 100 meals and discarded 10 kg on Monday, then served 150 and discarded 12 kg on Friday. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+total, waste, increased, kilograms, meal, fell, grams
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+Total waste increased by two kilograms, but waste per meal fell from 100 grams to 80. Friday’s larger crowd explains why lower waste per serving could still produce a heavier bin. Compare days with similar menus and separate kitchen scraps from food left on plates before changing portion sizes.
+Converting both weights to grams produces a useful measure per serving.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+total waste increased kilograms meal fell grams larger crowd explains lower serving
+
+studio-167|367|The workshop waiting list|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Bookings grew from 24 to 36 when capacity rose from 20 to 32. Each person booked once. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+bookings, increased, half, workshop, gained, twelve, places
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+Bookings increased by half and the workshop gained twelve places. Even so, four applicants were left without seats in each round. The figures exclude anyone who saw a full session and decided against applying. Keep the waiting list open after seats fill and count requests for an alternative date.
+The gap between bookings and capacity remains four despite the larger event.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+bookings increased half workshop gained twelve places even four applicants left without
+
+studio-168|368|Recycling collections|45
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Two streets produced 240 kg from 80 households and 300 kg from 120 households in the same week. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+second, street, supplied, kilograms, recycling, overall, household
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The second street supplied 60 kilograms more recycling overall. Per household, however, it supplied only 2.5 kilograms against the first street’s three. Household size could affect the comparison. Record the number of residents and the proportion of households putting bins out before drawing conclusions about participation.
+The comparison changes when the unit becomes a household.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+second street supplied kilograms recycling overall household however three size affect comparison
+
+studio-169|369|The changing survey|45
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Satisfaction rose from 70% of 100 respondents to 80% of 50 respondents after a new survey link. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+satisfaction, figure, rose, percentage, points, respondents, expressed
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The satisfaction figure rose by ten percentage points, but only 40 respondents expressed satisfaction in the second survey, compared with 70 in the first. The new link may have reached a different group. Send both versions to comparable samples and record how many invitations produce a response.
+Percentage points describe the change in shares while counts show the smaller sample.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+satisfaction figure rose percentage points respondents expressed second survey compared link reached
+
+studio-170|370|More evening appointments|50
+Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+A clinic added 20 evening slots. Unused appointments rose from 10 of 100 to 12 of 120. Write the results paragraph of a briefing. Compare the figures, explain a limitation and recommend a further measurement.
+Comparison with units\nInterpretation and limit\nNext measurement
+clinic, filled, appointments, change, although, slots, went
+Use by for a change and to for a final value. Use may or might for a possible explanation.
+Sales rose with ten units. → Sales rose by ten units. By introduces the size of a change.
+The clinic filled 108 appointments after the change, up from 90. Although two more slots went unused, the unused share stayed at 10%. These totals do not show whether people switched from daytime appointments. Track first-time visitors and ask evening users whether they could have attended during the day.
+The proposed question measures additional access rather than a simple shift in timing.
+The calculations and units match the data.|A specific follow-up addresses the uncertainty.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+clinic filled appointments change although slots went unused share stayed totals show

@@ -4,6 +4,7 @@ from unittest.mock import patch
 from django.contrib.auth import get_user_model
 from django.test import TestCase
 from django.utils import timezone
+from django.utils.html import escape
 
 from .expansion import load, records
 from .models import (ExamResult, LessonProgress, StudySet, VocabularyEntry,
@@ -111,7 +112,7 @@ class ExpansionTests(TestCase):
                 self.assertEqual(load(series,level), (count,0))
         for task in WritingTask.objects.filter(slug__startswith="plus-"):
             url = f"/writing/{task.slug}/"
-            self.assertContains(self.client.get(url), task.analysis)
+            self.assertContains(self.client.get(url), escape(task.analysis))
             page = self.client.post(url, {"action":"review","body":task.sample},follow=True)
             self.assertEqual(set(page.context["report"]["areas"]),set(AREAS))
             self.assertEqual(page.context["report"]["changes"],[])
@@ -138,12 +139,12 @@ class ExpansionTests(TestCase):
         self.assertEqual(StudyMinute.objects.count(), 1)
         for unit in StudySet.objects.exclude(series="course"):
             url = f"/workshop/{unit.lesson.key}/"
-            self.assertContains(self.client.get(url), unit.lesson.title)
+            self.assertContains(self.client.get(url), escape(unit.lesson.title))
             items = list(unit.test.items.all())
             data = {str(i.pk): i.question.answers.get(correct=True).pk for i in items}
             data[str(items[0].pk)] = items[0].question.answers.filter(correct=False).first().pk
             response = self.client.post(url, data)
-            self.assertContains(response, items[0].question.explanation)
+            self.assertContains(response, escape(items[0].question.explanation))
             self.assertContains(self.client.get(f"/workshops/{unit.series}/"), "Try again")
         self.assertFalse(XPEvent.objects.exists())
         response = self.client.get("/insights/")

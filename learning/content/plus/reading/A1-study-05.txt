@@ -1,0 +1,109 @@
+local-041|Rooms and directions|A quiet place to study|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Start at the school gate. Turn right and go past the science room. Take the next door on the left. You are now in the reading room. Please turn off your phone.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+A quiet place to study — Where does the route begin?|At the school gate~At the bus stop|Start at the school gate.|This is the point from which the instructions begin.
+A quiet place to study — What should you pass on the way?|The science room~The office|Turn right and go past the science room.|The landmark is on the way rather than the final stop.
+A quiet place to study — Where does the route end?|In the reading room~In the sports hall|You are now in the reading room.|This is the destination reached by following the route.
+A quiet place to study — What is the phone rule?|Switch it off.~Call a friend.|turn off your phone|A quiet room is needed for study.
+
+local-042|Rooms and directions|The desk for tickets|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+From the main entrance, walk straight ahead. Go past the gift shop. Stop at the window with a star. This is the ticket desk. Children under five go in free.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+The desk for tickets — Where does the route begin?|The main entrance~The side entrance|From the main entrance, walk straight ahead.|This is the point from which the instructions begin.
+The desk for tickets — What should you pass on the way?|The gift shop~The cinema|Go past the gift shop.|The landmark is on the way rather than the final stop.
+The desk for tickets — Where does the route end?|The ticket desk~The snack bar|This is the ticket desk.|This is the destination reached by following the route.
+The desk for tickets — Which child can enter free?|A four-year-old~A six-year-old|under five|Four is below the limit of five.
+
+local-043|Rooms and directions|Water for your bottle|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Begin at the red tent. Walk along the path past the big rock. Look for a blue sign. The path ends at the water tap. Use your own bottle.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Water for your bottle — Where does the route begin?|At the red tent~At the lake|Begin at the red tent.|This is the point from which the instructions begin.
+Water for your bottle — What should you pass on the way?|The big rock~The small shop|Walk along the path past the big rock.|The landmark is on the way rather than the final stop.
+Water for your bottle — Where does the route end?|At the water tap~At the car park|The path ends at the water tap.|This is the destination reached by following the route.
+Water for your bottle — What must walkers supply?|A bottle~A blue sign|Use your own bottle|The tap supplies water, not containers.
+
+local-044|Rooms and directions|Finding the lift|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Leave the café by the back door. Walk past the flower shop and look to your right. You are at the lift to the roof garden. Press the green button.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Finding the lift — Where does the route begin?|The café~The bank|Leave the café by the back door.|This is the point from which the instructions begin.
+Finding the lift — What should you pass on the way?|The flower shop~The hotel|Walk past the flower shop and look to your right.|The landmark is on the way rather than the final stop.
+Finding the lift — Where does the route end?|At the lift~At the stairs|You are at the lift to the roof garden.|This is the destination reached by following the route.
+Finding the lift — Which button takes you up?|Green~Red|Press the green button|This instruction comes after finding the lift.
+
+local-045|Rooms and directions|Lunch in the park|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Meet me by the large clock. From there we walk past the duck pond. The path goes down to the picnic tables. I have a table for four there.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Lunch in the park — Where does the route begin?|By the large clock~By the small bridge|Meet me by the large clock.|This is the point from which the instructions begin.
+Lunch in the park — What should you pass on the way?|The duck pond~The tennis courts|From there we walk past the duck pond.|The landmark is on the way rather than the final stop.
+Lunch in the park — Where does the route end?|The picnic tables~The town hall|The path goes down to the picnic tables.|This is the destination reached by following the route.
+Lunch in the park — How many people can sit together?|Four~Two|a table for four|The number describes places at the table.
+
+local-046|Rooms and directions|Picking up a parcel|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Start inside the post office. Go past the stamp counter and turn left. The last door takes you to the parcel room. Show your card here.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Picking up a parcel — Where does the route begin?|Inside the post office~Inside the library|Start inside the post office.|This is the point from which the instructions begin.
+Picking up a parcel — What should you pass on the way?|The stamp counter~The bus station|Go past the stamp counter and turn left.|The landmark is on the way rather than the final stop.
+Picking up a parcel — Where does the route end?|To the parcel room~To the staff kitchen|The last door takes you to the parcel room.|This is the destination reached by following the route.
+Picking up a parcel — What must you show?|A card~A stamp|Show your card|The card is needed in the parcel room.
+
+local-047|Rooms and directions|Meet the dancers|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Your walk starts in the hotel lobby. Go outside and pass the old fountain. Follow the music down the steps. You will be in the town square. The show is free.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Meet the dancers — Where does the route begin?|In the hotel lobby~In the station|Your walk starts in the hotel lobby.|This is the point from which the instructions begin.
+Meet the dancers — What should you pass on the way?|The old fountain~The bus stop|Go outside and pass the old fountain.|The landmark is on the way rather than the final stop.
+Meet the dancers — Where does the route end?|In the town square~In the hotel bar|You will be in the town square.|This is the destination reached by following the route.
+Meet the dancers — How much is the performance?|Nothing~Five pounds|The show is free|Free here means visitors do not pay.
+
+local-048|Rooms and directions|An afternoon swim|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+From the changing rooms, follow the green line. Go past the small pool. The line ends at the outdoor pool. Leave your shoes on the shelf before you go in.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+An afternoon swim — Where does the route begin?|The changing rooms~The street|From the changing rooms, follow the green line.|This is the point from which the instructions begin.
+An afternoon swim — What should you pass on the way?|The small pool~The café|Go past the small pool.|The landmark is on the way rather than the final stop.
+An afternoon swim — Where does the route end?|At the outdoor pool~At the showers|The line ends at the outdoor pool.|This is the destination reached by following the route.
+An afternoon swim — What should stay on the shelf?|Shoes~Towels|Leave your shoes on the shelf|Remove footwear before entering the pool area.
+
+local-049|Rooms and directions|Return the tools|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Begin at the garden gate. Carry the tools past the apple trees. Turn left at the wall. You have reached the tool shed. Hang the tools on the hooks.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+Return the tools — Where does the route begin?|At the garden gate~At the kitchen door|Begin at the garden gate.|This is the point from which the instructions begin.
+Return the tools — What should you pass on the way?|The apple trees~The front desk|Carry the tools past the apple trees.|The landmark is on the way rather than the final stop.
+Return the tools — Where does the route end?|The tool shed~The animal house|You have reached the tool shed.|This is the destination reached by following the route.
+Return the tools — What should you do with the tools at the end?|Hang them up.~Put them on the floor.|on the hooks|Hooks hold the tools off the floor.
+
+local-050|Rooms and directions|The art table|Directions
+Trace a route using starting points and landmarks.
+Read the directions. Mark the words that tell you what happened or what to do.
+Start by the classroom door. Walk past the book shelves and turn at the window. At the end you will be at the art table. Pick up one brush each.
+pass: go by a place and continue
+Use the details in the text. Read the last question carefully before choosing.
+The art table — Where does the route begin?|By the classroom door~By the stairs|Start by the classroom door.|This is the point from which the instructions begin.
+The art table — What should you pass on the way?|The book shelves~The school gate|Walk past the book shelves and turn at the window.|The landmark is on the way rather than the final stop.
+The art table — Where does the route end?|At the art table~At the teacher’s desk|At the end you will be at the art table.|This is the destination reached by following the route.
+The art table — How many brushes should each person take?|One~Two|one brush each|Each person gets a single brush.

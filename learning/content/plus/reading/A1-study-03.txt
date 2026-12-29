@@ -1,0 +1,109 @@
+local-021|People and pets|A shy visitor|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+My little cousin Pia is here for the day. She is in the playroom. She does not know the other children. Please play a game with her. She likes cards. Lunch is ready at twelve.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+A shy visitor — Who is this note about?|Pia~Lina|My little cousin Pia is here for the day.|The name identifies who needs your help.
+A shy visitor — Where is this person or animal now?|In the playroom~In the garden|She is in the playroom.|The place phrase answers where to find them now.
+A shy visitor — What does the note ask you to do?|Play a game with her~Give her lunch|Please play a game with her.|Look at the action requested of the reader, rather than the background details.
+A shy visitor — How should you help the visitor feel welcome?|Include her in an activity.~Leave her by herself.|She does not know the other children|A shared game gives her a way to join in.
+
+local-022|People and pets|The old cat|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Our cat Pepper is asleep under the table. His food is in the blue bowl. Please fill his water bowl when he wakes up. He drinks a lot on hot days.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+The old cat — Who is this note about?|Pepper~Salt|Our cat Pepper is asleep under the table.|The name identifies who needs your help.
+The old cat — Where is this person or animal now?|Under the table~On the bed|Our cat Pepper is asleep under the table.|The place phrase answers where to find them now.
+The old cat — What does the note ask you to do?|Fill his water bowl~Give him more food|Please fill his water bowl when he wakes up.|Look at the action requested of the reader, rather than the background details.
+The old cat — Does the cat need another meal now?|No~Yes|His food is in the blue bowl|Food is ready. The request concerns water.
+
+local-023|People and pets|Waiting for a lift|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Uncle Ben is at the bus stop with two heavy bags. The last bus has gone. Please drive him home. I have his address if you need it.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+Waiting for a lift — Who is this note about?|Ben~Dan|Uncle Ben is at the bus stop with two heavy bags.|The name identifies who needs your help.
+Waiting for a lift — Where is this person or animal now?|At the bus stop~At the bank|Uncle Ben is at the bus stop with two heavy bags.|The place phrase answers where to find them now.
+Waiting for a lift — What does the note ask you to do?|Drive him home~Buy him a ticket|Please drive him home.|Look at the action requested of the reader, rather than the background details.
+Waiting for a lift — Why is another ticket no help?|There are no more buses.~The bags are empty.|The last bus has gone|Another ticket cannot bring back a bus that has left.
+
+local-024|People and pets|The small rabbit|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+The brown rabbit is called Bean. He is inside the white box. Please give him some grass. He can jump very high, so keep the gate closed.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+The small rabbit — Who is this note about?|Bean~Pea|The brown rabbit is called Bean.|The name identifies who needs your help.
+The small rabbit — Where is this person or animal now?|Inside the white box~Behind the garden gate|He is inside the white box.|The place phrase answers where to find them now.
+The small rabbit — What does the note ask you to do?|Give him some grass~Open the gate|Please give him some grass.|Look at the action requested of the reader, rather than the background details.
+The small rabbit — Why must the gate stay closed?|The rabbit could escape.~The grass needs shade.|He can jump very high|A high jump could take him outside.
+
+local-025|People and pets|Our new neighbour|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Mrs Cruz moved in yesterday. She is in the front garden. Her phone is at home. Please show her the bus stop. She wants to go to town.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+Our new neighbour — Who is this note about?|Cruz~Reyes|Mrs Cruz moved in yesterday.|The name identifies who needs your help.
+Our new neighbour — Where is this person or animal now?|In the front garden~In the lift|She is in the front garden.|The place phrase answers where to find them now.
+Our new neighbour — What does the note ask you to do?|Show her the bus stop~Lend her some money|Please show her the bus stop.|Look at the action requested of the reader, rather than the background details.
+Our new neighbour — Where does the neighbour want to go?|To town~To the kitchen|She wants to go to town|The bus stop is a step on the way.
+
+local-026|People and pets|After the race|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+My brother Ali finished the race. He is by the water table. His feet hurt. Can you take him his other shoes? His bag is on the back seat.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+After the race — Who is this note about?|Ali~Omar|My brother Ali finished the race.|The name identifies who needs your help.
+After the race — Where is this person or animal now?|By the water table~In the car|He is by the water table.|The place phrase answers where to find them now.
+After the race — What does the note ask you to do?|Take him his other shoes~Ask him to run again|Can you take him his other shoes?|Look at the action requested of the reader, rather than the background details.
+After the race — Where can you find the bag?|On the back seat~By the water table|His bag is on the back seat|The bag and the runner are in different places.
+
+local-027|People and pets|Little wings|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Our bird Sky is on the kitchen shelf. She came out this morning. Please close the window before you leave. She likes to sit near the glass.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+Little wings — Who is this note about?|Sky~Sun|Our bird Sky is on the kitchen shelf.|The name identifies who needs your help.
+Little wings — Where is this person or animal now?|On the kitchen shelf~In the cage|Our bird Sky is on the kitchen shelf.|The place phrase answers where to find them now.
+Little wings — What does the note ask you to do?|Close the window~Turn on the fan|Please close the window before you leave.|Look at the action requested of the reader, rather than the background details.
+Little wings — Why close the window?|The bird might fly out.~The bird needs fresh air.|She likes to sit near the glass|An open window near the bird gives her a way out.
+
+local-028|People and pets|First day at the pool|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Our new swimmer Mina is at the front desk. She has her swimsuit and towel. Please show her the changing room. Her class starts soon.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+First day at the pool — Who is this note about?|Mina~Mara|Our new swimmer Mina is at the front desk.|The name identifies who needs your help.
+First day at the pool — Where is this person or animal now?|At the front desk~By the pool|Our new swimmer Mina is at the front desk.|The place phrase answers where to find them now.
+First day at the pool — What does the note ask you to do?|Show her the changing room~Buy her a towel|Please show her the changing room.|Look at the action requested of the reader, rather than the background details.
+First day at the pool — How soon is help needed?|Before class starts~After the lesson ends|Her class starts soon|The swimmer must change before the lesson.
+
+local-029|People and pets|The garden dog|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Our dog Max is behind the house. He has eaten his dinner. Please take him for a short walk. His red lead is next to the door.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+The garden dog — Who is this note about?|Max~Rex|Our dog Max is behind the house.|The name identifies who needs your help.
+The garden dog — Where is this person or animal now?|Behind the house~In the street|Our dog Max is behind the house.|The place phrase answers where to find them now.
+The garden dog — What does the note ask you to do?|Take him for a short walk~Give him another meal|Please take him for a short walk.|Look at the action requested of the reader, rather than the background details.
+The garden dog — Where is the lead?|Next to the door~Beside the food bowl|His red lead is next to the door|This is where to look before walking the dog.
+
+local-030|People and pets|The missing glasses|Care note
+Identify who needs attention and what help to give.
+Read the care note. Mark the words that tell you what happened or what to do.
+Grandpa Sam is in the living room. He wants to read. Please bring his glasses. I saw them on the desk next to his newspaper.
+look after: take care of a person or animal
+Use the details in the text. Read the last question carefully before choosing.
+The missing glasses — Who is this note about?|Sam~Tom|Grandpa Sam is in the living room.|The name identifies who needs your help.
+The missing glasses — Where is this person or animal now?|In the living room~In his bedroom|Grandpa Sam is in the living room.|The place phrase answers where to find them now.
+The missing glasses — What does the note ask you to do?|Bring his glasses~Turn off the light|Please bring his glasses.|Look at the action requested of the reader, rather than the background details.
+The missing glasses — Why does Grandpa need help?|He wants to read.~He wants to cook.|He wants to read|Glasses will help him see the print.

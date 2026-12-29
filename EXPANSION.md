@@ -49,13 +49,13 @@ active grammar items, 1,004 distinct stems before editorial cleanup.
 | In-depth course | 168 | 168 | 432 |
 | Grammar | 1,089 | 1,767 | 0 by count |
 | Vocabulary | 1,880 | 2,000 | 0 by count |
-| Reading | 9 | 27 | 473 |
+| Reading | 482 | 500 | 0 by count |
 | Listening | 11 | 29 | 271 |
-| Writing | 8 | 26 | 274 |
+| Writing | 282 | 300 | 0 by count |
 | Speaking | 8 | 26 | Open |
 | IELTS reading workshops | 4 | 4 | Open |
 
-The 351 published lessons include the existing 183. The 24 comprehension
+The 351 published lessons include the existing 183. The 497 comprehension
 workshops use additional lesson rows for storage and are excluded from that
 total. Course shortfalls by level: A1 0, A2 52, B1 92, B2 97, C1 95, C2 96.
 Migration 0032 and the guides import add independent exercises, solutions and
@@ -163,12 +163,34 @@ and extraction of word combinations require further editorial review. A broader
 category, related word or comparison is indicated when a synonym or direct
 opposite is unavailable. Counts measure inventory, not editorial approval.
 
-Original reading, listening and IELTS packs: 36, 42 and 18 questions respectively.
-Unreviewed passages from `tools/passage_editor.py` are excluded from all counts.
+### Reading and writing release
+
+`tools/import_literacy.py reading` imported 47 packs of ten and one of three.
+There are 120 new A1–A2 everyday texts and 353 B1–C2 historical extracts.
+The 473 additions supply 1,892 questions; the earlier workshops supply 36
+and the original papers 114. Total: 500 passages, 2,042 questions.
+The archive draws on SQuAD 1.1 and Wikipedia contributors under CC BY-SA 4.0.
+See `static/reading-credits.txt` and `learning/content/plus/reading/sources.tsv`.
+Automated selection, adaptation and level estimates require editorial review.
+The question keys and quoted evidence were checked against the source packs.
+
+`tools/import_literacy.py writing` added 27 packs of ten and one of four.
+The 120 beginner replies build on the everyday texts; 154 higher-level tasks
+include briefings, synthesis, reviews, narrative and editing. Migration 0034
+adds teaching notes to the 18 original tasks. All 300 have model responses,
+grammar guidance, revisions, analysis and four review criteria. Short tasks
+practise one writing skill and are not full IELTS simulations.
+
+| Available in Application | A1 | A2 | B1 | B2 | C1 | C2 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Reading | 65 | 64 | 95 | 135 | 94 | 47 | 500 |
+| Writing | 64 | 64 | 44 | 44 | 45 | 39 | 300 |
+
+Original reading, listening and IELTS expansion packs: 36, 42 and 18 questions respectively.
 Each explanation quotes a checked substring of the source. The eleven local
 PCM waveforms contain nonzero samples and run 17–54 seconds. The Windows
 editor utility `tools/workshop_audio.ps1` uses installed SAPI voices.
-Writing and speaking each add one task per level, with further writing at
+The initial writing and speaking packs each add one task per level, with further writing at
 C1 and C2 and further speaking at B1 and B2. New assignments have
 four self-assessment criteria and model analysis. Writing reviews cover nine
 areas with rule-based prompts; they cannot establish meaning or proficiency.

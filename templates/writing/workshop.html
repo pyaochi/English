@@ -4,7 +4,7 @@
 <p class="intro">{{ task.level_id }} · Aim for about {{ task.target }} words</p>
 <div class="workbench">
   <article class="panel write-box">
-    <h2>How to write it</h2><p>{{ task.lesson }}</p>
+    {% if task.lesson not in task.prompt %}<h2>How to write it</h2><p>{{ task.lesson }}</p>{% endif %}
     <div class="notice"><h3>Your assignment</h3><p>{{ task.prompt }}</p></div>
     <details><summary>Writing template</summary><p class="manuscript" id="outline">{{ task.template }}</p>
       <button type="button" id="insert" hidden>Insert into empty editor →</button>

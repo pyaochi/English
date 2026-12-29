@@ -1,0 +1,109 @@
+local-061|Plans that changed|A night under the stars|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+We wanted to camp beside the lake. We even borrowed a tent. Then we heard that the road to the lake was closed. My cousin still has a spare room, so we will sleep at her house instead. We can walk to the lake in the morning.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+A night under the stars — What was the original plan?|Camp beside the lake~Stay with my cousin|We wanted to camp beside the lake.|This intention comes before the change of plan.
+A night under the stars — Why did the plan change?|The road to the lake was closed~Our tent was too small|Then we heard that the road to the lake was closed.|This circumstance makes the original plan difficult or impossible.
+A night under the stars — What is the new plan?|Sleep at her house~Go home early|My cousin still has a spare room, so we will sleep at her house instead.|This decision replaces the earlier plan.
+A night under the stars — Can the group still see the lake?|Yes, on foot~No, the whole area is closed|walk to the lake|The road closure affects the journey by vehicle.
+
+local-062|Plans that changed|Saturday soup|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+Our cooking class was going to make pumpkin soup. Unfortunately, the market had no pumpkins. One stall had lovely carrots at half price. We decided to cook carrot soup. We still need the large pots, but we can leave the pumpkin recipes at home.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+Saturday soup — What was the original plan?|Make pumpkin soup~Bake a cake|Our cooking class was going to make pumpkin soup.|This intention comes before the change of plan.
+Saturday soup — Why did the plan change?|The market had no pumpkins~The oven was broken|Unfortunately, the market had no pumpkins.|This circumstance makes the original plan difficult or impossible.
+Saturday soup — What is the new plan?|Cook carrot soup~Cancel the lesson|We decided to cook carrot soup.|This decision replaces the earlier plan.
+Saturday soup — Which equipment is still needed?|Large pots~A cake tin|still need the large pots|Changing the vegetable does not change the cooking method.
+
+local-063|Plans that changed|The school paper|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+The editors planned to print the paper on Friday. On Thursday we found that two pages were missing. The writers need the weekend to finish them. We will publish on Monday. The sports results will still appear online on Friday.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+The school paper — What was the original plan?|Print the paper on Friday~Share a video|The editors planned to print the paper on Friday.|This intention comes before the change of plan.
+The school paper — Why did the plan change?|Two pages were missing~The printer was out of ink|On Thursday we found that two pages were missing.|This circumstance makes the original plan difficult or impossible.
+The school paper — What is the new plan?|Publish on Monday~Leave two pages blank|We will publish on Monday.|This decision replaces the earlier plan.
+The school paper — What will appear on time?|Online sports results~The printed paper|sports results will still appear online on Friday|The delay affects print and the online results differently.
+
+local-064|Plans that changed|The birthday surprise|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+Originally we hoped to take Dad to a café. Mum rang to book a table, but the café was full. Instead we will cook his favourite meal. Please come early to help. Dad will be back from his walk at five.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+The birthday surprise — What was the original plan?|Take Dad to a café~Give Dad a watch|Originally we hoped to take Dad to a café.|This intention comes before the change of plan.
+The birthday surprise — Why did the plan change?|The café was full~Dad was at work|Mum rang to book a table, but the café was full.|This circumstance makes the original plan difficult or impossible.
+The birthday surprise — What is the new plan?|Cook his favourite meal~Order food from the café|Instead we will cook his favourite meal.|This decision replaces the earlier plan.
+The birthday surprise — Why should helpers arrive before five?|Dad will return then.~The café opens then.|back from his walk at five|Preparing early protects the surprise.
+
+local-065|Plans that changed|A different way to work|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+My plan for June was to cycle to work. I tested the route last week and found that the bridge had no space for bikes. Until the new path opens, I will take the train. The station has a safe path from my house.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+A different way to work — What was the original plan?|Cycle to work~Drive to work|My plan for June was to cycle to work.|This intention comes before the change of plan.
+A different way to work — Why did the plan change?|The bridge had no space for bikes~The office had no bike parking|I tested the route last week and found that the bridge had no space for bikes.|This circumstance makes the original plan difficult or impossible.
+A different way to work — What is the new plan?|Take the train~Work from home|Until the new path opens, I will take the train.|This decision replaces the earlier plan.
+A different way to work — How long is the new arrangement expected to last?|Until the new path opens~For exactly one day|Until the new path opens|The plan depends on a future improvement.
+
+local-066|Plans that changed|The outdoor lesson|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+The class expected to study birds in the woods. The guide called because high winds made the woods unsafe. We will watch birds from the visitor centre instead. It has large windows and a good view of the lake. Bring your notebooks as usual.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+The outdoor lesson — What was the original plan?|Study birds in the woods~Draw plants in the garden|The class expected to study birds in the woods.|This intention comes before the change of plan.
+The outdoor lesson — Why did the plan change?|High winds made the woods unsafe~The birds had all left|The guide called because high winds made the woods unsafe.|This circumstance makes the original plan difficult or impossible.
+The outdoor lesson — What is the new plan?|Watch birds from the visitor centre~Do a maths test|We will watch birds from the visitor centre instead.|This decision replaces the earlier plan.
+The outdoor lesson — Which feature makes the new location suitable?|Large windows~A computer lab|large windows and a good view|The class can observe birds from indoors.
+
+local-067|Plans that changed|Saving the play|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+Our group wanted to perform in the main hall. We discovered that the roof needed repairs. The library has offered us space, so we can stage two smaller shows. Each show will have half the usual audience. Your ticket is still valid, but you must choose a time.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+Saving the play — What was the original plan?|Perform in the main hall~Sell tickets online|Our group wanted to perform in the main hall.|This intention comes before the change of plan.
+Saving the play — Why did the plan change?|The roof needed repairs~Our lead actor was ill|We discovered that the roof needed repairs.|This circumstance makes the original plan difficult or impossible.
+Saving the play — What is the new plan?|Stage two smaller shows~Move the play outside|The library has offered us space, so we can stage two smaller shows.|This decision replaces the earlier plan.
+Saving the play — What must existing ticket holders do?|Choose a performance time~Buy a new ticket|you must choose a time|There are now two shows, so one time must be selected.
+
+local-068|Plans that changed|A delayed delivery|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+The shop promised to deliver my desk on Tuesday. The driver called to say that his van had broken down. I need a desk before Wednesday. My neighbour has a large car, so we will collect it ourselves. The shop has agreed to return the delivery fee.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+A delayed delivery — What was the original plan?|Deliver my desk on Tuesday~Repair my chair|The shop promised to deliver my desk on Tuesday.|This intention comes before the change of plan.
+A delayed delivery — Why did the plan change?|His van had broken down~He had lost the address|The driver called to say that his van had broken down.|This circumstance makes the original plan difficult or impossible.
+A delayed delivery — What is the new plan?|Collect it ourselves~Wait until Friday|My neighbour has a large car, so we will collect it ourselves.|This decision replaces the earlier plan.
+A delayed delivery — What cost will the customer recover?|Delivery~The full price of the desk|return the delivery fee|The customer is still buying the desk.
+
+local-069|Plans that changed|The quiet carriage|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+We agreed to practise our talk on the train. After taking our seats, we noticed that we were in a quiet carriage. We should respect the other passengers. We will rehearse at the station café and spend the journey reading our notes.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+The quiet carriage — What was the original plan?|Practise our talk on the train~Write our talk at home|We agreed to practise our talk on the train.|This intention comes before the change of plan.
+The quiet carriage — Why did the plan change?|We were in a quiet carriage~We had lost our notes|After taking our seats, we noticed that we were in a quiet carriage.|This circumstance makes the original plan difficult or impossible.
+The quiet carriage — What is the new plan?|Rehearse at the station café~Speak loudly on the train|We will rehearse at the station café and spend the journey reading our notes.|This decision replaces the earlier plan.
+The quiet carriage — What can the pair do during the journey?|Read silently~Practise aloud|spend the journey reading our notes|Reading respects the rules of the carriage.
+
+local-070|Plans that changed|The evening class|Update
+Distinguish an earlier plan from a new decision and its cause.
+Read the update. Mark the words that tell you what happened or what to do.
+The college planned to start class at six. Several students explained that their shift ends at six. From next week the teacher will begin half an hour later. The lesson will still last an hour, so please check the time of your bus home.
+instead: in place of the earlier choice
+Use the details in the text. Read the last question carefully before choosing.
+The evening class — What was the original plan?|Start class at six~End the course in June|The college planned to start class at six.|This intention comes before the change of plan.
+The evening class — Why did the plan change?|Their shift ends at six~The classroom is too small|Several students explained that their shift ends at six.|This circumstance makes the original plan difficult or impossible.
+The evening class — What is the new plan?|Begin half an hour later~Teach on Sunday|From next week the teacher will begin half an hour later.|This decision replaces the earlier plan.
+The evening class — When will the revised class finish?|Seven thirty~Seven|lesson will still last an hour|Six plus thirty minutes gives a six-thirty start. Add an hour.

@@ -1,0 +1,109 @@
+local-101|Reports from local events|The book exchange|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We expected mostly adult books at the exchange. In fact, children’s stories filled two tables. Some visitors could not reach the books at the back. Next time we will use lower tables so young readers can choose for themselves. We gave the remaining books to a local school.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The book exchange — What did the organisers expect?|Mostly adult books~Mostly picture books|We expected mostly adult books at the exchange.|The organisers describe their expectation before seeing the actual result.
+The book exchange — What happened on the day?|Children’s stories filled two tables~There were no stories|In fact, children’s stories filled two tables.|This observation describes what actually happened at the event.
+The book exchange — What will they change next time?|Use lower tables~Remove all children’s books|Next time we will use lower tables so young readers can choose for themselves.|This proposal responds to the experience on the day.
+The book exchange — Who received the remaining books?|A local school~A furniture shop|remaining books to a local school|The remaining books were donated after the exchange.
+
+local-102|Reports from local events|Music by the canal|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+The team expected a quiet afternoon. Instead, the seats filled in ten minutes. Families listened from the path, which made walking difficult. The organisers will move the stage to a wider area next year. They still want people on boats to hear the music.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+Music by the canal — What did the organisers expect?|A quiet afternoon~A long queue|The team expected a quiet afternoon.|The organisers describe their expectation before seeing the actual result.
+Music by the canal — What happened on the day?|The seats filled in ten minutes~The band did not arrive|Instead, the seats filled in ten minutes.|This observation describes what actually happened at the event.
+Music by the canal — What will they change next time?|Move the stage to a wider area~Close the path all day|The organisers will move the stage to a wider area next year.|This proposal responds to the experience on the day.
+Music by the canal — Why did walkers have trouble?|Families stood on the path.~The boats stopped moving.|Families listened from the path|Standing listeners used space that walkers needed.
+
+local-103|Reports from local events|The clothes swap|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We thought most visitors would bring coats. In the end shoes were the most common item. People spent a long time looking for the right size. We plan to mark sizes on separate shelves at the next swap. A local shop has offered to give us labels.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The clothes swap — What did the organisers expect?|Most visitors would bring coats~No one would bring clothes|We thought most visitors would bring coats.|The organisers describe their expectation before seeing the actual result.
+The clothes swap — What happened on the day?|Shoes were the most common item~Coats covered every table|In the end shoes were the most common item.|This observation describes what actually happened at the event.
+The clothes swap — What will they change next time?|Mark sizes on separate shelves~Stop accepting shoes|We plan to mark sizes on separate shelves at the next swap.|This proposal responds to the experience on the day.
+The clothes swap — Who offered materials for sorting?|A local shop~A dance group|A local shop has offered|The shop will supply labels for the shelves.
+
+local-104|Reports from local events|The hill walk|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+Our guides expected a two-hour walk. The group took three hours because everyone stopped for photos at the top. Nobody wanted to miss the view. For the next walk we will add a photo break and tell families the later finish time before they book.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The hill walk — What did the organisers expect?|A two-hour walk~A full day outside|Our guides expected a two-hour walk.|The organisers describe their expectation before seeing the actual result.
+The hill walk — What happened on the day?|Took three hours~Finished in one hour|The group took three hours because everyone stopped for photos at the top.|This observation describes what actually happened at the event.
+The hill walk — What will they change next time?|Add a photo break~Ban cameras|For the next walk we will add a photo break and tell families the later finish time before they book.|This proposal responds to the experience on the day.
+The hill walk — How much longer did the walk take than expected?|One hour~Three hours|took three hours|The actual three hours exceeded the planned two by one hour.
+
+local-105|Reports from local events|The repair table|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We expected small radios and clocks at our repair event. Surprisingly, most people brought lamps. We had few spare bulbs, so several people left without a working lamp. The team will ask visitors what they plan to bring next time. This will help us choose parts in advance.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The repair table — What did the organisers expect?|Small radios and clocks~Mostly bicycles|We expected small radios and clocks at our repair event.|The organisers describe their expectation before seeing the actual result.
+The repair table — What happened on the day?|Most people brought lamps~No one came|Surprisingly, most people brought lamps.|This observation describes what actually happened at the event.
+The repair table — What will they change next time?|Ask visitors what they plan to bring~Accept only radios|The team will ask visitors what they plan to bring next time.|This proposal responds to the experience on the day.
+The repair table — Why did some lamps stay broken?|There were too few bulbs.~Nobody brought lamps.|few spare bulbs|The missing parts prevented some repairs.
+
+local-106|Reports from local events|The soup stand|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+At the winter fair we planned for fifty bowls. In practice we ran out before noon. A group of walkers had arrived early and bought soup for the whole team. Next year we will take group orders in advance. People coming alone can still buy a bowl on the day.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The soup stand — What did the organisers expect?|Fifty bowls~A hundred bowls|At the winter fair we planned for fifty bowls.|The organisers describe their expectation before seeing the actual result.
+The soup stand — What happened on the day?|We ran out before noon~We had forty bowls left|In practice we ran out before noon.|This observation describes what actually happened at the event.
+The soup stand — What will they change next time?|Take group orders in advance~Serve only after noon|Next year we will take group orders in advance.|This proposal responds to the experience on the day.
+The soup stand — Will individual visitors still be served?|Yes~No|People coming alone can still buy a bowl|Advance group orders leave the individual option open.
+
+local-107|Reports from local events|A morning of games|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We thought the youngest children would need help. On the day the children taught their parents the rules. Some parents wanted to practise before playing for points. Next time we will begin with a practice round. The children have offered to explain the rules again.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+A morning of games — What did the organisers expect?|The youngest children would need help~The parents would leave early|We thought the youngest children would need help.|The organisers describe their expectation before seeing the actual result.
+A morning of games — What happened on the day?|The children taught their parents the rules~Nobody understood the games|On the day the children taught their parents the rules.|This observation describes what actually happened at the event.
+A morning of games — What will they change next time?|Begin with a practice round~Send everyone home early|Next time we will begin with a practice round.|This proposal responds to the experience on the day.
+A morning of games — Why add practice time?|Parents want to learn before scoring starts.~The children dislike games.|practise before playing for points|Practice lets new players learn without a penalty.
+
+local-108|Reports from local events|The empty car park|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We expected many visitors to drive to the fair. Actually most people came by bicycle. There were plenty of car spaces, but bikes stood against the entrance. Next time we will provide more bike stands. This should leave the gate clear for everyone.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The empty car park — What did the organisers expect?|Many visitors to drive~All visitors to walk|We expected many visitors to drive to the fair.|The organisers describe their expectation before seeing the actual result.
+The empty car park — What happened on the day?|Most people came by bicycle~Every car space was full|Actually most people came by bicycle.|This observation describes what actually happened at the event.
+The empty car park — What will they change next time?|Provide more bike stands~Charge people to walk|Next time we will provide more bike stands.|This proposal responds to the experience on the day.
+The empty car park — What should be easier after the change?|Entering through the gate~Finding a car for sale|leave the gate clear|Stands should keep bicycles away from the entrance.
+
+local-109|Reports from local events|The language café|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+We expected everyone to speak in pairs. Once the event started, large groups formed around the tables. Some learners had little time to speak. Next month we will limit each table to four people and change partners twice. We hope everyone gets a longer turn.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The language café — What did the organisers expect?|Everyone to speak in pairs~People to study alone|We expected everyone to speak in pairs.|The organisers describe their expectation before seeing the actual result.
+The language café — What happened on the day?|Large groups formed around the tables~Visitors stayed silent|Once the event started, large groups formed around the tables.|This observation describes what actually happened at the event.
+The language café — What will they change next time?|Limit each table to four people~Remove all the tables|Next month we will limit each table to four people and change partners twice.|This proposal responds to the experience on the day.
+The language café — How often will learners move to a new partner?|Twice~Four times|change partners twice|Four refers to people per table, not changes of partner.
+
+local-110|Reports from local events|The seed library|Event report
+Separate an expectation from an observed result and a future action.
+Read the event report. Mark the words that tell you what happened or what to do.
+Our volunteers expected vegetable seeds to go first. Instead flower seeds disappeared first. Several visitors wanted plants for window boxes. Next spring we will prepare more small flower packs. We will also print a short guide to growing plants in small spaces.
+organisers: people who plan and run an event
+Use the details in the text. Read the last question carefully before choosing.
+The seed library — What did the organisers expect?|Vegetable seeds to go first~No interest in vegetables|Our volunteers expected vegetable seeds to go first.|The organisers describe their expectation before seeing the actual result.
+The seed library — What happened on the day?|Flower seeds disappeared first~Only tomato seeds were taken|Instead flower seeds disappeared first.|This observation describes what actually happened at the event.
+The seed library — What will they change next time?|Prepare more small flower packs~Give away only vegetables|Next spring we will prepare more small flower packs.|This proposal responds to the experience on the day.
+The seed library — Why offer a guide for small spaces?|Visitors grow plants in window boxes.~The school garden is closing.|plants for window boxes|A window box has less space than a garden.

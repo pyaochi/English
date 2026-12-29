@@ -1,0 +1,119 @@
+studio-191|391|The lunch queue|60
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+A school has one long lunch queue. A second counter can serve only cold meals. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+weeks, open, separate, cold, lunch, counter, sitting
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+For two weeks, open a separate cold lunch counter for the first sitting. Compare waiting times with those recorded on the same weekdays last month. Keep the counter if the typical wait falls by three minutes and hot meals still reach the last pupils before the bell. Record both queues so a delay cannot simply move from one line to another.
+Timing both queues checks whether the change merely shifts the problem.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+weeks open separate cold lunch counter sitting compare waiting times recorded same
+
+studio-192|392|Printing less paper|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+An office wants to reduce paper use without making forms unreadable. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+accounts, printer, printing, month, leave, obvious, option
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Set the accounts team’s printer to double-sided printing for one month. Leave an obvious single-sided option for forms that require it. Compare sheets used per hundred documents with the previous month and log rejected forms. Extend the setting to other teams if paper use falls by a quarter and the rejection rate does not rise.
+Documents provide a stable denominator when the amount of work changes.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+accounts printer printing month leave obvious option forms require compare sheets used
+
+studio-193|393|A late museum hour|60
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Visitors who work until five miss a museum that closes at five. Funds cover one extra hour a week. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+open, thursdays, weeks, late, visitors, whether, attended
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Open until six on Thursdays for six weeks and ask late visitors whether they could have attended earlier. Compare full-day attendance with the preceding six Thursdays. Continue if at least ten extra people visit each Thursday on average and staffing stays within the approved hour. A rise in evening attendance alone could reflect visitors changing their usual time.
+Full-day counts help identify whether the museum attracts additional visitors.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+open thursdays weeks late visitors whether attended earlier compare attendance preceding continue
+
+studio-194|394|Quiet calls in the library|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Students need to take calls without disturbing readers. One unused lobby is available. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+four, weeks, mark, unused, lobby, place, short
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+For four weeks, mark the unused lobby as a place for short calls and put directions on each study table. Ask staff to record interruptions during the same two afternoon hours as last month. Keep the arrangement if interruptions fall by half and weekly entrance checks show that callers are leaving the walkway clear.
+The walkway check protects access while the trial targets noise.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+four weeks mark unused lobby place short calls directions study table staff
+
+studio-195|395|Fresh bread at closing|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+A bakery regularly has leftover loaves, but customers expect bread after work. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+three, weeks, bake, fewer, loaves, alternate, weekdays
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+For three weeks, bake ten fewer loaves on alternate weekdays and record both unsold bread and requests received after stock runs out. Compare each weekday with its usual production schedule. Adopt the smaller batch if average leftovers fall by at least six loaves and fewer than two customers per day leave without bread.
+Counting unmet requests captures demand that sales figures would miss.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+three weeks bake fewer loaves alternate weekdays record unsold bread requests received
+
+studio-196|396|Shared workshop tools|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+An art school loses time searching for tools. Staff can mark storage spaces but cannot buy electronic tags. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+mark, shelf, outlines, tools, used, evening, class
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Mark one shelf with outlines of the tools used by the evening class. For a fortnight, time the start of each session and count missing tools at closing. Compare the figures with the previous fortnight. Keep the outlines if setup becomes five minutes faster without increasing the number of items missing at the end.
+The closing count checks whether faster setup comes at a cost later.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+mark shelf outlines tools used evening class fortnight start session count missing
+
+studio-197|397|Messages before appointments|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+A tutor has frequent missed appointments. Students can choose whether to receive reminders. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+invite, students, reminders, join, trial, send, message
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Invite students who want reminders to join a four-week trial. Send a message the day before each session and compare missed appointments with the same students’ previous four weeks. Continue if the missed share falls by five percentage points and nobody receives messages after opting out. Report the results only for students who volunteered.
+The final restriction keeps the claim within the group studied.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+invite students reminders join trial send message session compare missed appointments same
+
+studio-198|398|Market stall maps|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Customers cannot find stalls after the market layout changes. A printed map is affordable for two Saturdays. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+give, simple, entrance, visitors, saturdays, exit, tenth
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Give a simple entrance map to visitors on two Saturdays. At the exit, ask every tenth visitor whether they found their first choice of stall. Compare answers with the two previous Saturdays using the same question. Print more maps if success rises by ten percentage points and discarded sheets stay below one in ten.
+A consistent sampling rule makes the two periods easier to compare.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+give simple entrance visitors saturdays exit tenth visitor whether found choice stall
+
+studio-199|399|A different meeting format|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+A volunteer group spends most meetings reading updates aloud. Some members have limited internet access. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+four, meetings, provide, updates, advance, email, leave
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+For the next four meetings, provide updates in advance by email and leave paper copies at reception. Reserve the first five minutes for questions. Compare time spent reaching decisions with the last four meetings. Continue if meetings finish fifteen minutes earlier on average and every member reports receiving the updates in a usable format.
+The paper option and access check protect members without reliable internet.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+four meetings provide updates advance email leave paper copies reception reserve five
+
+studio-200|400|Home delivery for books|55
+Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+A library can deliver to ten housebound members using one volunteer route. Write a proposal paragraph for a small pilot. Explain the problem, define a feasible change and give a measurable rule for deciding whether to continue.
+Problem\nLimited trial and comparison\nDecision rule
+offer, members, fortnightly, delivery, eight, weeks, group
+Use if plus the present simple for the condition and will or should for a future decision. State what the numbers measure.
+If attendance will rise, we will continue. → If attendance rises, we will continue. The condition takes the present simple.
+Offer ten members a fortnightly delivery for eight weeks. Group addresses into one route and record completed loans, missed visits and volunteer hours. Compare borrowing with the same members’ previous eight weeks. Renew the route if at least eight members borrow more books and each round takes no longer than three hours, including returns.
+The decision rule combines individual benefit with a practical time limit.
+The trial has a duration, participants and a practical action.|The decision rule includes a measurable benefit and a safeguard.|Each sentence adds information and connects to the previous idea.|The grammar, punctuation and tone suit the intended reader.
+offer members fortnightly delivery eight weeks group addresses route record completed loans

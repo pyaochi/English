@@ -41,6 +41,7 @@
     {% else %}{{ entry.example|linebreaks }}{% endif %}
     <p>{{ entry.task }}</p>
     {% if unit.notes.gloss %}<details><summary>Language notes</summary>{{ unit.notes.gloss|linebreaks }}</details>{% endif %}
+    {% if "plus-reading-archive-" in entry.key %}<a href="/static/reading-credits.txt">Sources and CC BY-SA 4.0 licence</a>{% endif %}
     {% if unit.notes.source %}<small>Adapted from SQuAD 1.1, Rajpurkar et al. and Wikipedia contributors · <a href="{{ unit.notes.source }}">Article and history</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Historical extract; details may have changed.</small>{% endif %}
   {% endif %}
   {% if error %}<p role="alert">{{ error }}</p>{% endif %}

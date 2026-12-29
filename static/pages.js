@@ -113,7 +113,7 @@
     function update(){
       const q=search.value.trim().toLowerCase();
       const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
-        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,r.part_of_speech,r.collocations,
+        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,r.part_of_speech,r.collocations,r.details?.prompt,
           ...(r.deck?window.grammarCards[r.deck].map(card=>card[0]):[])].join(" ").toLowerCase().includes(q));
       $("#count").textContent=filtered.length+" results";
       $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
@@ -121,13 +121,21 @@
     level.onchange=search.oninput=update;
     update();
   }
-  function catalog(page){
+  function catalog(page,section){
     const kinds={course:"Workshop",path:"Pathway",exams:"Exam",ielts:"IELTS"};
     const descriptions={course:"Study a topic, practise, then score 8 out of 10 to master it.",path:"Follow the original learning path from A1 to C2.",exams:"Self-marked practice · Results are for study only.",ielts:"Academic and General Training reading practice · No official band scores.",quests:"Complete an unfinished activity at your level for 10 XP.",practice:"Choose a skill activity or revisit a lesson.",library:"Browse lessons, guides and practice across all levels."};
     let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
+    const bank={reading:"Reading",writing:"Writing"}[page];
+    let switcher="";
+    if(bank){
+      const activities=list.filter(r=>r.kind===bank),more=section==="related";
+      list=more?list.filter(r=>r.kind!==bank):activities;
+      descriptions[page]=more?"Related lessons and other practice":`${list.length} ${page==="reading"?"reading exercises with answer explanations":"writing assignments with model responses and self-review criteria"} · A1–C2`;
+      switcher=more?link(page,`All ${bank.toLowerCase()} activities`):link(page+"/related","Related lessons and practice →");
+    }
     main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>
-      <div class="filters">${link("cards","Grammar flashcards")}${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
+      <div class="filters">${switcher}${link("cards","Grammar flashcards")}${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
     if(page==="grammar"){
       main.insertAdjacentHTML("beforeend",`<div class="topic-grid">${topics.map(([name,keys])=>
         `<section class="panel block"><h2>${esc(name)}</h2>${keys.map(key=>{
@@ -136,7 +144,7 @@
         }).join("")}</section>`).join("")}</div><h2>All grammar lessons</h2>`);
     }
     filterBox(list,items=>`<div class="guide-grid">${items.map(r=>link("study/"+r.id,
-      `<small>${r.level} · ${esc(r.kind)} · ${esc(r.skill)}</small><h3>${esc(r.title)}</h3><p>${esc(r.objective||r.topic||r.details?.focus?.slice(0,90))}</p>
+      `<small>${r.level} · ${esc(r.kind)} · ${esc(r.skill)}</small><h3>${esc(r.title)}</h3><p>${esc(r.objective||r.topic||r.details?.focus?.slice(0,90)||(r.details?.target?`${r.details.target} words · ${r.details.lesson.split(". ")[0]}`:""))}</p>
       <strong>${done(r)?"✓ Review":state.scores[r.id]?"Try again":"Open"} →</strong>`,`panel guide-card ${r.skill}`)).join("")}</div>`,page==="quests"?state.level:"");
   }
   function dictionary(){
@@ -272,7 +280,7 @@
   function productive(row){
     const d=row.details;
     $("article").insertAdjacentHTML("beforeend",(row.kind==="Writing"?
-      text(d.lesson)+note("Your task",d.prompt)+text(d.target?`Word target: ${d.target}`:"")+text(d.vocabulary)+text(d.grammar)+fold("Writing frame",d.template)+
+      (d.prompt.includes(d.lesson)?"":text(d.lesson))+note("Your task",d.prompt)+text(d.target?`Word target: ${d.target}`:"")+note("Useful vocabulary",d.vocabulary)+note("Grammar",d.grammar)+fold("Writing frame",d.template)+
       `<label for="draft">Your draft</label><textarea id="draft" rows="9" placeholder="Write here…"></textarea><small id="wordCount"></small>`+
       fold("Sample response",d.sample)+fold("Review your draft",[d.analysis,d.revision,...d.rubric].filter(Boolean).join("\n\n")):
       text(d.focus)+text(d.practice)+d.examples.map(([line,tip])=>`<button class="textlink" data-say="${esc(line)}">${icon("headphones")}${esc(line)}</button>${text(tip)}`).join("")+
@@ -306,7 +314,9 @@
       text(row.objective)+text(row.concept)+note("How it works",row.rule)+audio+
       (audio?fold("Transcript",row.example):row.example?`<blockquote>${esc(row.example)}</blockquote>`:"")+
       (row.skill==="listening"&&!audio&&row.example?`<button class="textlink" data-say="${esc(row.example)}">Listen to example</button>`:"")+
-      text(row.gloss)+note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+fold("Worked solution",row.solution)+note("Remember",row.summary));
+      text(row.gloss)+(row.id.startsWith("lesson-plus-reading-archive-")?
+        '<a href="static/reading-credits.txt" target="_blank" rel="noopener">Sources and CC BY-SA 4.0 licence</a>':"")+
+      note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+fold("Worked solution",row.solution)+note("Remember",row.summary));
     if(audio)$("#speed").onchange=e=>{$("audio").playbackRate=Number(e.target.value);};
     if(row.deck){
       const related=[...row.guides.map(key=>"lesson-grammar-"+key),...(row.related||[])];
@@ -353,7 +363,7 @@
     else if(active==="progress")main.innerHTML=`<h1>Progress</h1><p class="intro">${lessons.filter(done).length} of ${lessons.length} lessons mastered · ${complete().length} activities completed</p>${cards()}<br>${history(rows.length)}`;
     else if(active==="vocabulary"||active==="words")dictionary();
     else if(active==="cards")flashcards(id,section);
-    else catalog(active);
+    else catalog(active,id);
     window.scrollTo(0,0);
     main.focus({preventScroll:true});
   }
