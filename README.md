@@ -10,6 +10,16 @@ site data removes them. Avoid entering sensitive information on shared devices.
 Answers are visible in the public bundle, so tests are for self-study only.
 Accounts, synced progress, AI feedback and full timed IELTS mocks use Django.
 
+- [Grammar guides](https://pyaochi.github.io/English/#guides): 45 guides with
+  two application cards each. The [grammar deck](https://pyaochi.github.io/English/#cards)
+  includes these 90 cards and 131 topic cards.
+- [CEFR pathway](https://pyaochi.github.io/English/#path): all 138 lessons have
+  an extra task and a worked response. Try the task before opening the solution.
+- IELTS reading practice: six [General Training](https://pyaochi.github.io/English/#ielts/general)
+  and six [Academic](https://pyaochi.github.io/English/#ielts/academic) workshops
+  with 58 questions and evidence-based explanations. These are short practice
+  activities and do not award official IELTS scores.
+
 To refresh the Pages curriculum after importing content, run
 `python manage.py export_pages` against a clean curriculum database. Review
 and commit `static/pages-data.js` alongside the content and any new recordings.

@@ -138,7 +138,9 @@ class NoteForm(forms.Form):
 
 
 def study_page(request, lesson, form=None, question=None, error=None):
-    context = {"active": lesson.skill, "title": lesson.get_skill_display(), "skill": lesson}
+    from .enrichment import pathway_practice
+    context = {"active": lesson.skill, "title": lesson.get_skill_display(), "skill": lesson,
+               "extra_practice": pathway_practice().get(lesson.key)}
     context.update(question=question or quick_check(lesson), error=error)
     if request.user.is_authenticated:
         owner = {"user": request.user, "lesson": lesson}

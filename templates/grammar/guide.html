@@ -18,6 +18,15 @@
   <section><h2>How it works</h2>{{ guide.detail|linebreaks }}</section>
   <section><h2>Examples</h2><ul>{% for example in examples %}<li>{{ example }}</li>{% endfor %}</ul></section>
   <section><h2>Use it in real life</h2><p>{{ lesson.task }}</p></section>
+  {% if cards %}
+    <section><h2>Flashcard practice</h2>
+      <p>Answer aloud, then open each card to check your reasoning.</p>
+      {% for prompt, answer, example, reason in cards %}
+        <details><summary>{{ prompt }}</summary><p>{{ answer }}</p>
+          <blockquote>{{ example|cut:"*" }}</blockquote><p>{{ reason }}</p></details>
+      {% endfor %}
+    </section>
+  {% endif %}
   <section id="practice"><h2>Guided practice</h2>
     <form method="post" action="#practice">{% csrf_token %}
       {% for question in questions %}

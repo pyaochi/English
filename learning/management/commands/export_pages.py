@@ -6,6 +6,7 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
 from learning.catalog import GROUPS
+from learning.enrichment import guide_cards, pathway_practice
 from learning.models import (Examination, Lesson, ListeningTrack, Question,
                              ReadingPaper, SpeakingLesson, VocabularyEntry, WritingTask)
 
@@ -49,6 +50,8 @@ class Command(BaseCommand):
                     row[key] = pack.notes.get(key, "")
                 if pack.series == "listening":
                     row["audio"] = f"static/listening/workshops/{lesson.key}.wav"
+                if pack.series == "ielts":
+                    row["topic"] = f"{module.title} · {pack.topic}"
             else:
                 for exercise in lesson.exercises.order_by("position"):
                     if exercise.title in ("Guided practice", "Quiz", "Quick check", "Assessment"):
@@ -56,7 +59,10 @@ class Command(BaseCommand):
                             exercise.questions.order_by("position").values_list("pk", flat=True))
                 if guide:
                     row.update(kind="Guide", rule=guide.detail, objective=guide.objective,
-                               independent=guide.independent, solution=guide.solution, summary=guide.summary)
+                               independent=guide.independent, solution=guide.solution, summary=guide.summary,
+                               cards=guide_cards()[lesson.key], example=lesson.example.replace("|", "\n"))
+                elif lesson.key in pathway_practice():
+                    row["transfer"], row["solution"] = pathway_practice()[lesson.key]
             rows.append(row)
         for exam in Examination.objects.filter(path_key__isnull=False).exclude(path_key="").order_by("pk"):
             if exam.checkpoint_id or exam.kind in ("placement", "mastery"):

@@ -53,9 +53,12 @@ active grammar items, 1,004 distinct stems before editorial cleanup.
 | Listening | 282 | 300 | 0 by count |
 | Writing | 282 | 300 | 0 by count |
 | Speaking | 8 | 26 | Open |
-| IELTS reading workshops | 4 | 4 | Open |
+| IELTS reading workshops | 12 | 12 | 0 for this release |
+| Grammar flashcards | 221 | 221 | 0 for this release |
+| Grammar guides with recall cards | 45 upgraded | 45 | 0 |
+| Pathway lessons with transfer practice | 138 upgraded | 138 | 0 |
 
-The 783 published lessons include the existing 183. The 768 comprehension
+The 783 published lessons include the existing 183. The 776 comprehension
 workshops use additional lesson rows for storage and are excluded from that
 total. Each level has 100 course workshops, for 3,000 practice and 6,000 assessment items.
 Migration 0032 and the guides import add independent exercises, solutions and
@@ -130,7 +133,7 @@ and one C1 lesson on relative clauses. Three overlapping drafts were excluded.
   Repeated question structures, distractor quality, CEFR fit and pronunciation
   still need individual editorial review. Continue with speaking and broader QA.
 Baseline resource counts are inventories; legacy items may need editing to
-meet the new criteria. The four IELTS reading workshops are separate from
+meet the new criteria. The twelve IELTS reading workshops are separate from
 the general reading total. No additional full mock form has been installed.
 
 Grammar expansion: 1,785 items shared with the courses plus 54 standalone items. The previous
@@ -158,7 +161,7 @@ related forms, combinations and learner notes without changing their IDs.
 
 Available in Application: A1 309, A2 280, B1 490, B2 546, C1 202, C2 173.
 Every entry feeds the GitHub Pages word bank and vocabulary flashcards.
-The 131 grammar cards count separately. Browser study sets use alphabetical
+The 221 grammar cards count separately. Browser study sets use alphabetical
 groups of up to 50 within the selected level, independent of import batches.
 
 Sources and permissions: `static/word-credits.txt`. `sources.tsv` records
@@ -213,6 +216,22 @@ Trends compare adjacent windows and require scores on both sides. Scored
 vocabulary rounds exclude self-ratings. Writing flag rates use the latest
 locally reviewed version per task. Speaking counts include responses in
 unfinished sessions; finished sessions are reported separately.
+
+## Grammar, pathway and IELTS enrichment
+
+Release scope: two new application cards for each of the 45 guides, one
+additional task with a worked response for each of the 138 existing pathway
+lessons, and six IELTS reading workshops per track. These are coverage goals
+chosen for this release. Existing lesson keys, assessment scores and XP rules
+are unchanged. The 90 new cards supplement the 131 browser review cards.
+The shared files `guide-cards.txt` and `pathway-practice.txt` under
+`learning/content/plus/` feed both Django and the public export.
+
+Eight original IELTS workshops add 40 questions. The six B2 General Training
+workshops have 30 questions and the six C1 Academic workshops have 28.
+These are reading practice sets; they do not produce official IELTS results.
+Repeated import verified all 12 without additions. Export: 1,951 activities
+and 13,255 question records before the browser adds its 12 grammar reviews.
 
 ## Reproduction
 

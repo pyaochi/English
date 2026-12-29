@@ -10,6 +10,7 @@ from django.utils import timezone
 from django.views.decorators.http import require_http_methods, require_safe
 
 from .models import Bookmark, CEFRLevel, ExamResult, GrammarGuide
+from .enrichment import guide_cards
 from .pathway import grade, prepare, save_result
 from .progress import LESSON_XP, complete
 
@@ -76,6 +77,7 @@ def guide_page(request, key):
     return render(request, "grammar/guide.html", context(
         guide=guide, lesson=lesson, examples=lesson.example.split("|"), questions=questions,
         checked=request.method == "POST", scores=scores, bookmarked=bookmarked,
+        cards=guide_cards().get(lesson.key),
     ))
 
 

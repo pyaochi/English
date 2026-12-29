@@ -23,6 +23,12 @@
     return {...review,id,skill:"grammar",kind:"Review",lesson:true,topic:review.deck,test};
   });
   rows.push(...reviews);
+  const cardSources = [...reviews];
+  for(const guide of rows.filter(r=>r.cards)){
+    const deck=`${guide.level} · ${guide.title}`;
+    window.grammarCards[deck]=guide.cards;
+    cardSources.push({...guide,deck,key:guide.id});
+  }
   const lessons = rows.filter(r => r.lesson);
   const skills = groups[1][1];
   const levels = ["A1","A2","B1","B2","C1","C2"];
@@ -114,7 +120,7 @@
       const q=search.value.trim().toLowerCase();
       const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
         [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,r.part_of_speech,r.collocations,r.details?.prompt,
-          ...(r.deck?window.grammarCards[r.deck].map(card=>card[0]):[])].join(" ").toLowerCase().includes(q));
+          ...(r.deck?window.grammarCards[r.deck]:r.cards||[]).map(card=>card[0])].join(" ").toLowerCase().includes(q));
       $("#count").textContent=filtered.length+" results";
       $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
     }
@@ -122,12 +128,18 @@
     update();
   }
   function catalog(page,section){
-    const kinds={course:"Workshop",path:"Pathway",exams:"Exam",ielts:"IELTS"};
+    const kinds={course:"Workshop",path:"Pathway",exams:"Exam",ielts:"IELTS",guides:"Guide"};
     const descriptions={course:"Study a topic, practise, then score 8 out of 10 to master it.",path:"Follow the original learning path from A1 to C2.",exams:"Self-marked practice · Results are for study only.",ielts:"Academic and General Training reading practice · No official band scores.",quests:"Complete an unfinished activity at your level for 10 XP.",practice:"Choose a skill activity or revisit a lesson.",library:"Browse lessons, guides and practice across all levels."};
     let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
     const bank={reading:"Reading",writing:"Writing",listening:"Listening"}[page];
-    let switcher="";
+    let switcher=page==="guides"?link("grammar","All grammar lessons"):page==="grammar"?link("guides","Grammar guides →"):"";
+    descriptions.guides="Grammar reference, worked examples and flashcards · A1–C2";
+    if(page==="ielts"){
+      const track=section==="academic"?"Academic":section==="general"?"General Training":"";
+      if(track)list=list.filter(r=>r.topic.startsWith(track));
+      switcher=link("ielts","All workshops")+link("ielts/academic","Academic")+link("ielts/general","General Training");
+    }
     if(bank){
       const activities=list.filter(r=>r.kind===bank),more=section==="related";
       list=more?list.filter(r=>r.kind!==bank):activities;
@@ -189,7 +201,7 @@
     function show(){
       window.speechSynthesis?.cancel();
       const card=deck[i];
-      const review=!vocab&&reviews.find(r=>groups[r.deck].includes(card));
+      const review=!vocab&&cardSources.find(r=>groups[r.deck].includes(card));
       $("#card-lesson").innerHTML=review?link("study/"+review.id,`Lesson: ${esc(review.title)} →`):link("vocabulary","Word bank →");
       jump.value=i;
       $("#position").textContent=`${i+1} of ${deck.length}`;
@@ -224,14 +236,14 @@
     }
     topic.onchange=()=>{
       if(vocab)return chooseSet();
-      const review=reviews.find(r=>r.deck===topic.value);
+      const review=cardSources.find(r=>r.deck===topic.value);
       location.hash=review?"cards/"+review.key:"cards";
     };
     $("#mix").onclick=()=>start(shuffle(deck));
     jump.onchange=()=>{i=Number(jump.value);show();};
     $("#prev").onclick=()=>{i=(i+deck.length-1)%deck.length;show();};
     $("#forward").onclick=()=>{i=(i+1)%deck.length;show();};
-    const selected=reviews.find(r=>r.key===mode);
+    const selected=cardSources.find(r=>r.key===mode);
     if(selected)topic.value=selected.deck;
     if(vocab){
       chooseSet();
@@ -300,11 +312,14 @@
     };
   }
   function study(row,testing){
-    const back={Pathway:"path",Workshop:"course",Exam:"exams",IELTS:"ielts"}[row.kind]||row.skill;
+    const back={Pathway:"path",Workshop:"course",Exam:"exams",IELTS:"ielts",Guide:"guides"}[row.kind]||row.skill;
     const practice=row.practice?.length&&!testing;
     main.innerHTML=`<article class="panel article guide-body">${link(back,"← "+names[back])}
       <small>${row.level} · ${esc(row.topic||row.kind)}</small><h1>${esc(row.title)}</h1></article>`;
     if(row.details)return productive(row);
+    if(row.cards&&!testing){
+      $("article").insertAdjacentHTML("beforeend",`<div class="actions">${link("cards/"+row.id,"Practise this guide’s flashcards →","primary")}</div>`);
+    }
     if(row.deck){
       $("article").insertAdjacentHTML("beforeend",`<div class="actions">${link("cards/"+row.key,`Study ${window.grammarCards[row.deck].length} flashcards →`,"primary")}</div>`);
     }
@@ -317,7 +332,8 @@
       (row.skill==="listening"&&!audio&&row.example?`<button class="textlink" data-say="${esc(row.example)}">Listen to example</button>`:"")+
       text(row.gloss)+(row.id.startsWith("lesson-plus-reading-archive-")?
         '<a href="static/reading-credits.txt" target="_blank" rel="noopener">Sources and CC BY-SA 4.0 licence</a>':"")+
-      note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+fold("Worked solution",row.solution)+note("Remember",row.summary));
+      note("Watch out",row.error)+note("Try it yourself",row.task)+text(row.independent)+
+      note("Apply it in a new situation",row.transfer)+fold("Worked solution",row.solution)+note("Remember",row.summary));
     if(audio)$("#speed").onchange=e=>{$("audio").playbackRate=Number(e.target.value);};
     if(row.deck){
       const related=[...row.guides.map(key=>"lesson-grammar-"+key),...(row.related||[])];
@@ -346,6 +362,7 @@
   }
   names.wordlessons="Vocabulary lessons";
   names.cards="Flashcards";
+  names.guides="Grammar guides";
   function render(){
     navigation(false);profile.open=false;
     window.speechSynthesis?.cancel();

@@ -14,6 +14,11 @@
   {% endif %}
   <h2>Try it yourself</h2>
   <p>{{ skill.task }}</p>
+  {% if extra_practice %}
+    <h2>Apply it in a new situation</h2>
+    <p>{{ extra_practice.0 }}</p>
+    <details><summary>Worked answer</summary><p>{{ extra_practice.1 }}</p></details>
+  {% endif %}
   {% if question.practice and question.practice != skill.task %}<p>{{ question.practice }}</p>{% endif %}
   <form method="post">{% csrf_token %}
     {% if question %}
