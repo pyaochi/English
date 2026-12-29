@@ -1,0 +1,109 @@
+field-041|Short announcements|Listen: An hour of colour|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Welcome to painting class. We are in room six today. We start at ten. Please put on an apron before you sit down.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+An hour of colour — What is the activity?|Painting class~Music class|Welcome to painting class.|The announcement names the event.
+An hour of colour — Where will it happen?|In room six~In room two|We are in room six today.|The place phrase locates the activity.
+An hour of colour — When does it start?|At ten~At eleven|We start at ten.|The time refers to the beginning.
+An hour of colour — What must listeners do?|Put on an apron~Take off your shoes|Please put on an apron before you sit down.|The instruction gives the required action.
+
+field-042|Short announcements|Listen: The afternoon show|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Our puppet show is in the library. It starts at three. Please sit on the carpet so everyone can see.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+The afternoon show — What is the activity?|Puppet show~Magic show|Our puppet show is in the library.|The announcement names the event.
+The afternoon show — Where will it happen?|In the library~In the park|Our puppet show is in the library.|The place phrase locates the activity.
+The afternoon show — When does it start?|At three~At two|It starts at three.|The time refers to the beginning.
+The afternoon show — What must listeners do?|Sit on the carpet~Stand by the door|Please sit on the carpet so everyone can see.|The instruction gives the required action.
+
+field-043|Short announcements|Listen: On the water|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Today’s boat ride leaves from the wooden bridge at noon. Please wear a life jacket. Children can sit beside their parents.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+On the water — What is the activity?|Boat ride~Bus ride|Today’s boat ride leaves from the wooden bridge at noon.|The announcement names the event.
+On the water — Where will it happen?|The wooden bridge~The café|Today’s boat ride leaves from the wooden bridge at noon.|The place phrase locates the activity.
+On the water — When does it start?|At noon~At nine|Today’s boat ride leaves from the wooden bridge at noon.|The time refers to the beginning.
+On the water — What must listeners do?|Wear a life jacket~Bring a bike|Please wear a life jacket.|The instruction gives the required action.
+
+field-044|Short announcements|Listen: In the sports centre|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+The dance lesson is in the main hall. It begins at seven. Please leave your bags outside. You need space to move.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+In the sports centre — What is the activity?|Dance lesson~Yoga lesson|The dance lesson is in the main hall.|The announcement names the event.
+In the sports centre — Where will it happen?|In the main hall~In the garden|The dance lesson is in the main hall.|The place phrase locates the activity.
+In the sports centre — When does it start?|At seven~At eight|It begins at seven.|The time refers to the beginning.
+In the sports centre — What must listeners do?|Leave your bags outside~Bring in your coats|Please leave your bags outside.|The instruction gives the required action.
+
+field-045|Short announcements|Listen: Saturday with animals|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Our farm tour starts by the red gate at nine thirty. Please wash your hands before you touch the baby animals.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+Saturday with animals — What is the activity?|Farm tour~Horse race|Our farm tour starts by the red gate at nine thirty.|The announcement names the event.
+Saturday with animals — Where will it happen?|By the red gate~Near the river|Our farm tour starts by the red gate at nine thirty.|The place phrase locates the activity.
+Saturday with animals — When does it start?|At nine thirty~At nine|Our farm tour starts by the red gate at nine thirty.|The time refers to the beginning.
+Saturday with animals — What must listeners do?|Wash your hands~Buy some food|Please wash your hands before you touch the baby animals.|The instruction gives the required action.
+
+field-046|Short announcements|Listen: The evening sky|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Come to our star walk. We meet on the school roof at eight thirty. Please turn off your lights when the teacher asks.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+The evening sky — What is the activity?|Star walk~Bird walk|Come to our star walk.|The announcement names the event.
+The evening sky — Where will it happen?|On the school roof~In the car park|We meet on the school roof at eight thirty.|The place phrase locates the activity.
+The evening sky — When does it start?|At eight thirty~At six thirty|We meet on the school roof at eight thirty.|The time refers to the beginning.
+The evening sky — What must listeners do?|Turn off your lights~Open your books|Please turn off your lights when the teacher asks.|The instruction gives the required action.
+
+field-047|Short announcements|Listen: Children in the kitchen|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Our cooking lesson is in the small kitchen. We begin at eleven. Please tie back long hair before we make the soup.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+Children in the kitchen — What is the activity?|Cooking lesson~Lunch break|Our cooking lesson is in the small kitchen.|The announcement names the event.
+Children in the kitchen — Where will it happen?|In the small kitchen~In the big hall|Our cooking lesson is in the small kitchen.|The place phrase locates the activity.
+Children in the kitchen — When does it start?|At eleven~At one|We begin at eleven.|The time refers to the beginning.
+Children in the kitchen — What must listeners do?|Tie back long hair~Take a seat outside|Please tie back long hair before we make the soup.|The instruction gives the required action.
+
+field-048|Short announcements|Listen: Open day on wheels|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+The bike race starts at the park entrance at four. Please put on your helmet. We have water at the end.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+Open day on wheels — What is the activity?|Bike race~Car race|The bike race starts at the park entrance at four.|The announcement names the event.
+Open day on wheels — Where will it happen?|At the park entrance~At the school|The bike race starts at the park entrance at four.|The place phrase locates the activity.
+Open day on wheels — When does it start?|At four~At five|The bike race starts at the park entrance at four.|The time refers to the beginning.
+Open day on wheels — What must listeners do?|Put on your helmet~Leave your bike at home|Please put on your helmet.|The instruction gives the required action.
+
+field-049|Short announcements|Listen: New books today|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+Our book sale is in the front garden. It opens at half past ten. Please bring a bag for your books.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+New books today — What is the activity?|Book sale~Story class|Our book sale is in the front garden.|The announcement names the event.
+New books today — Where will it happen?|In the front garden~In the shop|Our book sale is in the front garden.|The place phrase locates the activity.
+New books today — When does it start?|At half past ten~At half past twelve|It opens at half past ten.|The time refers to the beginning.
+New books today — What must listeners do?|Bring a bag~Bring a chair|Please bring a bag for your books.|The instruction gives the required action.
+
+field-050|Short announcements|Listen: Music before lunch|Short announcements
+Identify the activity, location, start time and one rule.
+Listen once without pausing. Listen for please before the instruction. Replay to check your notes.
+The piano concert takes place in the music room. It starts at eleven thirty. Please switch off your phone before the first song.
+Listening strategy: Listen for please before the instruction.\nIdentify the activity, location, start time and one rule.
+Choose the answer supported by the recording. Check the transcript after listening.
+Music before lunch — What is the activity?|Piano concert~Guitar lesson|The piano concert takes place in the music room.|The announcement names the event.
+Music before lunch — Where will it happen?|In the music room~In the school yard|The piano concert takes place in the music room.|The place phrase locates the activity.
+Music before lunch — When does it start?|At eleven thirty~At ten thirty|It starts at eleven thirty.|The time refers to the beginning.
+Music before lunch — What must listeners do?|Switch off your phone~Open the windows|Please switch off your phone before the first song.|The instruction gives the required action.

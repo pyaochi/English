@@ -1,0 +1,109 @@
+field-031|Finding things|Listen: Before the taxi|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I couldn’t find my passport. First I looked in my suitcase. Nothing! Then my sister found it inside a magazine. The taxi was outside.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+Before the taxi — What was missing?|Passport~Ticket|I couldn’t find my passport.|This object starts the search.
+Before the taxi — Where did the speaker look first?|In my suitcase~In my coat|First I looked in my suitcase.|The first search was unsuccessful.
+Before the taxi — Who found it?|My sister~My brother|Then my sister found it inside a magazine.|This person ended the search.
+Before the taxi — Where was it really?|Inside a magazine~Under my bed|Then my sister found it inside a magazine.|The last location gives the actual hiding place.
+
+field-032|Finding things|Listen: Breakfast rush|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+My spoon was missing at breakfast. I looked in the drawer first. Dad found it in the sugar bowl. Now I can eat my cereal.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+Breakfast rush — What was missing?|Spoon~Cup|My spoon was missing at breakfast.|This object starts the search.
+Breakfast rush — Where did the speaker look first?|In the drawer~In the fridge|I looked in the drawer first.|The first search was unsuccessful.
+Breakfast rush — Who found it?|Dad~Mum|Dad found it in the sugar bowl.|This person ended the search.
+Breakfast rush — Where was it really?|In the sugar bowl~In the sink|Dad found it in the sugar bowl.|The last location gives the actual hiding place.
+
+field-033|Finding things|Listen: The rainy walk|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+Where was my umbrella? I checked behind the door first. Our neighbour found it on the front steps. It was very wet.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+The rainy walk — What was missing?|Umbrella~Hat|Where was my umbrella?|This object starts the search.
+The rainy walk — Where did the speaker look first?|Behind the door~Under the chair|I checked behind the door first.|The first search was unsuccessful.
+The rainy walk — Who found it?|Our neighbour~My son|Our neighbour found it on the front steps.|This person ended the search.
+The rainy walk — Where was it really?|On the front steps~In the car|Our neighbour found it on the front steps.|The last location gives the actual hiding place.
+
+field-034|Finding things|Listen: Time for tennis|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I lost a tennis ball. First I looked by the fence. My coach found it in a flower pot. We could play again.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+Time for tennis — What was missing?|Tennis ball~Tennis shoe|I lost a tennis ball.|This object starts the search.
+Time for tennis — Where did the speaker look first?|By the fence~By the bench|First I looked by the fence.|The first search was unsuccessful.
+Time for tennis — Who found it?|My coach~My cousin|My coach found it in a flower pot.|This person ended the search.
+Time for tennis — Where was it really?|In a flower pot~In a bag|My coach found it in a flower pot.|The last location gives the actual hiding place.
+
+field-035|Finding things|Listen: The birthday table|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+My little camera was gone. I looked under the table first. Then Aunt Lily found it behind the cake. We took a family photo.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+The birthday table — What was missing?|Camera~Phone|My little camera was gone.|This object starts the search.
+The birthday table — Where did the speaker look first?|Under the table~In the kitchen|I looked under the table first.|The first search was unsuccessful.
+The birthday table — Who found it?|Aunt Lily~Uncle Joe|Then Aunt Lily found it behind the cake.|This person ended the search.
+The birthday table — Where was it really?|Behind the cake~Inside a box|Then Aunt Lily found it behind the cake.|The last location gives the actual hiding place.
+
+field-036|Finding things|Listen: Ready for bed|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I lost my toy bear. I looked on the sofa first. Grandma found it under my pillow. It was there all day!
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+Ready for bed — What was missing?|Toy bear~Toy train|I lost my toy bear.|This object starts the search.
+Ready for bed — Where did the speaker look first?|On the sofa~On the shelf|I looked on the sofa first.|The first search was unsuccessful.
+Ready for bed — Who found it?|Grandma~Grandpa|Grandma found it under my pillow.|This person ended the search.
+Ready for bed — Where was it really?|Under my pillow~Under the sofa|Grandma found it under my pillow.|The last location gives the actual hiding place.
+
+field-037|Finding things|Listen: At the swimming club|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+My towel was missing. First I checked my locker. The swimming teacher found it beside the shower. It was still dry.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+At the swimming club — What was missing?|Towel~Bag|My towel was missing.|This object starts the search.
+At the swimming club — Where did the speaker look first?|My locker~My car|First I checked my locker.|The first search was unsuccessful.
+At the swimming club — Who found it?|The swimming teacher~The bus driver|The swimming teacher found it beside the shower.|This person ended the search.
+At the swimming club — Where was it really?|Beside the shower~Near the window|The swimming teacher found it beside the shower.|The last location gives the actual hiding place.
+
+field-038|Finding things|Listen: The last drawing|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I needed my ruler for a picture. I looked in my pencil case first. My friend found it between two books. Thank you, Sam!
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+The last drawing — What was missing?|Ruler~Eraser|I needed my ruler for a picture.|This object starts the search.
+The last drawing — Where did the speaker look first?|In my pencil case~In my desk|I looked in my pencil case first.|The first search was unsuccessful.
+The last drawing — Who found it?|My friend~My teacher|My friend found it between two books.|This person ended the search.
+The last drawing — Where was it really?|Between two books~Next to the light|My friend found it between two books.|The last location gives the actual hiding place.
+
+field-039|Finding things|Listen: The garden path|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I lost my watch outside. First I looked in the grass. My daughter found it on the garden wall. It still works.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+The garden path — What was missing?|Watch~Ring|I lost my watch outside.|This object starts the search.
+The garden path — Where did the speaker look first?|In the grass~By the flowers|First I looked in the grass.|The first search was unsuccessful.
+The garden path — Who found it?|My daughter~My wife|My daughter found it on the garden wall.|This person ended the search.
+The garden path — Where was it really?|On the garden wall~In the pond|My daughter found it on the garden wall.|The last location gives the actual hiding place.
+
+field-040|Finding things|Listen: Off to the shops|Finding things
+Follow a search from a missing object to its return.
+Listen once without pausing. Listen for the difference between a first guess and the real place. Replay to check your notes.
+I couldn’t find my shopping list. I checked my pocket first. My husband found it on the fridge. We need milk and bread.
+Listening strategy: Listen for the difference between a first guess and the real place.\nFollow a search from a missing object to its return.
+Choose the answer supported by the recording. Check the transcript after listening.
+Off to the shops — What was missing?|Shopping list~Money|I couldn’t find my shopping list.|This object starts the search.
+Off to the shops — Where did the speaker look first?|My pocket~My basket|I checked my pocket first.|The first search was unsuccessful.
+Off to the shops — Who found it?|My husband~My mother|My husband found it on the fridge.|This person ended the search.
+Off to the shops — Where was it really?|On the fridge~On the stairs|My husband found it on the fridge.|The last location gives the actual hiding place.

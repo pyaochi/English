@@ -14,8 +14,11 @@ Get-ChildItem "$base\learning\content\plus\listening\*.txt" | ForEach-Object {
         $file = Join-Path $out "plus-listening-$code.wav"
         if ($MissingOnly -and (Test-Path $file)) { continue }
         $voice.Rate = if ($_.BaseName -match '^A') { -1 } else { 0 }
-        $voice.Voice = $voice.GetVoices().Item([int]($code -notin @('platform','keys','orchard','coats','harbour')))
+        $speaker = [int]($code -notin @('platform','keys','orchard','coats','harbour'))
+        if ($code -match '^field-(\d+)$') { $speaker = [int]$Matches[1] % 2 }
+        $voice.Voice = $voice.GetVoices().Item($speaker % $voice.GetVoices().Count)
         $stream = New-Object -ComObject SAPI.SpFileStream
+        if ($code -like 'field-*') { $stream.Format.Type = 18 } # 16 kHz, 16-bit mono
         $stream.Open($file, 3, $false)
         try {
             $voice.AudioOutputStream = $stream

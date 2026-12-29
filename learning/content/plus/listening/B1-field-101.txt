@@ -1,0 +1,109 @@
+field-101|Workplace handovers|Listen: Too many wristbands|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+This morning the printer produced two wristbands for each visitor. I’ve turned off automatic printing and we’re writing numbers by hand. That works, although the queue is getting longer. When you take over, please open a second desk until the technician arrives.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+Too many wristbands — What went wrong?|Bands came out in pairs~Visitors lost their tickets|This morning the printer produced two wristbands for each visitor.|The speaker identifies the fault before discussing a response.
+Too many wristbands — What has already been done?|Turned off automatic printing~Stopped all admissions|I’ve turned off automatic printing and we’re writing numbers by hand.|This action is reported as complete.
+Too many wristbands — What problem remains?|The queue is getting longer~The ink is running out|That works, although the queue is getting longer.|The temporary measure leaves this issue unresolved.
+Too many wristbands — What should the next shift do?|Open a second desk~Close the entrance|When you take over, please open a second desk until the technician arrives.|This action belongs to the incoming team.
+
+field-102|Workplace handovers|Listen: The parcel shelf|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+One of the shelves began to bend under the weight of the parcels. We’ve moved the heavy boxes to the floor. There’s now less room to walk behind the counter. Could you clear the back cupboard so we can store them there tonight?
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The parcel shelf — What went wrong?|A shelf was losing its shape~The door jammed|One of the shelves began to bend under the weight of the parcels.|The speaker identifies the fault before discussing a response.
+The parcel shelf — What has already been done?|Moved the heavy boxes to the floor~Sent the boxes back|We’ve moved the heavy boxes to the floor.|This action is reported as complete.
+The parcel shelf — What problem remains?|Less room to walk~A shortage of boxes|There’s now less room to walk behind the counter.|The temporary measure leaves this issue unresolved.
+The parcel shelf — What should the next shift do?|Clear the back cupboard~Order a new door|Could you clear the back cupboard so we can store them there tonight?|This action belongs to the incoming team.
+
+field-103|Workplace handovers|Listen: The extra coach|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+A group of students arrived a day early. I’ve given them the downstairs lounge while the rooms are prepared. We still need clean sheets for the last four rooms. Please call the laundry before noon and ask when the next delivery is due.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The extra coach — What went wrong?|Visitors came on the wrong day~Visitors arrived late|A group of students arrived a day early.|The speaker identifies the fault before discussing a response.
+The extra coach — What has already been done?|Given them the downstairs lounge~Asked them to leave|I’ve given them the downstairs lounge while the rooms are prepared.|This action is reported as complete.
+The extra coach — What problem remains?|Need clean sheets~Need more beds|We still need clean sheets for the last four rooms.|The temporary measure leaves this issue unresolved.
+The extra coach — What should the next shift do?|Call the laundry before noon~Cancel tomorrow’s group|Please call the laundry before noon and ask when the next delivery is due.|This action belongs to the incoming team.
+
+field-104|Workplace handovers|Listen: An icy entrance|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+Water from the roof froze on the entrance steps. I’ve put a barrier across the steps and directed visitors round the side. The side door sticks in cold weather. Can you station someone there to help people open it?
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+An icy entrance — What went wrong?|Ice formed outside~The ceiling fell in|Water from the roof froze on the entrance steps.|The speaker identifies the fault before discussing a response.
+An icy entrance — What has already been done?|Put a barrier across the steps~Closed the whole building|I’ve put a barrier across the steps and directed visitors round the side.|This action is reported as complete.
+An icy entrance — What problem remains?|Sticks in cold weather~Is locked all day|The side door sticks in cold weather.|The temporary measure leaves this issue unresolved.
+An icy entrance — What should the next shift do?|Station someone there~Send everyone home|Can you station someone there to help people open it?|This action belongs to the incoming team.
+
+field-105|Workplace handovers|Listen: Headphones at the desk|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+Several guests said the left side of the headphones was silent. I’ve labelled the faulty sets. That leaves us short of working pairs for the afternoon tour. Please borrow some from the language room before the coach gets here.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+Headphones at the desk — What went wrong?|Sound came through only one side~The recording was too fast|Several guests said the left side of the headphones was silent.|The speaker identifies the fault before discussing a response.
+Headphones at the desk — What has already been done?|Labelled the faulty sets~Thrown everything away|I’ve labelled the faulty sets.|This action is reported as complete.
+Headphones at the desk — What problem remains?|Short of working pairs~Without any visitors|That leaves us short of working pairs for the afternoon tour.|The temporary measure leaves this issue unresolved.
+Headphones at the desk — What should the next shift do?|Borrow some from the language room~Record another guide|Please borrow some from the language room before the coach gets here.|This action belongs to the incoming team.
+
+field-106|Workplace handovers|Listen: The missing order numbers|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+At lunchtime the order screen went blank. We’ve started calling names aloud. Unfortunately two customers have the same name. Please use the receipt numbers instead when the next meals are ready.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The missing order numbers — What went wrong?|Order numbers disappeared~The kitchen ran out of soup|At lunchtime the order screen went blank.|The speaker identifies the fault before discussing a response.
+The missing order numbers — What has already been done?|Started calling names aloud~Stopped taking payments|We’ve started calling names aloud.|This action is reported as complete.
+The missing order numbers — What problem remains?|Two customers have the same name~Nobody knows the prices|Unfortunately two customers have the same name.|The temporary measure leaves this issue unresolved.
+The missing order numbers — What should the next shift do?|Use the receipt numbers instead~Change the menu|Please use the receipt numbers instead when the next meals are ready.|This action belongs to the incoming team.
+
+field-107|Workplace handovers|Listen: The loose bicycle seat|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+A customer brought back a bike because the seat kept sliding down. I’ve given her a different bike. The returned one still needs checking. Could you leave it with the mechanic after the lunch rush?
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The loose bicycle seat — What went wrong?|The seat would not stay up~A wheel was flat|A customer brought back a bike because the seat kept sliding down.|The speaker identifies the fault before discussing a response.
+The loose bicycle seat — What has already been done?|Given her a different bike~Refunded every customer|I’ve given her a different bike.|This action is reported as complete.
+The loose bicycle seat — What problem remains?|Still needs checking~Is ready to hire|The returned one still needs checking.|The temporary measure leaves this issue unresolved.
+The loose bicycle seat — What should the next shift do?|Leave it with the mechanic~Put it back on display|Could you leave it with the mechanic after the lunch rush?|This action belongs to the incoming team.
+
+field-108|Workplace handovers|Listen: The empty display case|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+We discovered that the key had snapped in the lock before the jewellery display opened. I’ve kept the pieces in the safe. The case cannot be opened yet. Please meet the locksmith at reception at two and show him the broken key.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The empty display case — What went wrong?|The key broke~The glass broke|We discovered that the key had snapped in the lock before the jewellery display opened.|The speaker identifies the fault before discussing a response.
+The empty display case — What has already been done?|Kept the pieces in the safe~Moved them into the window|I’ve kept the pieces in the safe.|This action is reported as complete.
+The empty display case — What problem remains?|Cannot be opened yet~Has disappeared|The case cannot be opened yet.|The temporary measure leaves this issue unresolved.
+The empty display case — What should the next shift do?|Meet the locksmith at reception~Call the jewellery designer|Please meet the locksmith at reception at two and show him the broken key.|This action belongs to the incoming team.
+
+field-109|Workplace handovers|Listen: The garden lights|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+During the evening tour the path lights went out. We’ve moved the tour indoors. A few people are still coming through the garden to reach the main door. Please guide them with a torch until the last guest is inside.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+The garden lights — What went wrong?|The route became dark~The guide got lost|During the evening tour the path lights went out.|The speaker identifies the fault before discussing a response.
+The garden lights — What has already been done?|Moved the tour indoors~Sent everyone away|We’ve moved the tour indoors.|This action is reported as complete.
+The garden lights — What problem remains?|Are still coming through the garden~Have lost their phones|A few people are still coming through the garden to reach the main door.|The temporary measure leaves this issue unresolved.
+The garden lights — What should the next shift do?|Guide them with a torch~Lock the gate immediately|Please guide them with a torch until the last guest is inside.|This action belongs to the incoming team.
+
+field-110|Workplace handovers|Listen: Winter coat tickets|Workplace handovers
+Identify a fault, temporary action, remaining risk and follow-up.
+Listen once without pausing. Distinguish what has already happened from what the next shift must do. Replay to check your notes.
+A box of numbered coat tickets got wet by the entrance. I’ve written fresh numbers on cards. Some visitors still hold the old tickets. When they return, check both lists before giving them their things.
+Listening strategy: Distinguish what has already happened from what the next shift must do.\nIdentify a fault, temporary action, remaining risk and follow-up.
+Choose the answer supported by the recording. Check the transcript after listening.
+Winter coat tickets — What went wrong?|The paper tickets were damaged~Coats were stolen|A box of numbered coat tickets got wet by the entrance.|The speaker identifies the fault before discussing a response.
+Winter coat tickets — What has already been done?|Written fresh numbers on cards~Closed the cloakroom|I’ve written fresh numbers on cards.|This action is reported as complete.
+Winter coat tickets — What problem remains?|Still hold the old tickets~Forgot to bring their coats|Some visitors still hold the old tickets.|The temporary measure leaves this issue unresolved.
+Winter coat tickets — What should the next shift do?|Check both lists~Look only at the new cards|When they return, check both lists before giving them their things.|This action belongs to the incoming team.

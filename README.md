@@ -192,7 +192,14 @@ coverage of drills, conversations, ownership and simulated AI responses.
 ## Listening comprehension
 
 The [Listening Comprehension Center](http://127.0.0.1:8000/listening/)
-contains 18 original recordings across A1–C2 and 90 graded questions.
+links to 18 original tracks and 282 supplementary workshops across A1–C2.
+The [public listening catalogue](https://pyaochi.github.io/English/#listening)
+has 300 exercises with transcripts and 1,216 questions (90 original and
+1,126 supplementary). The workshops use bundled synthetic WAV recordings.
+The separate [course catalogue](https://pyaochi.github.io/English/#course)
+has 100 workshops per level, each with five practice and ten assessment items.
+
+For the 18 original tracks in Django:
 Search by topic or filter by level and accent. The news, interviews and
 lecture scenarios are teaching materials. The voices are synthesized.
 All MP3s are bundled under `static/listening/`, so playback requires

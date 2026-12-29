@@ -1,0 +1,109 @@
+field-011|At the counter|Listen: The red shelf|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I’d like those pears on the red shelf. Can I have five? Two pounds for them all? Good. I’ll pay in cash. Here are the coins.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+The red shelf — What is the customer buying?|Pears~Apples|I’d like those pears on the red shelf.|The customer names the chosen item.
+The red shelf — How many items are wanted?|Five~Four|Can I have five?|This number counts the items ordered.
+The red shelf — What is the total price?|Two pounds~Three pounds|Two pounds for them all?|The speaker gives the cost of the whole order.
+The red shelf — How will the customer pay?|In cash~By card|I’ll pay in cash.|The final payment choice settles the method.
+
+field-012|At the counter|Listen: A bag for school|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+These notebooks are just right. I need three, one for each class. So that’s six pounds altogether. Can I pay by card? I have no coins today.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+A bag for school — What is the customer buying?|Notebooks~Pencils|These notebooks are just right.|The customer names the chosen item.
+A bag for school — How many items are wanted?|Three~Two|I need three, one for each class.|This number counts the items ordered.
+A bag for school — What is the total price?|Six pounds~Five pounds|So that’s six pounds altogether.|The speaker gives the cost of the whole order.
+A bag for school — How will the customer pay?|By card~In cash|Can I pay by card?|The final payment choice settles the method.
+
+field-013|At the counter|Listen: At the flower cart|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+Please give me some yellow tulips. I want ten for our table. Eight euros for the lot sounds good. I’ll pay with my phone.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+At the flower cart — What is the customer buying?|Tulips~Roses|Please give me some yellow tulips.|The customer names the chosen item.
+At the flower cart — How many items are wanted?|Ten~Twelve|I want ten for our table.|This number counts the items ordered.
+At the flower cart — What is the total price?|Eight euros~Ten euros|Eight euros for the lot sounds good.|The speaker gives the cost of the whole order.
+At the flower cart — How will the customer pay?|With my phone~With coins|I’ll pay with my phone.|The final payment choice settles the method.
+
+field-014|At the counter|Listen: Summer drinks|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I’ll take the lemon drinks, please. We need four for the children. Is that twelve dollars in total? Great. I’ll pay by card.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Summer drinks — What is the customer buying?|Lemon drinks~Orange drinks|I’ll take the lemon drinks, please.|The customer names the chosen item.
+Summer drinks — How many items are wanted?|Four~Six|We need four for the children.|This number counts the items ordered.
+Summer drinks — What is the total price?|Twelve dollars~Four dollars|Is that twelve dollars in total?|The speaker gives the cost of the whole order.
+Summer drinks — How will the customer pay?|By card~In cash|I’ll pay by card.|The final payment choice settles the method.
+
+field-015|At the counter|Listen: A quick repair|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I’m looking for silver buttons. Yes, those are nice. I’ll take six. Three pounds for all of them is fine. I’ll use coins today.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+A quick repair — What is the customer buying?|Buttons~Zips|I’m looking for silver buttons.|The customer names the chosen item.
+A quick repair — How many items are wanted?|Six~Seven|I’ll take six.|This number counts the items ordered.
+A quick repair — What is the total price?|Three pounds~Six pounds|Three pounds for all of them is fine.|The speaker gives the cost of the whole order.
+A quick repair — How will the customer pay?|Coins~A card|I’ll use coins today.|The final payment choice settles the method.
+
+field-016|At the counter|Listen: The bakery window|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I want the round pies in the window. Can I have two in a box? So the total is nine euros. I’ll pay in cash, please.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+The bakery window — What is the customer buying?|Pies~Cakes|I want the round pies in the window.|The customer names the chosen item.
+The bakery window — How many items are wanted?|Two~Three|Can I have two in a box?|This number counts the items ordered.
+The bakery window — What is the total price?|Nine euros~Nineteen euros|So the total is nine euros.|The speaker gives the cost of the whole order.
+The bakery window — How will the customer pay?|In cash~By phone|I’ll pay in cash, please.|The final payment choice settles the method.
+
+field-017|At the counter|Listen: By the river shop|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+We would like postcards of the river. I’ll take eight. That makes four dollars in all. I can pay by phone. My wallet is at home.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+By the river shop — What is the customer buying?|Postcards~Maps|We would like postcards of the river.|The customer names the chosen item.
+By the river shop — How many items are wanted?|Eight~Eighteen|I’ll take eight.|This number counts the items ordered.
+By the river shop — What is the total price?|Four dollars~Eight dollars|That makes four dollars in all.|The speaker gives the cost of the whole order.
+By the river shop — How will the customer pay?|By phone~In cash|I can pay by phone.|The final payment choice settles the method.
+
+field-018|At the counter|Listen: Blue and white|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I’d like the blue mugs with white stars. Please wrap three for me. Fifteen pounds for the three? Fine. I’ll use my card.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Blue and white — What is the customer buying?|Mugs~Bowls|I’d like the blue mugs with white stars.|The customer names the chosen item.
+Blue and white — How many items are wanted?|Three~Five|Please wrap three for me.|This number counts the items ordered.
+Blue and white — What is the total price?|Fifteen pounds~Fifty pounds|Fifteen pounds for the three?|The speaker gives the cost of the whole order.
+Blue and white — How will the customer pay?|My card~Coins|I’ll use my card.|The final payment choice settles the method.
+
+field-019|At the counter|Listen: A snack for later|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+I’ll buy the cheese rolls for later. Put seven in a paper bag, please. The total is fourteen dollars, right? I’ll pay in cash.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+A snack for later — What is the customer buying?|Cheese rolls~Sweet buns|I’ll buy the cheese rolls for later.|The customer names the chosen item.
+A snack for later — How many items are wanted?|Seven~Eleven|Put seven in a paper bag, please.|This number counts the items ordered.
+A snack for later — What is the total price?|Fourteen dollars~Forty dollars|The total is fourteen dollars, right?|The speaker gives the cost of the whole order.
+A snack for later — How will the customer pay?|In cash~By card|I’ll pay in cash.|The final payment choice settles the method.
+
+field-020|At the counter|Listen: New plants for work|At the counter
+Match the product, quantity, price and payment method.
+Listen once without pausing. Keep the number of items separate from the total price. Replay to check your notes.
+These small plants are lovely. I need nine for the office. That comes to eighteen euros. Let me pay by card, please.
+Listening strategy: Keep the number of items separate from the total price.\nMatch the product, quantity, price and payment method.
+Choose the answer supported by the recording. Check the transcript after listening.
+New plants for work — What is the customer buying?|Small plants~Flower pots|These small plants are lovely.|The customer names the chosen item.
+New plants for work — How many items are wanted?|Nine~Five|I need nine for the office.|This number counts the items ordered.
+New plants for work — What is the total price?|Eighteen euros~Eighty euros|That comes to eighteen euros.|The speaker gives the cost of the whole order.
+New plants for work — How will the customer pay?|By card~With coins|Let me pay by card, please.|The final payment choice settles the method.

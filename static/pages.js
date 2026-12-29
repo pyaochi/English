@@ -126,12 +126,13 @@
     const descriptions={course:"Study a topic, practise, then score 8 out of 10 to master it.",path:"Follow the original learning path from A1 to C2.",exams:"Self-marked practice · Results are for study only.",ielts:"Academic and General Training reading practice · No official band scores.",quests:"Complete an unfinished activity at your level for 10 XP.",practice:"Choose a skill activity or revisit a lesson.",library:"Browse lessons, guides and practice across all levels."};
     let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
-    const bank={reading:"Reading",writing:"Writing"}[page];
+    const bank={reading:"Reading",writing:"Writing",listening:"Listening"}[page];
     let switcher="";
     if(bank){
       const activities=list.filter(r=>r.kind===bank),more=section==="related";
       list=more?list.filter(r=>r.kind!==bank):activities;
-      descriptions[page]=more?"Related lessons and other practice":`${list.length} ${page==="reading"?"reading exercises with answer explanations":"writing assignments with model responses and self-review criteria"} · A1–C2`;
+      const summary={reading:"reading exercises with answer explanations",writing:"writing assignments with model responses and self-review criteria",listening:"listening exercises with audio, transcripts and answer explanations"};
+      descriptions[page]=more?"Related lessons and other practice":`${list.length} ${summary[page]} · A1–C2`;
       switcher=more?link(page,`All ${bank.toLowerCase()} activities`):link(page+"/related","Related lessons and practice →");
     }
     main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>

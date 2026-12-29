@@ -46,18 +46,18 @@ active grammar items, 1,004 distinct stems before editorial cleanup.
 
 | Bank | Added since baseline | Available in Application | Minimum remaining |
 | --- | ---: | ---: | ---: |
-| In-depth course | 168 | 168 | 432 |
-| Grammar | 1,089 | 1,767 | 0 by count |
+| In-depth course | 600 | 600 | 0 by count |
+| Grammar | 1,839 | 2,517 | 0 by count |
 | Vocabulary | 1,880 | 2,000 | 0 by count |
 | Reading | 482 | 500 | 0 by count |
-| Listening | 11 | 29 | 271 |
+| Listening | 282 | 300 | 0 by count |
 | Writing | 282 | 300 | 0 by count |
 | Speaking | 8 | 26 | Open |
 | IELTS reading workshops | 4 | 4 | Open |
 
-The 351 published lessons include the existing 183. The 497 comprehension
+The 783 published lessons include the existing 183. The 768 comprehension
 workshops use additional lesson rows for storage and are excluded from that
-total. Course shortfalls by level: A1 0, A2 52, B1 92, B2 97, C1 95, C2 96.
+total. Each level has 100 course workshops, for 3,000 practice and 6,000 assessment items.
 Migration 0032 and the guides import add independent exercises, solutions and
 summaries to all 45 original grammar guides. They retain their original two
 guided questions, three quiz items and ten assessment items. The 45 upgrades
@@ -121,18 +121,24 @@ and one C1 lesson on relative clauses. Three overlapping drafts were excluded.
   Added 50 practice and 100 assessment items including 90 shared with grammar.
   In-memory grading verified 720 A2 answers and 48 completions. Integrity,
   foreign keys and repeat dry run passed.
-- Resume with A2 49–58. Work one level at a time, ten per batch except
-  for the final remainder at each level. Keep the preview server stopped.
+- Added 52 A2, 92 B1, 97 B2, 95 C1 and 96 C2 workshops in batches of up to ten.
+  Some analyse identified writing models with separate teaching and assessments.
+  Repeat course import verified all six levels without additions.
+- Added 271 listening exercises in 27 batches of ten and one final exercise:
+  50 each at A1–B2, 40 at C1 and 31 at C2. Total: 18 original tracks plus
+  282 workshops, with 1,216 questions. New tracks alternate two synthetic voices.
+  Repeated question structures, distractor quality, CEFR fit and pronunciation
+  still need individual editorial review. Continue with speaking and broader QA.
 Baseline resource counts are inventories; legacy items may need editing to
 meet the new criteria. The four IELTS reading workshops are separate from
 the general reading total. No additional full mock form has been installed.
 
-Grammar: 1,035 items shared with the courses plus 54 standalone items. All
+Grammar expansion: 1,785 items shared with the courses plus 54 standalone items. The previous
 1,767 accepted their stored answers and rejected blanks. Comparing normalized
 prompt, sorted choices, passage and matching parts found 1,767 distinct combinations.
 Repeated punctuation stems have different sentences; the repeated inversion
 stem has different subjects and auxiliaries. This check cannot prove semantic
-uniqueness. The bank is still heavily weighted toward multiple choice (1,710).
+uniqueness. The bank is still heavily weighted toward multiple choice (2,460).
 The other formats are matching, short answer, true/false, gap, correction,
 arrangement, transformation, inflection and grammatical identification.
 
@@ -185,6 +191,8 @@ practise one writing skill and are not full IELTS simulations.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Reading | 65 | 64 | 95 | 135 | 94 | 47 | 500 |
 | Writing | 64 | 64 | 44 | 44 | 45 | 39 | 300 |
+| Course | 100 | 100 | 100 | 100 | 100 | 100 | 600 |
+| Listening | 56 | 55 | 54 | 54 | 45 | 36 | 300 |
 
 Original reading, listening and IELTS expansion packs: 36, 42 and 18 questions respectively.
 Each explanation quotes a checked substring of the source. The eleven local
@@ -216,7 +224,13 @@ keys, explanations, bank metadata and recordings. `tools/check_pack.py A1 A2 B1 
 course submissions in an in-memory database copy. Run Django tests for
 review intervals, private histories, answer keys and replay safeguards.
 
-Latest verification: all 120 Django tests passed at A1 close. In-memory course runs
+Course and listening release: isolated grading accepted 9,000 course answers and
+recorded 600 completions. The export has 1,943 activities and 13,215 question
+records. All 300 listening files and transcripts were distinct. Browser checks
+at 360 and 1,366 pixels covered both catalogues, level filters, question keys
+and explanations. Playback was sampled. SQLite integrity check returned `ok`.
+
+Historical verification: all 120 Django tests passed at A1 close. In-memory course runs
 graded all 2,520 answers across six levels. A separate rolled-back run graded all 45 guides.
 The installed audit verified 192 workshops. A previous signed-in check opened the initial 41
 workshops, submitted each test, opened the 30 new word pages, scored

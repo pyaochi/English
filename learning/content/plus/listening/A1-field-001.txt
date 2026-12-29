@@ -1,0 +1,109 @@
+field-001|Voice messages|Listen: Lunch trays|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hi, it’s Eva. I’m in the school kitchen. We need help with lunch. Can you come at eleven? Please bring your apron. We have plates here.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+Lunch trays — Who is calling?|Eva~Emma|Hi, it’s Eva.|The caller gives a name at the start.
+Lunch trays — Where is the caller now?|In the school kitchen~In the gym|I’m in the school kitchen.|Listen for the current location after I’m.
+Lunch trays — When should you come?|At eleven~At twelve|Can you come at eleven?|This time belongs to the visit.
+Lunch trays — What does the caller ask for?|Your apron~A plate|Please bring your apron.|The request tells you what to bring.
+
+field-002|Voice messages|Listen: The broken wheel|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hello, this is Rob. I’m outside the bike shop. My bike has a broken wheel. Come at half past two and bring the car. We can take it home together.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+The broken wheel — Who is calling?|Rob~Ron|Hello, this is Rob.|The caller gives a name at the start.
+The broken wheel — Where is the caller now?|Outside the bike shop~Outside the station|I’m outside the bike shop.|Listen for the current location after I’m.
+The broken wheel — When should you come?|At half past two~At two|Come at half past two and bring the car.|This time belongs to the visit.
+The broken wheel — What does the caller ask for?|The car~The pump|Come at half past two and bring the car.|The request tells you what to bring.
+
+field-003|Voice messages|Listen: Flowers for a friend|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+It’s Nina here. I’m at the flower stall. The roses are lovely today. Can you come before noon? Bring the blue vase from the hall, please.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+Flowers for a friend — Who is calling?|Nina~Mina|It’s Nina here.|The caller gives a name at the start.
+Flowers for a friend — Where is the caller now?|At the flower stall~At home|I’m at the flower stall.|Listen for the current location after I’m.
+Flowers for a friend — When should you come?|Before noon~After lunch|Can you come before noon?|This time belongs to the visit.
+Flowers for a friend — What does the caller ask for?|The blue vase~The red vase|Bring the blue vase from the hall, please.|The request tells you what to bring.
+
+field-004|Voice messages|Listen: Supper on the roof|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hi, Leo here. I’m on the roof. Our table is ready. Please come up at six. Can you bring two forks? I have chairs for us.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+Supper on the roof — Who is calling?|Leo~Luis|Hi, Leo here.|The caller gives a name at the start.
+Supper on the roof — Where is the caller now?|On the roof~In the lift|I’m on the roof.|Listen for the current location after I’m.
+Supper on the roof — When should you come?|At six~At seven|Please come up at six.|This time belongs to the visit.
+Supper on the roof — What does the caller ask for?|Two forks~Two chairs|Can you bring two forks?|The request tells you what to bring.
+
+field-005|Voice messages|Listen: A hungry puppy|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hello, it’s Jane. I’m at the animal centre. The little dog is hungry. Come after school and bring some dog food. He has a warm bed now.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+A hungry puppy — Who is calling?|Jane~June|Hello, it’s Jane.|The caller gives a name at the start.
+A hungry puppy — Where is the caller now?|At the animal centre~At the market|I’m at the animal centre.|Listen for the current location after I’m.
+A hungry puppy — When should you come?|After school~Before school|Come after school and bring some dog food.|This time belongs to the visit.
+A hungry puppy — What does the caller ask for?|Some dog food~A blanket|Come after school and bring some dog food.|The request tells you what to bring.
+
+field-006|Voice messages|Listen: The last box|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+It’s Tom. I’m in the garage. All the boxes are ready except one. Please come at four. I need some tape to close it. Can you bring some?
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+The last box — Who is calling?|Tom~Tim|It’s Tom.|The caller gives a name at the start.
+The last box — Where is the caller now?|In the garage~In the bedroom|I’m in the garage.|Listen for the current location after I’m.
+The last box — When should you come?|At four~At five|Please come at four.|This time belongs to the visit.
+The last box — What does the caller ask for?|Some tape~A pen|I need some tape to close it.|The request tells you what to bring.
+
+field-007|Voice messages|Listen: Fruit for the class|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hi, this is Alice. I’m at the fruit market. I have apples for the children. Meet me here in ten minutes. Bring a big basket for the fruit.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+Fruit for the class — Who is calling?|Alice~Anna|Hi, this is Alice.|The caller gives a name at the start.
+Fruit for the class — Where is the caller now?|At the fruit market~In class|I’m at the fruit market.|Listen for the current location after I’m.
+Fruit for the class — When should you come?|In ten minutes~In twenty minutes|Meet me here in ten minutes.|This time belongs to the visit.
+Fruit for the class — What does the caller ask for?|A big basket~A small cup|Bring a big basket for the fruit.|The request tells you what to bring.
+
+field-008|Voice messages|Listen: The little stage|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hello, Owen here. I’m behind the stage. We have music but no lights. Come before the show. Please bring your lamp from home.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+The little stage — Who is calling?|Owen~Oliver|Hello, Owen here.|The caller gives a name at the start.
+The little stage — Where is the caller now?|Behind the stage~In the audience|I’m behind the stage.|Listen for the current location after I’m.
+The little stage — When should you come?|Before the show~After the show|Come before the show.|This time belongs to the visit.
+The little stage — What does the caller ask for?|Your lamp~Your radio|Please bring your lamp from home.|The request tells you what to bring.
+
+field-009|Voice messages|Listen: After the storm|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+Hi, it’s Rosa. I’m in the back garden. There are leaves everywhere. Can you come this afternoon? Please bring a broom. We can clean the path together.
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+After the storm — Who is calling?|Rosa~Ruth|Hi, it’s Rosa.|The caller gives a name at the start.
+After the storm — Where is the caller now?|In the back garden~On the street|I’m in the back garden.|Listen for the current location after I’m.
+After the storm — When should you come?|This afternoon~Tomorrow morning|Can you come this afternoon?|This time belongs to the visit.
+After the storm — What does the caller ask for?|A broom~A coat|Please bring a broom.|The request tells you what to bring.
+
+field-010|Voice messages|Listen: The long painting|Voice messages
+Identify the caller, a place, a time and a request.
+Listen once without pausing. Write down the name first and check the last action. Replay to check your notes.
+This is Dan. I’m at the art shop. The picture is too long for my bag. Come at ten thirty. Can you bring a cardboard tube for it?
+Listening strategy: Write down the name first and check the last action.\nIdentify the caller, a place, a time and a request.
+Choose the answer supported by the recording. Check the transcript after listening.
+The long painting — Who is calling?|Dan~Ben|This is Dan.|The caller gives a name at the start.
+The long painting — Where is the caller now?|At the art shop~At the bus stop|I’m at the art shop.|Listen for the current location after I’m.
+The long painting — When should you come?|At ten thirty~At nine thirty|Come at ten thirty.|This time belongs to the visit.
+The long painting — What does the caller ask for?|A cardboard tube~A picture book|Can you bring a cardboard tube for it?|The request tells you what to bring.

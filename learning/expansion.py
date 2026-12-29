@@ -448,7 +448,7 @@ def import_rows(series, level, rows, dry=False):
         else:
             validate(row,seen)
     created = 0
-    size = {"words": 50, "reading": 10, "writing": 10}.get(series, 20)
+    size = {"words": 50, "course": 10, "reading": 10, "writing": 10, "listening": 10}.get(series, 20)
     for i in range(0,len(rows),size):
         with transaction.atomic():
             batch = rows[i:i+size]

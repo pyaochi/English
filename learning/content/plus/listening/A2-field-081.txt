@@ -1,0 +1,109 @@
+field-081|Bookings by phone|Listen: An anniversary lunch|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+I’d like lunch on Sunday, not Saturday. There will be six of us. Could we have a round table so we can all talk? Please confirm by email. I check my inbox every evening.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+An anniversary lunch — Which day does the caller want?|Sunday~Saturday|I’d like lunch on Sunday, not Saturday.|The chosen day belongs to the booking.
+An anniversary lunch — How many people are coming?|Six~Sixteen|There will be six of us.|The number includes the whole group.
+An anniversary lunch — What does the caller request?|A round table~A private room|Could we have a round table so we can all talk?|This extra detail describes a specific need.
+An anniversary lunch — How should the business reply?|By email~By phone|Please confirm by email.|The last instruction gives the preferred contact method.
+
+field-082|Bookings by phone|Listen: Lessons on ice|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+Can I book a skating lesson for Thursday? It’s for two people. Could you provide large skates for us? We both have big feet. Please reply by text because I’m at work.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Lessons on ice — Which day does the caller want?|Thursday~Tuesday|Can I book a skating lesson for Thursday?|The chosen day belongs to the booking.
+Lessons on ice — How many people are coming?|Two~Three|It’s for two people.|The number includes the whole group.
+Lessons on ice — What does the caller request?|Large skates~Small helmets|Could you provide large skates for us?|This extra detail describes a specific need.
+Lessons on ice — How should the business reply?|By text~By letter|Please reply by text because I’m at work.|The last instruction gives the preferred contact method.
+
+field-083|Bookings by phone|Listen: A night at the inn|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+We need rooms for Friday night. We’re a group of eight. Can we get breakfast before seven? We have an early walk. Please confirm by phone after five today.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+A night at the inn — Which day does the caller want?|Friday~Monday|We need rooms for Friday night.|The chosen day belongs to the booking.
+A night at the inn — How many people are coming?|Eight~Eighteen|We’re a group of eight.|The number includes the whole group.
+A night at the inn — What does the caller request?|Breakfast before seven~Dinner after ten|Can we get breakfast before seven?|This extra detail describes a specific need.
+A night at the inn — How should the business reply?|By phone~By email|Please confirm by phone after five today.|The last instruction gives the preferred contact method.
+
+field-084|Bookings by phone|Listen: The harbour tour|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+Is your tour available on Wednesday? There are five people in our family. We need a guide who speaks Spanish for my parents. Could you reply by email? My number has changed.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+The harbour tour — Which day does the caller want?|Wednesday~Sunday|Is your tour available on Wednesday?|The chosen day belongs to the booking.
+The harbour tour — How many people are coming?|Five~Four|There are five people in our family.|The number includes the whole group.
+The harbour tour — What does the caller request?|A guide who speaks Spanish~A map in French|We need a guide who speaks Spanish for my parents.|This extra detail describes a specific need.
+The harbour tour — How should the business reply?|By email~By text|Could you reply by email?|The last instruction gives the preferred contact method.
+
+field-085|Bookings by phone|Listen: Birthday bowling|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+Please save a lane for Saturday afternoon. We have nine players. Could you arrange a cake with no nuts for the birthday girl? Send the details by text to my mobile.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Birthday bowling — Which day does the caller want?|Saturday~Friday|Please save a lane for Saturday afternoon.|The chosen day belongs to the booking.
+Birthday bowling — How many people are coming?|Nine~Nineteen|We have nine players.|The number includes the whole group.
+Birthday bowling — What does the caller request?|A cake with no nuts~A cheese pizza|Could you arrange a cake with no nuts for the birthday girl?|This extra detail describes a specific need.
+Birthday bowling — How should the business reply?|By text~By post|Send the details by text to my mobile.|The last instruction gives the preferred contact method.
+
+field-086|Bookings by phone|Listen: Visiting the stables|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+I’m calling about riding on Tuesday. There are three of us and we’re all new. Can you give us a beginner lesson first? Please confirm by phone. I’d like to ask about shoes too.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Visiting the stables — Which day does the caller want?|Tuesday~Thursday|I’m calling about riding on Tuesday.|The chosen day belongs to the booking.
+Visiting the stables — How many people are coming?|Three~Two|There are three of us and we’re all new.|The number includes the whole group.
+Visiting the stables — What does the caller request?|A beginner lesson~A fast ride|Can you give us a beginner lesson first?|This extra detail describes a specific need.
+Visiting the stables — How should the business reply?|By phone~By email|Please confirm by phone.|The last instruction gives the preferred contact method.
+
+field-087|Bookings by phone|Listen: Morning at the spa|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+Can we come on Monday morning? I’d like to book for four adults. One guest needs step-free access because she uses a wheelchair. Please send your answer by email today.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+Morning at the spa — Which day does the caller want?|Monday~Sunday|Can we come on Monday morning?|The chosen day belongs to the booking.
+Morning at the spa — How many people are coming?|Four~Five|I’d like to book for four adults.|The number includes the whole group.
+Morning at the spa — What does the caller request?|Step-free access~A private garden|One guest needs step-free access because she uses a wheelchair.|This extra detail describes a specific need.
+Morning at the spa — How should the business reply?|By email~By letter|Please send your answer by email today.|The last instruction gives the preferred contact method.
+
+field-088|Bookings by phone|Listen: The school band trip|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+We want the studio on Friday. There will be twelve musicians. Could we borrow a drum kit? We can bring everything else. Please reply by text during my lesson so I can read it later.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+The school band trip — Which day does the caller want?|Friday~Saturday|We want the studio on Friday.|The chosen day belongs to the booking.
+The school band trip — How many people are coming?|Twelve~Twenty|There will be twelve musicians.|The number includes the whole group.
+The school band trip — What does the caller request?|A drum kit~A piano|Could we borrow a drum kit?|This extra detail describes a specific need.
+The school band trip — How should the business reply?|By text~By phone call|Please reply by text during my lesson so I can read it later.|The last instruction gives the preferred contact method.
+
+field-089|Bookings by phone|Listen: An afternoon on wheels|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+I’d like bikes for Wednesday. We have seven riders. Can one bike have a basket for my shopping? Please let me know by phone before lunch. I’ll be at home.
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+An afternoon on wheels — Which day does the caller want?|Wednesday~Thursday|I’d like bikes for Wednesday.|The chosen day belongs to the booking.
+An afternoon on wheels — How many people are coming?|Seven~Eleven|We have seven riders.|The number includes the whole group.
+An afternoon on wheels — What does the caller request?|A basket~A bell and lights|Can one bike have a basket for my shopping?|This extra detail describes a specific need.
+An afternoon on wheels — How should the business reply?|By phone~By email|Please let me know by phone before lunch.|The last instruction gives the preferred contact method.
+
+field-090|Bookings by phone|Listen: The history walk|Bookings by phone
+Listen for a booking day, number of people, special need and contact method.
+Listen once without pausing. Write the final choice when two options are mentioned. Replay to check your notes.
+We’d like places on Sunday morning for ten students. Please include a stop at the castle. We’re studying the old walls this term. Can you confirm by email using the school address?
+Listening strategy: Write the final choice when two options are mentioned.\nListen for a booking day, number of people, special need and contact method.
+Choose the answer supported by the recording. Check the transcript after listening.
+The history walk — Which day does the caller want?|Sunday~Tuesday|We’d like places on Sunday morning for ten students.|The chosen day belongs to the booking.
+The history walk — How many people are coming?|Ten~Twenty|We’d like places on Sunday morning for ten students.|The number includes the whole group.
+The history walk — What does the caller request?|A stop at the castle~A boat ride|Please include a stop at the castle.|This extra detail describes a specific need.
+The history walk — How should the business reply?|By email~By text|Can you confirm by email using the school address?|The last instruction gives the preferred contact method.
