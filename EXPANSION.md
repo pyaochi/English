@@ -44,11 +44,11 @@ active grammar items, 1,004 distinct stems before editorial cleanup.
 
 ## Subsequent batches
 
-| Bank | Added since baseline | Installed | Minimum remaining |
+| Bank | Added since baseline | Available in Application | Minimum remaining |
 | --- | ---: | ---: | ---: |
 | In-depth course | 168 | 168 | 432 |
 | Grammar | 1,089 | 1,767 | 0 by count |
-| Vocabulary | 50 | 170 | 1,830 |
+| Vocabulary | 1,880 | 2,000 | 0 by count |
 | Reading | 9 | 27 | 473 |
 | Listening | 11 | 29 | 271 |
 | Writing | 8 | 26 | 274 |
@@ -136,11 +136,32 @@ uniqueness. The bank is still heavily weighted toward multiple choice (1,710).
 The other formats are matching, short answer, true/false, gap, correction,
 arrangement, transformation, inflection and grammatical identification.
 
-Vocabulary: two A1 groups, an A2 rail travel group and C1 and C2 collections
+Initial vocabulary expansion: two A1 groups, an A2 rail travel group and C1 and C2 collections
 linked to the proposal and rhetorical criticism workshops. The 2,166 dictionary candidates from
 `tools/lexicon.py` are unreviewed drafts outside the import directory.
 Review counters start at migration 0029. Delayed recall only counts a
 previously learned word due on a later date. Cards include self-ratings.
+
+### Vocabulary batches 2–38
+
+Added 1,830 headwords in 36 batches of 50 and a final batch of 30 via
+`tools/import_lexicon.py`. Each transaction checked the source fields and
+collection links against the saved records. The regular `import_expansion`
+command also loads these files. Migration 0033 fills the 120 original entries'
+related forms, combinations and learner notes without changing their IDs.
+
+Available in Application: A1 309, A2 280, B1 490, B2 546, C1 202, C2 173.
+Every entry feeds the GitHub Pages word bank and vocabulary flashcards.
+The 131 grammar cards count separately. Browser study sets use alphabetical
+groups of up to 50 within the selected level, independent of import batches.
+
+Sources and permissions: `static/word-credits.txt`. `sources.tsv` records
+WordNet POS/offset and Tatoeba IDs where used; blanks denote authored examples
+or entries. Simplified glosses and original examples include beginner material.
+Level labels are estimates. Automated example matching, pronunciation conversion
+and extraction of word combinations require further editorial review. A broader
+category, related word or comparison is indicated when a synonym or direct
+opposite is unavailable. Counts measure inventory, not editorial approval.
 
 Original reading, listening and IELTS packs: 36, 42 and 18 questions respectively.
 Unreviewed passages from `tools/passage_editor.py` are excluded from all counts.

@@ -416,6 +416,12 @@ def load(series, level, dry=False):
     if series == "grammar":
         return grammar_pack(level, dry)
     rows = records(series,level)
+    return import_rows(series, level, rows, dry)
+
+
+@transaction.atomic
+def import_rows(series, level, rows, dry=False):
+    """Validate and persist a sequence of parsed content records."""
     check_distinct(series, rows)
     seen, keys = set(), set()
     for row in rows:
@@ -442,9 +448,10 @@ def load(series, level, dry=False):
         else:
             validate(row,seen)
     created = 0
-    for i in range(0,len(rows),20):
+    size = 50 if series == "words" else 20
+    for i in range(0,len(rows),size):
         with transaction.atomic():
-            batch = rows[i:i+20]
+            batch = rows[i:i+size]
             if series=="words":
                 for row in batch:
                     obj, new = VocabularyEntry.objects.get_or_create(term__iexact=row["key"],
@@ -455,7 +462,15 @@ def load(series, level, dry=False):
                         defaults={"name":"Word study · "+row["topic"],"position":100+int(row["category"])})
                     obj.collections.add(group)
                     created += new
-                count = VocabularyEntry.objects.filter(term__in=[r["key"] for r in batch]).count()
+                stored = {obj.term:obj for obj in VocabularyEntry.objects.filter(
+                    term__in=[r["key"] for r in batch]).prefetch_related("collections")}
+                for row in batch:
+                    obj = stored.get(row["key"])
+                    if (not obj or obj.level_id != level or
+                        any(getattr(obj, k) != v for k,v in row["fields"].items()) or
+                        "plus-"+slugify(row["topic"]) not in {c.slug for c in obj.collections.all()}):
+                        raise ValueError(f"Vocabulary read-back mismatch: {row['key']}")
+                count = len(stored)
             elif series in ("writing","speaking"):
                 model = WritingTask if series=="writing" else SpeakingLesson
                 for row in batch:

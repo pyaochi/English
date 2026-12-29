@@ -113,7 +113,7 @@
     function update(){
       const q=search.value.trim().toLowerCase();
       const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
-        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,
+        [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,r.part_of_speech,r.collocations,
           ...(r.deck?window.grammarCards[r.deck].map(card=>card[0]):[])].join(" ").toLowerCase().includes(q));
       $("#count").textContent=filtered.length+" results";
       $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
@@ -140,15 +140,23 @@
       <strong>${done(r)?"✓ Review":state.scores[r.id]?"Try again":"Open"} →</strong>`,`panel guide-card ${r.skill}`)).join("")}</div>`,page==="quests"?state.level:"");
   }
   function dictionary(){
-    main.innerHTML=`<h1>Vocabulary</h1><p class="intro">Open a word to reveal its definition and examples.</p><div class="filters">${link("wordlessons","Vocabulary lessons →")}${link("cards/vocabulary","Vocabulary flashcards →")}${link("cards","Grammar flashcards →")}</div>`;
-    filterBox(words,items=>`<div class="list">${items.map(w=>`<details class="panel reference word"><summary>${esc(w.term)}<small>${w.level_id} · ${esc(w.part_of_speech)}</small></summary>${definition(w)}</details>`).join("")}</div>`);
+    main.innerHTML=`<h1>Vocabulary</h1><p class="intro">${words.length.toLocaleString("en")} entries · Open any word for examples or study it as a flashcard.</p><div class="filters">${link("wordlessons","Vocabulary lessons →")}${link("cards/vocabulary","Vocabulary flashcards →")}${link("cards","Grammar flashcards →")}<a href="static/word-credits.txt">Sources & licences</a></div>`;
+    const byTerm=new Map(words.map(w=>[w.term,w]));
+    filterBox(words,items=>`<div class="list">${items.map(w=>`<details class="panel reference word" data-word="${esc(w.term)}"><summary>${esc(w.term)}<small>${w.level_id} · ${esc(w.part_of_speech)}</small></summary></details>`).join("")}</div>`);
+    $("#results").addEventListener("toggle",e=>{
+      const el=e.target,w=byTerm.get(el.dataset.word);
+      if(w&&el.open&&el.childElementCount===1)el.insertAdjacentHTML("beforeend",
+        definition(w)+link("cards/vocabulary/"+encodeURIComponent(w.term),"Study this card →","textlink"));
+    },true);
   }
   function definition(w){
-    return text(`${w.ipa} · ${w.pronunciation}`)+`<button class="textlink" data-say="${esc(w.term)}">Listen ${icon("headphones")}</button>`+
-      text(w.definition)+[w.example,w.second_example,w.usage,w.collocations,w.related_forms,w.mistake].map(text).join("")+
-      (w.synonyms?text("Similar: "+w.synonyms):"")+(w.antonyms?text("Contrast: "+w.antonyms):"");
+    const field=(label,value)=>value?`<p><b>${label}:</b> ${esc(value)}</p>`:"";
+    return text(`${w.level_id} · ${w.part_of_speech} · ${w.ipa} · ${w.pronunciation}`)+`<button class="textlink" data-say="${esc(w.term)}" data-lang="${w.us?'en-US':'en-GB'}">Listen ${icon("headphones")}</button>`+
+      field("Meaning",w.definition)+text(w.example)+text(w.second_example)+field("Usage",w.usage)+
+      field("Word combinations",w.collocations)+field("Related forms",w.related_forms)+
+      field("Similar or related",w.synonyms)+field("Contrast",w.antonyms)+field("Watch out",w.mistake);
   }
-  function flashcards(mode){
+  function flashcards(mode,term){
     const vocab=mode==="vocabulary";
     const groups=vocab?Object.fromEntries(levels.map(l=>[l,words.filter(w=>w.level_id===l)])):window.grammarCards;
     const all=Object.values(groups).flat();
@@ -158,6 +166,7 @@
       <a href="#cards/vocabulary" ${vocab?'aria-current="page"':""}>Vocabulary</a></div>
       <div class="finder"><select aria-label="Choose a deck"><option value="">All ${vocab?"levels":"topics"}</option>
       ${Object.keys(groups).map(g=>`<option>${esc(g)}</option>`).join("")}</select>
+      ${vocab?`<select id="subset" aria-label="Study set"></select>`:""}
       <button id="mix">Shuffle</button><small id="position"></small></div>
       <div class="actions" id="card-lesson"></div>
       <progress aria-label="Card position"></progress>
@@ -165,7 +174,8 @@
       <div id="meaning" hidden></div>
       <button class="primary" id="flip" aria-controls="meaning" aria-expanded="false">Show answer</button></article>
       <div class="between"><button id="prev">← Previous</button>
-      <select id="jump" aria-label="Jump to a card"></select><button id="forward">Next →</button></div></section>`;
+      <select id="jump" aria-label="Jump to a card"></select><button id="forward">Next →</button></div>
+      ${vocab?'<a class="textlink" href="static/word-credits.txt">Sources & licences</a>':""}</section>`;
     const topic=$(".deck .finder select"), jump=$("#jump"), flip=$("#flip"), meaning=$("#meaning");
     function show(){
       window.speechSynthesis?.cancel();
@@ -192,8 +202,19 @@
       flip.setAttribute("aria-expanded",String(!meaning.hidden));
       flip.textContent=meaning.hidden?(vocab?"Reveal meaning":"Show answer"):"Hide answer";
     };
+    function chooseSet(){
+      const pool=groups[topic.value]||words;
+      const set=$("#subset");
+      set.innerHTML=`<option value="">All ${pool.length} words</option>`+
+        Array.from({length:Math.ceil(pool.length/50)},(_,j)=>{
+          const from=j*50,end=Math.min(from+50,pool.length);
+          return `<option value="${from}">${from+1}–${end} · ${esc(pool[from].term)} – ${esc(pool[end-1].term)}</option>`;
+        }).join("");
+      set.onchange=()=>start(set.value===""?pool:pool.slice(+set.value,+set.value+50));
+      start(pool);
+    }
     topic.onchange=()=>{
-      if(vocab)return start(groups[topic.value]||all);
+      if(vocab)return chooseSet();
       const review=reviews.find(r=>r.deck===topic.value);
       location.hash=review?"cards/"+review.key:"cards";
     };
@@ -203,7 +224,12 @@
     $("#forward").onclick=()=>{i=(i+1)%deck.length;show();};
     const selected=reviews.find(r=>r.key===mode);
     if(selected)topic.value=selected.deck;
-    start(vocab?shuffle(all):groups[topic.value]||all);
+    if(vocab){
+      chooseSet();
+      const index=words.findIndex(w=>encodeURIComponent(w.term)===term);
+      if(index>=0){i=index;show();}
+      else start(shuffle(words));
+    }else start(groups[topic.value]||all);
   }
   function mark(row,score,passed){
     state.scores[row.id]={mark:score,at:Date.now()};
@@ -326,7 +352,7 @@
     else if(active==="settings")settings();
     else if(active==="progress")main.innerHTML=`<h1>Progress</h1><p class="intro">${lessons.filter(done).length} of ${lessons.length} lessons mastered · ${complete().length} activities completed</p>${cards()}<br>${history(rows.length)}`;
     else if(active==="vocabulary"||active==="words")dictionary();
-    else if(active==="cards")flashcards(id);
+    else if(active==="cards")flashcards(id,section);
     else catalog(active);
     window.scrollTo(0,0);
     main.focus({preventScroll:true});
@@ -337,7 +363,7 @@
     if(!window.speechSynthesis){button.textContent="Speech unavailable on this device";return;}
     speechSynthesis.cancel();
     const voice=new SpeechSynthesisUtterance(button.dataset.say);
-    voice.lang="en-GB";
+    voice.lang=button.dataset.lang||"en-GB";
     speechSynthesis.speak(voice);
   });
   $("nav").addEventListener("click",()=>navigation(false));

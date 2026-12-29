@@ -83,6 +83,11 @@ class Command(BaseCommand):
         words = list(VocabularyEntry.objects.order_by("term").values(
             "level_id","term","part_of_speech","definition","example","pronunciation","ipa",
             "synonyms","antonyms","usage","second_example","related_forms","collocations","mistake"))
+        american = set(VocabularyEntry.objects.filter(
+            collections__slug__startswith="plus-lexicon-").values_list("term",flat=True))
+        for word in words:
+            if word["term"] in american:
+                word["us"] = True
         if len({r["id"] for r in rows}) != len(rows):
             raise CommandError("Duplicate page ID")
         used = set()

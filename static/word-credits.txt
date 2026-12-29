@@ -1,0 +1,121 @@
+English Mastery — vocabulary sources and usage notes
+
+The additional Lexicon collections combine selected and adapted content:
+
+• WordNet 3.0 (https://wordnet.princeton.edu/): senses, definitions and
+  lexical relations. A related category or a comparison is not necessarily
+  a synonym or an opposite. See the licence below.
+• Masato Kikuchi, Masatsugu Ono, Toshioki Soga, Tetsu Tanabe, Tadachika Ozono.
+  CEFR-Annotated WordNet: LLM-Based Proficiency-Guided Semantic Database
+  for Language Learning. LREC 2026, pp. 3645–3661.
+  https://doi.org/10.5281/zenodo.17395388
+  Selected and grouped sense labels under CC BY 4.0:
+  https://creativecommons.org/licenses/by/4.0/
+  Levels are estimates for the selected meaning. Examples may include
+  vocabulary above that level.
+• CMU Pronouncing Dictionary (https://github.com/cmusphinx/cmudict):
+  converted to broad American IPA and approximate stress guides. Capitals
+  mark the stressed syllable. Device speech may use a different accent.
+• Tatoeba contributors, English CC0 export (examples and phrase excerpts):
+  https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Examples were selected with automated part-of-speech and semantic
+  matching. A word may have other senses. Phrases illustrate attested
+  contexts rather than frequency rankings.
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by
+Princeton University under the following license.  By obtaining, using
+and/or copying this software and database, you agree that you have
+read, understood, and will comply with these terms and conditions.:
+
+Permission to use, copy, modify and distribute this software and
+database and its documentation for any purpose and without fee or
+royalty is hereby granted, provided that you agree to comply with
+the following copyright notice and statements, including the disclaimer,
+and that the same appear on ALL copies of the software, database and
+documentation, including modifications that you make for internal
+use or for distribution.
+
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.
+
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR
+OTHER RIGHTS.
+
+The name of Princeton University or Princeton may not be used in
+advertising or publicity pertaining to distribution of the software
+and/or database.  Title to copyright in this software, database and
+any associated documentation shall at all times remain with
+Princeton University and LICENSEE agrees to preserve same.
+
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+This work was supported in part by funding from the Defense Advanced
+Research Projects Agency, the Office of Naval Research and the National
+Science Foundation of the United States of America, and by member
+companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+NOTICE
+======
+Project: CEFR‑Annotated WordNet & SemCor‑CEFR Resources
+Copyright © 2025 Masato Kikuchi, Masatsugu Ono, Toshioki Soga, Tetsu Tanabe, and Tadachika Ozono.
+All rights reserved where applicable. See license details below.
+
+This product includes data from WordNet 3.0 and SemCor 3.0, created by Princeton University.
+WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.
+See LICENSES/WORDNET-3.0-LICENSE.txt and LICENSES/SEMCOR-3.0-LICENSE.txt for full terms.
+
+Our original CEFR annotations, splits, and metadata are released under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSES/CC-BY-4.0.txt.
+
+No EVP content (entries, examples, glosses, or metadata) is redistributed in this release.
+
+License Summary (Which license applies to which files)
+------------------------------------------------------
+• wordnet_sensekey_cefr.tsv  → CC BY 4.0 (labels) + Princeton WordNet 3.0 license (sense keys)
+• semcor_instance_cefr.tsv   → CC BY 4.0 (labels) + Princeton WordNet/SemCor license (instance IDs)
+• train.jsonl, valid.jsonl   → CC BY 4.0 (labels/splits) + Princeton WordNet/SemCor license (SemCor text)
+
+Trademark Notice
+----------------
+“WordNet” is a registered trademark of Princeton University. No endorsement by Princeton University is
+implied. Refer to the Princeton license texts for details.
+
+Contact
+-------
+For questions about this release, contact the authors via the e-mail addresses listed in the paper.

@@ -53,10 +53,18 @@ interaction. No keystrokes, transcripts or page URLs are sent by the timer.
 
 ## Vocabulary development
 
-The [Vocabulary Center](http://127.0.0.1:8000/vocabulary/) includes 170
-unique words and phrases in 25 collections after expansion. Search or filter
+The [word bank](https://pyaochi.github.io/English/#vocabulary) and
+[vocabulary flashcards](https://pyaochi.github.io/English/#cards/vocabulary)
+share 2,000 unique entries. Filter the deck by CEFR level or choose a study
+set of up to 50 words. Each entry in the word bank links to its card.
+See [sources and licences](static/word-credits.txt) for attribution.
+CEFR levels and automatically matched examples are study aids subject to review.
+
+The Django [Vocabulary Center](http://127.0.0.1:8000/vocabulary/) includes
+the same words and phrases in 65 collections after expansion. Search or filter
 before starting flashcards, quizzes, matching, spelling or word scrambles.
-Pronunciation uses British IPA and an approximate spelling guide. Listen
+Pronunciation uses British IPA for the original material and American IPA
+for the Lexicon collections, with approximate pronunciation guides. Listen
 uses the browser's speech synthesis and depends on installed voices.
 Some entries give contextual contrasts where no direct antonym exists.
 
@@ -68,8 +76,10 @@ The five-item daily challenge resets at midnight UTC. Guests can transfer
 notes, review schedules and attempt records by registering.
 
 Migrations 0010 and 0011 install the schema and import `learning/content/words_v1.txt`.
-Keep this file with migration history. Add future entries through the admin
-or a new migration. Run `python manage.py test learning.test_vocabulary`
+Keep that file and `learning/content/word_notes_v1.txt` (migration 0033)
+with migration history. Import `learning/content/plus/words` with
+`python manage.py import_expansion --series words`.
+Run `python manage.py test learning.test_vocabulary learning.test_expansion`
 to check content, scoring, scheduling and privacy.
 
 ## Reading comprehension
