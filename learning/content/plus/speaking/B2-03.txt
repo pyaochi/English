@@ -1,0 +1,79 @@
+B2|voice-b2-21|521|talk|The shorter queue
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Customers are waiting in a shorter line, although each order takes just as long.~State what changed and preserve the comparison.|People may be spreading their visits across the morning.~Use may, might or could to mark uncertainty about the cause.|I’d compare arrivals every fifteen minutes with the same periods last week.~Name the evidence that would help distinguish explanations.
+The shorter queue — Service time is unchanged but the queue is shorter. Report both observations.|Customers are waiting in a shorter line, although each order takes just as long.|State what changed and preserve the comparison.
+The shorter queue — Suggest a change in arrival patterns.|People may be spreading their visits across the morning.|Use may, might or could to mark uncertainty about the cause.
+The shorter queue — How could you check that?|I’d compare arrivals every fifteen minutes with the same periods last week.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-22|522|talk|The empty car park
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Fewer spaces are occupied, yet just as many students are attending classes.~State what changed and preserve the comparison.|The new bus pass might have encouraged students to leave their cars at home.~Use may, might or could to mark uncertainty about the cause.|I’d ask regular drivers how they travelled before and after the pass was introduced.~Name the evidence that would help distinguish explanations.
+The empty car park — The university car park is emptier but class attendance is stable. Explain the contrast.|Fewer spaces are occupied, yet just as many students are attending classes.|State what changed and preserve the comparison.
+The empty car park — Suggest a transport explanation.|The new bus pass might have encouraged students to leave their cars at home.|Use may, might or could to mark uncertainty about the cause.
+The empty car park — What evidence would help?|I’d ask regular drivers how they travelled before and after the pass was introduced.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-23|523|talk|The longer calls
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Average call length has risen while repeat calls have fallen.~State what changed and preserve the comparison.|Staff may be resolving more issues during the first conversation.~Use may, might or could to mark uncertainty about the cause.|I’d contact a sample of callers a week later and ask what happened.~Name the evidence that would help distinguish explanations.
+The longer calls — Calls now last longer but fewer customers ring back. Summarise.|Average call length has risen while repeat calls have fallen.|State what changed and preserve the comparison.
+The longer calls — Offer a positive explanation.|Staff may be resolving more issues during the first conversation.|Use may, might or could to mark uncertainty about the cause.
+The longer calls — How would you check that problems were actually solved?|I’d contact a sample of callers a week later and ask what happened.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-24|524|talk|The missing volunteers
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Volunteer registrations rose, but turnout fell on the day.~State what changed and preserve the comparison.|Some people might have gone to the old meeting point.~Use may, might or could to mark uncertainty about the cause.|I’d check which address appeared in each confirmation email and ask absent volunteers where they went.~Name the evidence that would help distinguish explanations.
+The missing volunteers — More people registered for the clean-up but fewer arrived. State the puzzle.|Volunteer registrations rose, but turnout fell on the day.|State what changed and preserve the comparison.
+The missing volunteers — Suggest an explanation involving the venue.|Some people might have gone to the old meeting point.|Use may, might or could to mark uncertainty about the cause.
+The missing volunteers — Which records could help?|I’d check which address appeared in each confirmation email and ask absent volunteers where they went.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-25|525|talk|Unexpected heating costs
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Energy use fell, even though the total bill increased.~State what changed and preserve the comparison.|The supplier may have raised the price per unit.~Use may, might or could to mark uncertainty about the cause.|I’d calculate both bills using the same unit price and standing charge.~Name the evidence that would help distinguish explanations.
+Unexpected heating costs — The office used less energy but paid more. Report this carefully.|Energy use fell, even though the total bill increased.|State what changed and preserve the comparison.
+Unexpected heating costs — Suggest a reason related to prices.|The supplier may have raised the price per unit.|Use may, might or could to mark uncertainty about the cause.
+Unexpected heating costs — How would you separate price and use?|I’d calculate both bills using the same unit price and standing charge.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-26|526|talk|The popular beginner class
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+More people booked the course after we renamed it for beginners.~State what changed and preserve the comparison.|The old title might have made the class sound too advanced.~Use may, might or could to mark uncertainty about the cause.|I’d show each title to a different group and ask what experience they think is required.~Name the evidence that would help distinguish explanations.
+The popular beginner class — Bookings rose after the course title changed. Describe the sequence.|More people booked the course after we renamed it for beginners.|State what changed and preserve the comparison.
+The popular beginner class — What might have changed for readers?|The old title might have made the class sound too advanced.|Use may, might or could to mark uncertainty about the cause.
+The popular beginner class — How could you test that impression?|I’d show each title to a different group and ask what experience they think is required.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-27|527|talk|The smaller portions
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+We’re throwing away less food, but more customers are complaining.~State what changed and preserve the comparison.|Smaller portions could have reduced waste while leaving some diners hungry.~Use may, might or could to mark uncertainty about the cause.|I’d read the complaints and compare requests for extra food before and after the change.~Name the evidence that would help distinguish explanations.
+The smaller portions — Food waste fell but customer complaints rose. State both facts.|We’re throwing away less food, but more customers are complaining.|State what changed and preserve the comparison.
+The smaller portions — Suggest a connection with portion size.|Smaller portions could have reduced waste while leaving some diners hungry.|Use may, might or could to mark uncertainty about the cause.
+The smaller portions — What would you examine?|I’d read the complaints and compare requests for extra food before and after the change.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-28|528|talk|The late parcels
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+The warehouse packs orders faster, yet more deliveries miss their deadline.~State what changed and preserve the comparison.|Parcels might be waiting longer for collection after packing.~Use may, might or could to mark uncertainty about the cause.|I’d compare the packing, collection and arrival times for each late order.~Name the evidence that would help distinguish explanations.
+The late parcels — More parcels arrived late despite faster packing. Summarise the contrast.|The warehouse packs orders faster, yet more deliveries miss their deadline.|State what changed and preserve the comparison.
+The late parcels — Where might a delay occur?|Parcels might be waiting longer for collection after packing.|Use may, might or could to mark uncertainty about the cause.
+The late parcels — How can you locate the delay?|I’d compare the packing, collection and arrival times for each late order.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-29|529|talk|The crowded study room
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+Fewer people reserved seats, although more seats appeared to be in use.~State what changed and preserve the comparison.|Students may have started taking empty seats without booking.~Use may, might or could to mark uncertainty about the cause.|I’d count occupied seats and compare the total with active reservations at the same time.~Name the evidence that would help distinguish explanations.
+The crowded study room — Seat bookings fell while the room looked busier. Explain the mismatch.|Fewer people reserved seats, although more seats appeared to be in use.|State what changed and preserve the comparison.
+The crowded study room — Offer a reason involving walk-in users.|Students may have started taking empty seats without booking.|Use may, might or could to mark uncertainty about the cause.
+The crowded study room — How would you check discreetly?|I’d count occupied seats and compare the total with active reservations at the same time.|Name the evidence that would help distinguish explanations.
+
+B2|voice-b2-30|530|talk|The successful newsletter
+Explain an unexpected result without overstating what the evidence shows.
+Brief a colleague in three steps. Give the observation, offer a possible explanation and suggest a check. Finish by saying what result would surprise you.
+The newsletter attracted more readers at first, but fewer clicked through.~State what changed and preserve the comparison.|The summaries might now answer questions that once required a click.~Use may, might or could to mark uncertainty about the cause.|I’d ask readers whether they found what they needed without opening another page.~Name the evidence that would help distinguish explanations.
+The successful newsletter — More people opened the newsletter but fewer followed its links. Report the finding.|The newsletter attracted more readers at first, but fewer clicked through.|State what changed and preserve the comparison.
+The successful newsletter — Suggest a reason involving the article summaries.|The summaries might now answer questions that once required a click.|Use may, might or could to mark uncertainty about the cause.
+The successful newsletter — Propose a reader check.|I’d ask readers whether they found what they needed without opening another page.|Name the evidence that would help distinguish explanations.

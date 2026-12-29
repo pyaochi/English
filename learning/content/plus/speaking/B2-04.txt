@@ -1,0 +1,79 @@
+B2|voice-b2-31|531|talk|The inaccessible gallery
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry you made the journey and can’t reach the exhibition.~Acknowledge the effect on the person rather than giving a general apology.|The lift stopped this morning. I’ll check when the website was updated.~Separate what you know from what still needs checking.|I can arrange a live video tour downstairs in twenty minutes or refund your admission now.~Offer something you can deliver and say when.
+The inaccessible gallery — I travelled here for the upstairs exhibition and the lift is closed. Respond.|I’m sorry you made the journey and can’t reach the exhibition.|Acknowledge the effect on the person rather than giving a general apology.
+The inaccessible gallery — Why wasn’t the closure announced yesterday?|The lift stopped this morning. I’ll check when the website was updated.|Separate what you know from what still needs checking.
+The inaccessible gallery — Offer an option for today.|I can arrange a live video tour downstairs in twenty minutes or refund your admission now.|Offer something you can deliver and say when.
+
+B2|voice-b2-32|532|talk|The incorrect name badge
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry we got your name wrong, especially when you’re meeting new colleagues.~Acknowledge the effect on the person rather than giving a general apology.|Your confirmation has the right spelling. I need to check the print list.~Separate what you know from what still needs checking.|I’ll print a corrected badge at this desk before the first session starts.~Offer something you can deliver and say when.
+The incorrect name badge — My name is wrong on the conference badge. Respond.|I’m sorry we got your name wrong, especially when you’re meeting new colleagues.|Acknowledge the effect on the person rather than giving a general apology.
+The incorrect name badge — Was the registration form wrong?|Your confirmation has the right spelling. I need to check the print list.|Separate what you know from what still needs checking.
+The incorrect name badge — Offer a practical fix before the talk.|I’ll print a corrected badge at this desk before the first session starts.|Offer something you can deliver and say when.
+
+B2|voice-b2-33|533|talk|Missing subtitles
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry you couldn’t follow the film as advertised.~Acknowledge the effect on the person rather than giving a general apology.|The film was the scheduled one, but the subtitle file didn’t load.~Separate what you know from what still needs checking.|I can refund your ticket now or reserve a place at tomorrow’s checked screening.~Offer something you can deliver and say when.
+Missing subtitles — I paid for a film with subtitles and there were none. Respond.|I’m sorry you couldn’t follow the film as advertised.|Acknowledge the effect on the person rather than giving a general apology.
+Missing subtitles — Was the whole programme changed?|The film was the scheduled one, but the subtitle file didn’t load.|Separate what you know from what still needs checking.
+Missing subtitles — What can you do before I leave?|I can refund your ticket now or reserve a place at tomorrow’s checked screening.|Offer something you can deliver and say when.
+
+B2|voice-b2-34|534|talk|The cancelled class
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry you arranged childcare and then found the class wasn’t running.~Acknowledge the effect on the person rather than giving a general apology.|The cancellation was sent by email. I’ll check whether your address was on the list.~Separate what you know from what still needs checking.|I can refund the class now and ask the manager to review your childcare costs by Friday.~Offer something you can deliver and say when.
+The cancelled class — I paid for childcare to attend this cancelled class. Respond.|I’m sorry you arranged childcare and then found the class wasn’t running.|Acknowledge the effect on the person rather than giving a general apology.
+The cancelled class — Why did I get no message?|The cancellation was sent by email. I’ll check whether your address was on the list.|Separate what you know from what still needs checking.
+The cancelled class — What can you offer about the extra expense?|I can refund the class now and ask the manager to review your childcare costs by Friday.|Offer something you can deliver and say when.
+
+B2|voice-b2-35|535|talk|The wrong meal label
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry you can’t be sure what’s in the box. Please leave it unopened.~Acknowledge the effect on the person rather than giving a general apology.|I can confirm your order was vegetarian, but I can’t verify the contents of this box.~Separate what you know from what still needs checking.|I’ll ask the kitchen to prepare a fresh vegetarian meal now and check it before serving.~Offer something you can deliver and say when.
+The wrong meal label — I ordered a vegetarian meal, but the label says chicken. Respond.|I’m sorry you can’t be sure what’s in the box. Please leave it unopened.|Acknowledge the effect on the person rather than giving a general apology.
+The wrong meal label — Can you guarantee it’s only the label?|I can confirm your order was vegetarian, but I can’t verify the contents of this box.|Separate what you know from what still needs checking.
+The wrong meal label — Offer a safe next step.|I’ll ask the kitchen to prepare a fresh vegetarian meal now and check it before serving.|Offer something you can deliver and say when.
+
+B2|voice-b2-36|536|talk|A failed locker code
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry you’re stuck here with a train to catch.~Acknowledge the effect on the person rather than giving a general apology.|The screen shows a keypad fault. I have no evidence that the code has changed.~Separate what you know from what still needs checking.|I’ll call the duty officer now and meet you at the locker in five minutes.~Offer something you can deliver and say when.
+A failed locker code — My suitcase is inside and the locker code doesn’t work. Respond.|I’m sorry you’re stuck here with a train to catch.|Acknowledge the effect on the person rather than giving a general apology.
+A failed locker code — Has somebody changed my code?|The screen shows a keypad fault. I have no evidence that the code has changed.|Separate what you know from what still needs checking.
+A failed locker code — Offer help with a time estimate.|I’ll call the duty officer now and meet you at the locker in five minutes.|Offer something you can deliver and say when.
+
+B2|voice-b2-37|537|talk|The missing certificate
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I understand the delay is holding up your job application. I’m sorry about that.~Acknowledge the effect on the person rather than giving a general apology.|Your results show that you passed every assessment. I’ll check the delivery record.~Separate what you know from what still needs checking.|I can send a signed statement of completion to your employer this afternoon with your permission.~Offer something you can deliver and say when.
+The missing certificate — I finished the course but my employer still has no certificate. Respond.|I understand the delay is holding up your job application. I’m sorry about that.|Acknowledge the effect on the person rather than giving a general apology.
+The missing certificate — Did I miss an assessment?|Your results show that you passed every assessment. I’ll check the delivery record.|Separate what you know from what still needs checking.
+The missing certificate — Offer temporary proof today.|I can send a signed statement of completion to your employer this afternoon with your permission.|Offer something you can deliver and say when.
+
+B2|voice-b2-38|538|talk|The scratched rental desk
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I understand why you’re worried about being charged for damage that was already there.~Acknowledge the effect on the person rather than giving a general apology.|Your photo shows a scratch on arrival, but it doesn’t tell us when it happened.~Separate what you know from what still needs checking.|I’ll add the photo to your arrival report and email you a copy before closing.~Offer something you can deliver and say when.
+The scratched rental desk — The desk arrived damaged. I don’t want to lose my deposit. Respond.|I understand why you’re worried about being charged for damage that was already there.|Acknowledge the effect on the person rather than giving a general apology.
+The scratched rental desk — Can you see when it happened?|Your photo shows a scratch on arrival, but it doesn’t tell us when it happened.|Separate what you know from what still needs checking.
+The scratched rental desk — What can you document now?|I’ll add the photo to your arrival report and email you a copy before closing.|Offer something you can deliver and say when.
+
+B2|voice-b2-39|539|talk|The double reservation
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry your guests have arrived and you have nowhere to meet.~Acknowledge the effect on the person rather than giving a general apology.|Both confirmations show the same room. I need to check the booking times.~Separate what you know from what still needs checking.|I can open the larger room upstairs now at your original rate.~Offer something you can deliver and say when.
+The double reservation — Another group has our meeting room. Respond.|I’m sorry your guests have arrived and you have nowhere to meet.|Acknowledge the effect on the person rather than giving a general apology.
+The double reservation — Which group booked first?|Both confirmations show the same room. I need to check the booking times.|Separate what you know from what still needs checking.
+The double reservation — Find us somewhere straight away.|I can open the larger room upstairs now at your original rate.|Offer something you can deliver and say when.
+
+B2|voice-b2-40|540|talk|The delayed translation
+Handle a complaint professionally. Recognise the inconvenience, explain the known facts and offer a remedy within your authority.
+Play the staff member. Answer the complaint without blaming the customer. Repeat your final offer with a clear deadline.
+I’m sorry the delay has left you without the document for your discussion.~Acknowledge the effect on the person rather than giving a general apology.|The text is translated, but two technical terms still need checking.~Separate what you know from what still needs checking.|I’ll send a clearly marked draft within the hour and flag the two terms for review.~Offer something you can deliver and say when.
+The delayed translation — You promised the translation before our meeting. Respond.|I’m sorry the delay has left you without the document for your discussion.|Acknowledge the effect on the person rather than giving a general apology.
+The delayed translation — Is the translation complete?|The text is translated, but two technical terms still need checking.|Separate what you know from what still needs checking.
+The delayed translation — Offer something useful in the next hour.|I’ll send a clearly marked draft within the hour and flag the two terms for review.|Offer something you can deliver and say when.

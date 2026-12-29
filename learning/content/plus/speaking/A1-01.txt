@@ -1,0 +1,79 @@
+A1|voice-a1-01|201|repeat|Sheep and ship
+Smile a little for the longer vowel in sheep. Relax your lips for ship.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+sheep~Start with the first sound.|ship~Listen for the change.|The sheep are on the ship.~Keep the difference clear in the sentence.
+Sheep and ship — Repeat the first example: sheep|sheep|Smile a little for the longer vowel in sheep. Relax your lips for ship.
+Sheep and ship — Now say the contrasting example: ship|ship|Keep the vowel in ship short and relaxed.
+Sheep and ship — Say the full line naturally: The sheep are on the ship.|The sheep are on the ship.|Keep the vowel in ship short and relaxed. Keep the difference clear in the sentence.
+
+A1|voice-a1-02|202|repeat|Pen and pan
+Say pen, then open your mouth wider for pan.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+pen~Start with the first sound.|pan~Listen for the change.|Put the pen by the pan.~Keep the difference clear in the sentence.
+Pen and pan — Repeat the first example: pen|pen|Say pen, then open your mouth wider for pan.
+Pen and pan — Now say the contrasting example: pan|pan|Keep the p and n the same. Only change the middle sound.
+Pen and pan — Say the full line naturally: Put the pen by the pan.|Put the pen by the pan.|Keep the p and n the same. Only change the middle sound. Keep the difference clear in the sentence.
+
+A1|voice-a1-03|203|repeat|Rice and lice
+For r, keep your tongue tip away from the roof of your mouth. For l, touch just behind your top teeth.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+rice~Start with the first sound.|lice~Listen for the change.|We found lice near the rice.~Keep the difference clear in the sentence.
+Rice and lice — Repeat the first example: rice|rice|For r, keep your tongue tip away from the roof of your mouth. For l, touch just behind your top teeth.
+Rice and lice — Now say the contrasting example: lice|lice|Keep the final s sound quiet in both words.
+Rice and lice — Say the full line naturally: We found lice near the rice.|We found lice near the rice.|Keep the final s sound quiet in both words. Keep the difference clear in the sentence.
+
+A1|voice-a1-04|204|repeat|The key and the tea
+Make k with the back of your tongue. Make t with the tip behind your top teeth.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+key~Start with the first sound.|tea~Listen for the change.|The key is beside the tea.~Keep the difference clear in the sentence.
+The key and the tea — Repeat the first example: key|key|Make k with the back of your tongue. Make t with the tip behind your top teeth.
+The key and the tea — Now say the contrasting example: tea|tea|Keep the same long vowel after both sounds.
+The key and the tea — Say the full line naturally: The key is beside the tea.|The key is beside the tea.|Keep the same long vowel after both sounds. Keep the difference clear in the sentence.
+
+A1|voice-a1-05|205|repeat|Buy and pie
+Close both lips for b and p. Release more air at the start of pie.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+buy~Start with the first sound.|pie~Listen for the change.|Can I buy a pie?~Keep the difference clear in the sentence.
+Buy and pie — Repeat the first example: buy|buy|Close both lips for b and p. Release more air at the start of pie.
+Buy and pie — Now say the contrasting example: pie|pie|Hold a piece of paper near your lips to check the puff of air in pie.
+Buy and pie — Say the full line naturally: Can I buy a pie?|Can I buy a pie?|Hold a piece of paper near your lips to check the puff of air in pie. Keep the difference clear in the sentence.
+
+A1|voice-a1-06|206|repeat|Seat and seed
+Listen to the ends of these words. The vowel usually lasts longer before d than before t.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+seat~Start with the first sound.|seed~Listen for the change.|I found a seed on my seat.~Keep the difference clear in the sentence.
+Seat and seed — Repeat the first example: seat|seat|Listen to the ends of these words. The vowel usually lasts longer before d than before t.
+Seat and seed — Now say the contrasting example: seed|seed|Finish each word without adding an extra vowel.
+Seat and seed — Say the full line naturally: I found a seed on my seat.|I found a seed on my seat.|Finish each word without adding an extra vowel. Keep the difference clear in the sentence.
+
+A1|voice-a1-07|207|repeat|Hat and at
+Let air flow out before the vowel in hat. Start at directly with the vowel.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+hat~Start with the first sound.|at~Listen for the change.|Look at my hat.~Keep the difference clear in the sentence.
+Hat and at — Repeat the first example: hat|hat|Let air flow out before the vowel in hat. Start at directly with the vowel.
+Hat and at — Now say the contrasting example: at|at|Keep the h audible in hat even when you speak quickly.
+Hat and at — Say the full line naturally: Look at my hat.|Look at my hat.|Keep the h audible in hat even when you speak quickly. Keep the difference clear in the sentence.
+
+A1|voice-a1-08|208|repeat|Thin and tin
+For thin, let air pass between your tongue tip and your teeth. For tin, stop the air behind the teeth first.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+thin~Start with the first sound.|tin~Listen for the change.|It’s a thin tin box.~Keep the difference clear in the sentence.
+Thin and tin — Repeat the first example: thin|thin|For thin, let air pass between your tongue tip and your teeth. For tin, stop the air behind the teeth first.
+Thin and tin — Now say the contrasting example: tin|tin|Listen for continuous air in thin and a short release in tin.
+Thin and tin — Say the full line naturally: It’s a thin tin box.|It’s a thin tin box.|Listen for continuous air in thin and a short release in tin. Keep the difference clear in the sentence.
+
+A1|voice-a1-09|209|repeat|Sip and zip
+Keep a steady stream of air for s. Add voice for z.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+sip~Start with the first sound.|zip~Listen for the change.|Take a sip and close the zip.~Keep the difference clear in the sentence.
+Sip and zip — Repeat the first example: sip|sip|Keep a steady stream of air for s. Add voice for z.
+Sip and zip — Now say the contrasting example: zip|zip|Touch your throat lightly to feel the buzz in zip.
+Sip and zip — Say the full line naturally: Take a sip and close the zip.|Take a sip and close the zip.|Touch your throat lightly to feel the buzz in zip. Keep the difference clear in the sentence.
+
+A1|voice-a1-10|210|repeat|Chairs and shares
+Begin chairs with a brief stop before the sh sound. Start shares with air flowing immediately.
+Listen to each word, then say it twice. Say the whole line slowly and again at your normal speed. Compare the sounds, not the spelling.
+chairs~Start with the first sound.|shares~Listen for the change.|Mia shares her chairs.~Keep the difference clear in the sentence.
+Chairs and shares — Repeat the first example: chairs|chairs|Begin chairs with a brief stop before the sh sound. Start shares with air flowing immediately.
+Chairs and shares — Now say the contrasting example: shares|shares|Make the difference at the start and keep the final z sound.
+Chairs and shares — Say the full line naturally: Mia shares her chairs.|Mia shares her chairs.|Make the difference at the start and keep the final z sound. Keep the difference clear in the sentence.

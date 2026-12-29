@@ -1,0 +1,47 @@
+A1|voice-a1-41|241|talk|Drawing in the park
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Do you want to draw in the park?~Use a friendly invitation with a clear activity.|Let’s go at ten tomorrow.~Say the time as one short group.|Meet me by the pond.~Use at, by or outside to make the meeting point easy to find.
+Drawing in the park — Invite a friend to draw.|Do you want to draw in the park?|Use a friendly invitation with a clear activity.
+Drawing in the park — When can we draw?|Let’s go at ten tomorrow.|Say the time as one short group.
+Drawing in the park — Where shall we meet?|Meet me by the pond.|Use at, by or outside to make the meeting point easy to find.
+
+A1|voice-a1-42|242|talk|Saturday cartoons
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Tom, would you like to watch cartoons?~Use a friendly invitation with a clear activity.|It starts at nine on Saturday.~Say the time as one short group.|I’ll meet you at the front door.~Use at, by or outside to make the meeting point easy to find.
+Saturday cartoons — Invite Tom to watch cartoons.|Tom, would you like to watch cartoons?|Use a friendly invitation with a clear activity.
+Saturday cartoons — What time is the show?|It starts at nine on Saturday.|Say the time as one short group.
+Saturday cartoons — Which door should I use?|I’ll meet you at the front door.|Use at, by or outside to make the meeting point easy to find.
+
+A1|voice-a1-43|243|talk|Walking the dog
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Can you come for a walk with Max and me?~Use a friendly invitation with a clear activity.|At six every evening.~Say the time as one short group.|Let’s meet outside my house.~Use at, by or outside to make the meeting point easy to find.
+Walking the dog — Ask a friend to walk your dog with you.|Can you come for a walk with Max and me?|Use a friendly invitation with a clear activity.
+Walking the dog — When do you take Max out?|At six every evening.|Say the time as one short group.
+Walking the dog — Where do we start our walk?|Let’s meet outside my house.|Use at, by or outside to make the meeting point easy to find.
+
+A1|voice-a1-44|244|talk|The class picnic
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Ana, come to our class picnic!~Use a friendly invitation with a clear activity.|We eat at half past twelve.~Say the time as one short group.|We’ll meet by the big gate.~Use at, by or outside to make the meeting point easy to find.
+The class picnic — Invite Ana to a picnic.|Ana, come to our class picnic!|Use a friendly invitation with a clear activity.
+The class picnic — What time is lunch?|We eat at half past twelve.|Say the time as one short group.
+The class picnic — Where will the class meet?|We’ll meet by the big gate.|Use at, by or outside to make the meeting point easy to find.
+
+A1|voice-a1-45|245|talk|After-school chess
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Would you like to play chess after school?~Use a friendly invitation with a clear activity.|I’m free at four today.~Say the time as one short group.|Meet me at the table by the window.~Use at, by or outside to make the meeting point easy to find.
+After-school chess — Ask a friend to play chess.|Would you like to play chess after school?|Use a friendly invitation with a clear activity.
+After-school chess — When are you free to play?|I’m free at four today.|Say the time as one short group.
+After-school chess — Which table should I go to?|Meet me at the table by the window.|Use at, by or outside to make the meeting point easy to find.
+
+A1|voice-a1-46|246|talk|The birthday swim
+Invite a friend, answer a question about the plan and agree on a meeting point.
+Practise both voices with a friend or pause between turns. Repeat the conversation with a new day and place.
+Jo, do you want to swim with us on my birthday?~Use a friendly invitation with a clear activity.|It’s on Sunday at two.~Say the time as one short group.|I’ll wait outside the pool.~Use at, by or outside to make the meeting point easy to find.
+The birthday swim — Invite Jo to swim for your birthday.|Jo, do you want to swim with us on my birthday?|Use a friendly invitation with a clear activity.
+The birthday swim — When is the swim?|It’s on Sunday at two.|Say the time as one short group.
+The birthday swim — Where will you wait for Jo?|I’ll wait outside the pool.|Use at, by or outside to make the meeting point easy to find.

@@ -164,8 +164,16 @@ version ownership, registration and mocked provider responses.
 ## Speaking and pronunciation
 
 Open the [Speaking & Pronunciation Center](http://127.0.0.1:8000/speaking/).
-There are 26 three-turn exercises, five each at B1 and B2 and four at each other level after expansion. Pronunciation
-drills include the alphabet, phonics, sound contrasts, syllables, stress,
+The [public speaking catalogue](https://pyaochi.github.io/English/#speaking)
+has 300 three-turn exercises, 50 per CEFR level. Choose from
+[71 pronunciation drills](https://pyaochi.github.io/English/#speaking/drills)
+and [229 conversations](https://pyaochi.github.io/English/#speaking/talk).
+Each turn offers a model and a coaching tip. On supported browsers, record
+and replay up to 90 seconds per turn. Audio stays on the activity page and
+is discarded when you leave. GitHub Pages tracks self-review locally.
+Transcript checks, dictation and optional AI feedback below require Django.
+
+Pronunciation drills include the alphabet, phonics, sound contrasts, syllables, stress,
 intonation and linking. Guided conversations include introductions, café
 orders, opinions, storytelling, workplace updates, speeches, interviews
 and negotiation. Course lessons remain at `/speaking/lessons/`.

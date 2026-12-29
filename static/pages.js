@@ -120,7 +120,7 @@
       const q=search.value.trim().toLowerCase();
       const filtered=list.filter(r=>(!level.value||(r.level||r.level_id)===level.value) &&
         [r.title,r.topic,r.objective,r.kind,r.term,r.definition,r.skill,r.part_of_speech,r.collocations,r.details?.prompt,
-          ...(r.deck?window.grammarCards[r.deck]:r.cards||[]).map(card=>card[0])].join(" ").toLowerCase().includes(q));
+          r.details?.focus,r.details?.practice,...(r.deck?window.grammarCards[r.deck]:r.cards||[]).map(card=>card[0])].join(" ").toLowerCase().includes(q));
       $("#count").textContent=filtered.length+" results";
       $("#results").innerHTML=filtered.length?render(filtered):text("Try another search or choose All levels.");
     }
@@ -132,8 +132,12 @@
     const descriptions={course:"Study a topic, practise, then score 8 out of 10 to master it.",path:"Follow the original learning path from A1 to C2.",exams:"Self-marked practice · Results are for study only.",ielts:"Academic and General Training reading practice · No official band scores.",quests:"Complete an unfinished activity at your level for 10 XP.",practice:"Choose a skill activity or revisit a lesson.",library:"Browse lessons, guides and practice across all levels."};
     let list=rows.filter(r=>kinds[page]?r.kind===kinds[page]:page==="library"?true:page==="quests"?!done(r):page==="practice"?!r.lesson:r.skill===(page==="wordlessons"?"vocabulary":page));
     if(skills.some(([s])=>s===page))list.sort((a,b)=>Number(!!a.lesson)-Number(!!b.lesson));
-    const bank={reading:"Reading",writing:"Writing",listening:"Listening"}[page];
+    const bank={reading:"Reading",writing:"Writing",listening:"Listening",speaking:"Speaking"}[page];
     let switcher=page==="guides"?link("grammar","All grammar lessons"):page==="grammar"?link("guides","Grammar guides →"):"";
+    if(page==="speaking"&&section!=="related"){
+      if(section==="drills"||section==="talk")list=list.filter(r=>r.kind==="Speaking"&&r.details.repeat===(section==="drills"));
+      switcher=link("speaking","All speaking")+link("speaking/drills","Pronunciation drills")+link("speaking/talk","Conversations");
+    }
     descriptions.guides="Grammar reference, worked examples and flashcards · A1–C2";
     if(page==="ielts"){
       const track=section==="academic"?"Academic":section==="general"?"General Training":"";
@@ -143,9 +147,9 @@
     if(bank){
       const activities=list.filter(r=>r.kind===bank),more=section==="related";
       list=more?list.filter(r=>r.kind!==bank):activities;
-      const summary={reading:"reading exercises with answer explanations",writing:"writing assignments with model responses and self-review criteria",listening:"listening exercises with audio, transcripts and answer explanations"};
+      const summary={reading:"reading exercises with answer explanations",writing:"writing assignments with model responses and self-review criteria",listening:"listening exercises with audio, transcripts and answer explanations",speaking:"speaking activities with three turns, models and coaching tips"};
       descriptions[page]=more?"Related lessons and other practice":`${list.length} ${summary[page]} · A1–C2`;
-      switcher=more?link(page,`All ${bank.toLowerCase()} activities`):link(page+"/related","Related lessons and practice →");
+      switcher+=more?link(page,`All ${bank.toLowerCase()} activities`):link(page+"/related","Related lessons and practice →");
     }
     main.innerHTML=`<h1>${names[page]}</h1><p class="intro">${descriptions[page]||"Choose a lesson or practice activity."}</p>
       <div class="filters">${switcher}${link("cards","Grammar flashcards")}${link("path","Pathway")}${link("course","Workshops")}${link("practice","Practice")}${link("vocabulary","Word bank")}${link("exams","Exams")}</div>`;
@@ -290,15 +294,117 @@
     };
     $("article").insertBefore(form,$("#next"));
   }
+  let releaseRecordings;
+  function speakingPractice(d){
+    const examples=d.examples.map(([line,tip])=>`<button class="textlink" data-say="${esc(line)}">${icon("headphones")}${esc(line)}</button>${text(tip)}`).join("");
+    return text(d.focus)+text(d.practice)+
+      `<details ${d.repeat?"open":""}><summary>Listen to ${d.repeat?"examples":"sample replies"}</summary>${examples}</details>
+      <p><small>Optional: record up to 90 seconds per turn. Audio stays on this page and is deleted when you leave. Review your own delivery; device voices may stress words differently.</small></p>`+
+      d.prompts.map((p,i)=>`<section class="voice-turn">
+        ${note(`Turn ${i+1} · ${d.repeat?"Listen and repeat":"Speak aloud"}`,p.question)}
+        <button class="textlink" data-say="${esc(d.repeat?p.model:p.question)}">${icon("headphones")} Listen to ${d.repeat?"model":"question"}</button>
+        <div class="actions"><button class="primary record" type="button">Record turn ${i+1}</button>
+        <button class="discard" type="button" hidden>Delete recording</button></div>
+        <small role="status"></small><audio controls hidden aria-label="Your recording for turn ${i+1}"></audio>
+        ${fold("Compare your answer",p.model+"\n"+p.tip)}</section>`).join("");
+  }
+  function enableRecording(){
+    const turns=[...document.querySelectorAll(".voice-turn")];
+    const controls=[...document.querySelectorAll("article [data-say],.record,.discard,#reviewed")];
+    let suspended=[];
+    const cleanup=[];
+    let closed=false, busy=false;
+    releaseRecordings=()=>{
+      closed=true;
+      cleanup.forEach(clear=>clear());
+      releaseRecordings=null;
+    };
+    for(const turn of turns){
+      const button=turn.querySelector(".record"),remove=turn.querySelector(".discard");
+      const audio=turn.querySelector("audio"),status=turn.querySelector("[role=status]");
+      const label=button.textContent;
+      if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){
+        button.disabled=true;
+        status.textContent="Recording unavailable here. Speak aloud and compare with the model.";
+        continue;
+      }
+      let stream,recorder,url,timer;
+      function discard(){
+        if(!url)return;
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
+        URL.revokeObjectURL(url);
+        url=null;
+        audio.hidden=remove.hidden=true;
+      }
+      function stop(){
+        clearTimeout(timer);
+        if(recorder?.state==="recording")recorder.stop();
+        stream?.getTracks().forEach(track=>track.stop());
+        stream=null;
+      }
+      function finish(message){
+        stop();
+        recorder=null;
+        busy=false;
+        suspended.forEach(control=>control.disabled=false);
+        suspended=[];
+        status.textContent=message;
+        button.textContent=label;
+      }
+      cleanup.push(()=>{stop();discard();});
+      remove.onclick=()=>{discard();status.textContent="Recording deleted.";};
+      audio.onplay=()=>{
+        if(busy){audio.pause();return;}
+        window.speechSynthesis?.cancel();
+        turns.forEach(t=>{const a=t.querySelector("audio");if(a!==audio)a.pause();});
+      };
+      button.onclick=async()=>{
+        if(recorder){button.disabled=true;stop();return;}
+        if(busy||closed)return;
+        busy=true;
+        suspended=controls.filter(control=>!control.disabled);
+        suspended.forEach(control=>control.disabled=true);
+        window.speechSynthesis?.cancel();
+        turns.forEach(t=>t.querySelector("audio").pause());
+        status.textContent="Waiting for microphone access…";
+        try{
+          stream=await navigator.mediaDevices.getUserMedia({audio:true});
+          if(closed){stop();return;}
+          const take=new MediaRecorder(stream),chunks=[];
+          recorder=take;
+          take.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+          take.onerror=()=>{if(!closed&&recorder===take)finish("Recording interrupted. Try again.");};
+          take.onstop=()=>{
+            if(closed||recorder!==take)return;
+            if(!chunks.length){finish("No recording received. Try again.");return;}
+            discard();
+            url=URL.createObjectURL(new Blob(chunks,{type:take.mimeType||chunks[0].type}));
+            audio.src=url;
+            audio.hidden=remove.hidden=false;
+            finish("Replay your answer, then compare it with the model.");
+          };
+          take.start();
+          button.disabled=false;
+          button.textContent="Stop recording";
+          status.textContent="Recording… Stops automatically after 90 seconds.";
+          timer=setTimeout(stop,90000);
+        }catch{
+          if(!closed)finish("Microphone unavailable. Check permissions or practise aloud without recording.");
+        }
+      };
+    }
+  }
   function productive(row){
     const d=row.details;
     $("article").insertAdjacentHTML("beforeend",(row.kind==="Writing"?
       (d.prompt.includes(d.lesson)?"":text(d.lesson))+note("Your task",d.prompt)+text(d.target?`Word target: ${d.target}`:"")+note("Useful vocabulary",d.vocabulary)+note("Grammar",d.grammar)+fold("Writing frame",d.template)+
       `<label for="draft">Your draft</label><textarea id="draft" rows="9" placeholder="Write here…"></textarea><small id="wordCount"></small>`+
       fold("Sample response",d.sample)+fold("Review your draft",[d.analysis,d.revision,...d.rubric].filter(Boolean).join("\n\n")):
-      text(d.focus)+text(d.practice)+d.examples.map(([line,tip])=>`<button class="textlink" data-say="${esc(line)}">${icon("headphones")}${esc(line)}</button>${text(tip)}`).join("")+
-      d.prompts.map(p=>note("Speak aloud",p.question)+fold("Compare your answer",p.model+"\n"+p.tip)).join(""))+
+      speakingPractice(d))+
       `<button id="reviewed" class="primary">Mark self-review complete</button>`);
+    if(row.kind==="Speaking")enableRecording();
     if($("#draft")){
       const draft=$("#draft");
       draft.value=state.drafts[row.id]||"";
@@ -364,6 +470,7 @@
   names.cards="Flashcards";
   names.guides="Grammar guides";
   function render(){
+    releaseRecordings?.();
     navigation(false);profile.open=false;
     window.speechSynthesis?.cancel();
     const [page,id,section]=location.hash.slice(1).split("/");
@@ -388,7 +495,13 @@
   main.addEventListener("click",e=>{
     const button=e.target.closest("[data-say]");
     if(!button)return;
-    if(!window.speechSynthesis){button.textContent="Speech unavailable on this device";return;}
+    if(!window.speechSynthesis){
+      if(!button.nextElementSibling?.classList.contains("voice-warning")){
+        button.insertAdjacentHTML("afterend",'<small role="status" class="voice-warning">Speech unavailable on this device. Use the written example.</small>');
+      }
+      return;
+    }
+    document.querySelectorAll(".voice-turn audio").forEach(audio=>audio.pause());
     speechSynthesis.cancel();
     const voice=new SpeechSynthesisUtterance(button.dataset.say);
     voice.lang=button.dataset.lang||"en-GB";
@@ -396,5 +509,7 @@
   });
   $("nav").addEventListener("click",()=>navigation(false));
   window.addEventListener("hashchange",render);
+  window.addEventListener("pagehide",()=>releaseRecordings?.());
+  window.addEventListener("pageshow",event=>{if(event.persisted)render();});
   render();
 })();

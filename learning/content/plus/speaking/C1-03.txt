@@ -1,0 +1,79 @@
+C1|voice-c1-21|621|talk|The shrinking waiting list
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+The office recorded a third fewer applications after registration moved online. That describes submissions, not need.~State the unit and period before interpreting the trend.|Some applicants may have struggled with the online form and given up before submitting it.~Introduce a plausible rival account using a modal or a conditional.|If submissions recover when help is offered at the same sites, access barriers become a stronger explanation.~Name a comparison and say which outcome would strengthen the claim.
+The shrinking waiting list — Applications fell from 900 to 600 after online registration. What can you report?|The office recorded a third fewer applications after registration moved online. That describes submissions, not need.|State the unit and period before interpreting the trend.
+The shrinking waiting list — Has demand clearly fallen?|Some applicants may have struggled with the online form and given up before submitting it.|Introduce a plausible rival account using a modal or a conditional.
+The shrinking waiting list — How could assisted registration test that idea?|If submissions recover when help is offered at the same sites, access barriers become a stronger explanation.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-22|622|talk|A faster warehouse
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+Each shift now produces more units, but it also contains two more working hours.~State the unit and period before interpreting the trend.|The extra time alone could account for the larger total even if each worker’s pace stayed constant.~Introduce a plausible rival account using a modal or a conditional.|Higher output per paid hour for comparable orders would support that claim.~Name a comparison and say which outcome would strengthen the claim.
+A faster warehouse — Output per shift rose after shifts grew from six to eight hours. How would you describe it?|Each shift now produces more units, but it also contains two more working hours.|State the unit and period before interpreting the trend.
+A faster warehouse — Does that establish greater efficiency?|The extra time alone could account for the larger total even if each worker’s pace stayed constant.|Introduce a plausible rival account using a modal or a conditional.
+A faster warehouse — What comparison would support an efficiency claim?|Higher output per paid hour for comparable orders would support that claim.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-23|623|talk|The crowded swimming lanes
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+Admissions count individual entries. A single lane booking can cover a whole group of swimmers.~State the unit and period before interpreting the trend.|A few larger clubs may have replaced numerous smaller groups on the timetable.~Introduce a plausible rival account using a modal or a conditional.|I’d compare attendance per booking across terms. A substantial increase would support the club explanation.~Name a comparison and say which outcome would strengthen the claim.
+The crowded swimming lanes — Pool admissions rose while lane bookings fell. Are the figures inconsistent?|Admissions count individual entries. A single lane booking can cover a whole group of swimmers.|State the unit and period before interpreting the trend.
+The crowded swimming lanes — What might account for both changes?|A few larger clubs may have replaced numerous smaller groups on the timetable.|Introduce a plausible rival account using a modal or a conditional.
+The crowded swimming lanes — What would confirm a change in group size?|I’d compare attendance per booking across terms. A substantial increase would support the club explanation.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-24|624|talk|The better exam average
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+The average recorded mark has risen since candidates gained a second opportunity to sit the exam.~State the unit and period before interpreting the trend.|Keeping the better of two marks could raise the average even if first attempts remained unchanged.~Introduce a plausible rival account using a modal or a conditional.|A rise in first-attempt scores on comparable papers would be more persuasive, especially among pupils with similar starting levels.~Name a comparison and say which outcome would strengthen the claim.
+The better exam average — Mean marks rose after optional resits were introduced. What has improved?|The average recorded mark has risen since candidates gained a second opportunity to sit the exam.|State the unit and period before interpreting the trend.
+The better exam average — Have teaching methods improved?|Keeping the better of two marks could raise the average even if first attempts remained unchanged.|Introduce a plausible rival account using a modal or a conditional.
+The better exam average — What would support a teaching effect?|A rise in first-attempt scores on comparable papers would be more persuasive, especially among pupils with similar starting levels.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-25|625|talk|The greener office tower
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+The tower drew less electricity from the grid during the period measured.~State the unit and period before interpreting the trend.|Heating and lighting may have shifted to employees’ homes, which the building meter cannot capture.~Introduce a plausible rival account using a modal or a conditional.|If combined office and household consumption fell in comparable weather, the wider claim would be more credible.~Name a comparison and say which outcome would strengthen the claim.
+The greener office tower — Electricity consumption fell during a period of remote work. What can you safely claim?|The tower drew less electricity from the grid during the period measured.|State the unit and period before interpreting the trend.
+The greener office tower — Has total energy demand fallen?|Heating and lighting may have shifted to employees’ homes, which the building meter cannot capture.|Introduce a plausible rival account using a modal or a conditional.
+The greener office tower — Which comparison would strengthen the environmental claim?|If combined office and household consumption fell in comparable weather, the wider claim would be more credible.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-26|626|talk|The apparently safer junction
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+Police recorded fewer collisions at this junction during the year after the redesign.~State the unit and period before interpreting the trend.|Traffic may have moved elsewhere. A lower total does not establish a lower risk per crossing.~Introduce a plausible rival account using a modal or a conditional.|I’d compare collision rates per journey here and on diversion routes. A fall across both would be encouraging.~Name a comparison and say which outcome would strengthen the claim.
+The apparently safer junction — Reported accidents fell after the road narrowed. State the limited result.|Police recorded fewer collisions at this junction during the year after the redesign.|State the unit and period before interpreting the trend.
+The apparently safer junction — Can drivers now assume a safer crossing?|Traffic may have moved elsewhere. A lower total does not establish a lower risk per crossing.|Introduce a plausible rival account using a modal or a conditional.
+The apparently safer junction — How would you assess the whole neighbourhood?|I’d compare collision rates per journey here and on diversion routes. A fall across both would be encouraging.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-27|627|talk|The best-selling textbook
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+Twice as many copies were sold once the textbook became part of the course package.~State the unit and period before interpreting the trend.|Students may simply need the other materials and have no way to decline the book.~Introduce a plausible rival account using a modal or a conditional.|Offer equally priced alternatives. A clear majority choosing this text voluntarily would carry more weight.~Name a comparison and say which outcome would strengthen the claim.
+The best-selling textbook — Sales doubled after the publisher introduced a compulsory bundle. What does that establish?|Twice as many copies were sold once the textbook became part of the course package.|State the unit and period before interpreting the trend.
+The best-selling textbook — Does that prove students prefer the book?|Students may simply need the other materials and have no way to decline the book.|Introduce a plausible rival account using a modal or a conditional.
+The best-selling textbook — What would provide stronger evidence of preference?|Offer equally priced alternatives. A clear majority choosing this text voluntarily would carry more weight.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-28|628|talk|The patient survey
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+Forty-nine of the fifty respondents gave a positive answer. The denominator is the group who replied.~State the unit and period before interpreting the trend.|Patients who stopped attending may have missed the invitation entirely, which could inflate the apparent satisfaction rate.~Introduce a plausible rival account using a modal or a conditional.|I’d sample former patients separately. Similar ratings in both groups would reduce that concern.~Name a comparison and say which outcome would strengthen the claim.
+The patient survey — A clinic received 98 per cent positive responses from 50 returns. Translate that into people.|Forty-nine of the fifty respondents gave a positive answer. The denominator is the group who replied.|State the unit and period before interpreting the trend.
+The patient survey — Can the clinic speak for all its patients?|Patients who stopped attending may have missed the invitation entirely, which could inflate the apparent satisfaction rate.|Introduce a plausible rival account using a modal or a conditional.
+The patient survey — How would you check for that bias?|I’d sample former patients separately. Similar ratings in both groups would reduce that concern.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-29|629|talk|An earlier flowering season
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+The earliest observation in the garden records has moved forward in the calendar.~State the unit and period before interpreting the trend.|Volunteers now check daily, so they may discover flowers that weekly visits used to miss.~Introduce a plausible rival account using a modal or a conditional.|Restrict recent records to the old inspection days. If the shift remains, frequency alone is unlikely to explain it.~Name a comparison and say which outcome would strengthen the claim.
+An earlier flowering season — A garden’s first recorded bloom now appears earlier. What exactly has shifted?|The earliest observation in the garden records has moved forward in the calendar.|State the unit and period before interpreting the trend.
+An earlier flowering season — Does that necessarily reflect a biological change?|Volunteers now check daily, so they may discover flowers that weekly visits used to miss.|Introduce a plausible rival account using a modal or a conditional.
+An earlier flowering season — What comparison would address observation frequency?|Restrict recent records to the old inspection days. If the shift remains, frequency alone is unlikely to explain it.|Name a comparison and say which outcome would strengthen the claim.
+
+C1|voice-c1-30|630|talk|The cheaper rail fare
+Defend an interpretation of data under questioning. Separate the observation from an inference and specify evidence that would change your view.
+Imagine a reporter is pressing for a headline. Answer each challenge in no more than two sentences. Then offer a cautious headline of your own.
+The average amount paid per journey fell across the expanded network.~State the unit and period before interpreting the trend.|Short trips may now account for a larger share of sales while long-distance fares remain unchanged.~Introduce a plausible rival account using a modal or a conditional.|Compare identical routes and ticket conditions over time. Lower prices on those matched journeys would demonstrate actual savings.~Name a comparison and say which outcome would strengthen the claim.
+The cheaper rail fare — The average fare fell after short commuter routes were added. What should passengers hear?|The average amount paid per journey fell across the expanded network.|State the unit and period before interpreting the trend.
+The cheaper rail fare — Does that tell a long-distance passenger their ticket costs less?|Short trips may now account for a larger share of sales while long-distance fares remain unchanged.|Introduce a plausible rival account using a modal or a conditional.
+The cheaper rail fare — What would support a claim about individual savings?|Compare identical routes and ticket conditions over time. Lower prices on those matched journeys would demonstrate actual savings.|Name a comparison and say which outcome would strengthen the claim.

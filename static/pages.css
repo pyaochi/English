@@ -35,6 +35,10 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 28px}
 .article summary:before{content:"+"}
 .article details[open]>summary:before{content:"−"}
 .article audio,textarea{width:100%}
+.voice-turn [hidden]{display:none}
+.voice-turn .discard{color:var(--brand);font-weight:600}
+.voice-turn{margin:1.5rem 0}
+.voice-turn audio{display:block;margin:12px 0}
 .article fieldset{min-width:0;border:0;padding:12px 0;margin:16px 0}
 .article legend{font-weight:700}
 .article fieldset label,.article input,.article textarea,.article select{border-radius:10px;border:1px solid var(--edge);background:var(--bg);padding:12px;color:inherit;font:inherit}

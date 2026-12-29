@@ -80,7 +80,7 @@ class Command(BaseCommand):
                 rows.append(row)
         for model, kind, fields in (
             (WritingTask, "Writing", "lesson prompt template sample vocabulary revision target grammar analysis rubric"),
-            (SpeakingLesson, "Speaking", "focus practice examples prompts"),
+            (SpeakingLesson, "Speaking", "focus practice examples prompts repeat"),
         ):
             for task in model.objects.order_by("level_id","position"):
                 details = {k: getattr(task, k) for k in fields.split()}

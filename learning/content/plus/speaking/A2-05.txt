@@ -1,0 +1,47 @@
+A2|voice-a2-41|341|talk|Tennis after work
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+Shall we play tennis on Friday at six?~Start with a clear suggestion.|That’s fine. How about seven thirty?~Acknowledge the problem and offer another option.|See you at the club at seven thirty on Friday.~Repeat the final details slowly to prevent confusion.
+Tennis after work — Suggest a game on Friday.|Shall we play tennis on Friday at six?|Start with a clear suggestion.
+Tennis after work — The courts are full until seven. Respond.|That’s fine. How about seven thirty?|Acknowledge the problem and offer another option.
+Tennis after work — Confirm the new booking.|See you at the club at seven thirty on Friday.|Repeat the final details slowly to prevent confusion.
+
+A2|voice-a2-42|342|talk|Moving a sofa
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+Could you help me move the sofa on Saturday morning?~Start with a clear suggestion.|No problem. We can start after lunch.~Acknowledge the problem and offer another option.|Let’s meet outside my flat at two on Saturday.~Repeat the final details slowly to prevent confusion.
+Moving a sofa — Ask a friend to help on Saturday morning.|Could you help me move the sofa on Saturday morning?|Start with a clear suggestion.
+Moving a sofa — Your friend works until noon. Suggest a change.|No problem. We can start after lunch.|Acknowledge the problem and offer another option.
+Moving a sofa — Agree on a time outside your flat.|Let’s meet outside my flat at two on Saturday.|Repeat the final details slowly to prevent confusion.
+
+A2|voice-a2-43|343|talk|Planning a video call
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+Can we talk online at eight tonight?~Start with a clear suggestion.|Of course. Are you free tomorrow evening?~Acknowledge the problem and offer another option.|I’ll call you online tomorrow at eight.~Repeat the final details slowly to prevent confusion.
+Planning a video call — Invite your cousin to a video call tonight.|Can we talk online at eight tonight?|Start with a clear suggestion.
+Planning a video call — Your cousin has a music lesson. Offer tomorrow.|Of course. Are you free tomorrow evening?|Acknowledge the problem and offer another option.
+Planning a video call — Confirm when you will call online.|I’ll call you online tomorrow at eight.|Repeat the final details slowly to prevent confusion.
+
+A2|voice-a2-44|344|talk|Group study
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+Let’s study at the library at ten.~Start with a clear suggestion.|Then we could use the quiet café next door.~Acknowledge the problem and offer another option.|We’ll meet at ten in the café beside the library.~Repeat the final details slowly to prevent confusion.
+Group study — Suggest meeting at the library at ten.|Let’s study at the library at ten.|Start with a clear suggestion.
+Group study — The library is closed. Find another place.|Then we could use the quiet café next door.|Acknowledge the problem and offer another option.
+Group study — Repeat the new plan.|We’ll meet at ten in the café beside the library.|Repeat the final details slowly to prevent confusion.
+
+A2|voice-a2-45|345|talk|Collecting a parcel
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+I can collect your parcel at noon.~Start with a clear suggestion.|Thanks for telling me. I’ll go later.~Acknowledge the problem and offer another option.|I’ll be at the post office at half past one.~Repeat the final details slowly to prevent confusion.
+Collecting a parcel — Offer to collect a parcel at midday.|I can collect your parcel at noon.|Start with a clear suggestion.
+Collecting a parcel — The office opens at one. Change your offer.|Thanks for telling me. I’ll go later.|Acknowledge the problem and offer another option.
+Collecting a parcel — Give the new collection details.|I’ll be at the post office at half past one.|Repeat the final details slowly to prevent confusion.
+
+A2|voice-a2-46|346|talk|Market day with a friend
+Make an arrangement, respond to a problem and confirm a revised plan.
+Take turns with a partner. Change one detail after the second cue. Finish by saying the new time and place together.
+Would you like to visit the market on Sunday?~Start with a clear suggestion.|Oh, I see. Saturday morning works for me.~Acknowledge the problem and offer another option.|See you at the market gate at nine on Saturday.~Repeat the final details slowly to prevent confusion.
+Market day with a friend — Suggest shopping together on Sunday.|Would you like to visit the market on Sunday?|Start with a clear suggestion.
+Market day with a friend — The market only opens on Saturdays. Adapt.|Oh, I see. Saturday morning works for me.|Acknowledge the problem and offer another option.
+Market day with a friend — Set a time and place for Saturday.|See you at the market gate at nine on Saturday.|Repeat the final details slowly to prevent confusion.

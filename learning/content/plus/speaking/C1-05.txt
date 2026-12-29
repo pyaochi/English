@@ -1,0 +1,47 @@
+C1|voice-c1-41|641|talk|Releasing an unfinished report
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I released a short verified summary and held back a regional breakdown that still contained inconsistencies.~Name the decision you personally made.|Local teams needed the overall figures immediately, but a misleading regional ranking could have diverted funding.~Explain which competing consideration influenced the decision.|I now agree in advance which findings can be released independently if another section needs checking.~Describe a concrete habit you would transfer to another setting.
+Releasing an unfinished report — Tell us about a time you faced pressure to publish.|I released a short verified summary and held back a regional breakdown that still contained inconsistencies.|Name the decision you personally made.
+Releasing an unfinished report — Why accept a partial release?|Local teams needed the overall figures immediately, but a misleading regional ranking could have diverted funding.|Explain which competing consideration influenced the decision.
+Releasing an unfinished report — How has that shaped your practice?|I now agree in advance which findings can be released independently if another section needs checking.|Describe a concrete habit you would transfer to another setting.
+
+C1|voice-c1-42|642|talk|Supporting a new colleague
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I asked her to demonstrate the process and discovered that two instructions appeared in the wrong order.~Name the decision you personally made.|Watching her work revealed the obstacle. Another demonstration might simply have hidden it again.~Explain which competing consideration influenced the decision.|I’d invite a newcomer to test every procedure before we publish it.~Describe a concrete habit you would transfer to another setting.
+Supporting a new colleague — How did you help a colleague who kept missing a procedure?|I asked her to demonstrate the process and discovered that two instructions appeared in the wrong order.|Name the decision you personally made.
+Supporting a new colleague — Why avoid giving another demonstration yourself?|Watching her work revealed the obstacle. Another demonstration might simply have hidden it again.|Explain which competing consideration influenced the decision.
+Supporting a new colleague — What would you repeat with a new team?|I’d invite a newcomer to test every procedure before we publish it.|Describe a concrete habit you would transfer to another setting.
+
+C1|voice-c1-43|643|talk|Recovering an unhappy client
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I replaced our vague weekly updates with a dated list of unresolved issues and named owners.~Name the decision you personally made.|The client already knew we were late. Seeing who was responsible gave them a way to judge progress.~Explain which competing consideration influenced the decision.|I now include unresolved risks in routine reports, even when delivery is on schedule.~Describe a concrete habit you would transfer to another setting.
+Recovering an unhappy client — Describe a decision that helped restore trust.|I replaced our vague weekly updates with a dated list of unresolved issues and named owners.|Name the decision you personally made.
+Recovering an unhappy client — Why risk exposing the full backlog?|The client already knew we were late. Seeing who was responsible gave them a way to judge progress.|Explain which competing consideration influenced the decision.
+Recovering an unhappy client — What lasting change did you make?|I now include unresolved risks in routine reports, even when delivery is on schedule.|Describe a concrete habit you would transfer to another setting.
+
+C1|voice-c1-44|644|talk|Changing the workshop format
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I replaced a whole-group discussion with paired interviews when only three participants were speaking.~Name the decision you personally made.|They gave quieter participants rehearsal time without forcing anyone to address the room immediately.~Explain which competing consideration influenced the decision.|I’d build in a pair stage before the first open discussion and invite volunteers to report back.~Describe a concrete habit you would transfer to another setting.
+Changing the workshop format — When did you abandon a plan during an event?|I replaced a whole-group discussion with paired interviews when only three participants were speaking.|Name the decision you personally made.
+Changing the workshop format — Why did you choose pairs?|They gave quieter participants rehearsal time without forcing anyone to address the room immediately.|Explain which competing consideration influenced the decision.
+Changing the workshop format — How would you plan a similar session now?|I’d build in a pair stage before the first open discussion and invite volunteers to report back.|Describe a concrete habit you would transfer to another setting.
+
+C1|voice-c1-45|645|talk|Declining a contract
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I declined a translation contract that required specialist review within a single afternoon.~Name the decision you personally made.|Our reviewer was unavailable, and an unchecked technical error could have put the client at risk.~Explain which competing consideration influenced the decision.|I confirm reviewer availability before quoting a turnaround time for specialist work.~Describe a concrete habit you would transfer to another setting.
+Declining a contract — Tell us about a commercial opportunity you declined.|I declined a translation contract that required specialist review within a single afternoon.|Name the decision you personally made.
+Declining a contract — What outweighed the income?|Our reviewer was unavailable, and an unchecked technical error could have put the client at risk.|Explain which competing consideration influenced the decision.
+Declining a contract — What safeguard do you use now?|I confirm reviewer availability before quoting a turnaround time for specialist work.|Describe a concrete habit you would transfer to another setting.
+
+C1|voice-c1-46|646|talk|Admitting a forecasting error
+Answer an interview question with a specific decision, the reasoning behind it and a transferable lesson.
+Speak as a candidate describing a real or invented professional experience. Use first person for your contribution. Then retell it in forty seconds.
+I told the board that I had counted repeat enquiries as new customers and issued a corrected estimate.~Name the decision you personally made.|The original figure had influenced staffing plans, so managers needed to understand the scale and direction of the error.~Explain which competing consideration influenced the decision.|I now reconcile enquiry records with unique customer counts before presenting a demand forecast.~Describe a concrete habit you would transfer to another setting.
+Admitting a forecasting error — How did you respond when your forecast proved wrong?|I told the board that I had counted repeat enquiries as new customers and issued a corrected estimate.|Name the decision you personally made.
+Admitting a forecasting error — Why explain the calculation publicly?|The original figure had influenced staffing plans, so managers needed to understand the scale and direction of the error.|Explain which competing consideration influenced the decision.
+Admitting a forecasting error — What has changed in your process?|I now reconcile enquiry records with unique customer counts before presenting a demand forecast.|Describe a concrete habit you would transfer to another setting.

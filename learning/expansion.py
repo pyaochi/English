@@ -79,6 +79,16 @@ def check_distinct(series, rows):
                 if norm(row["text"]) in other_examples:
                     raise ValueError(f"Repeated lesson example: {row['key']}")
                 remember("passage",row["text"],row["key"])
+    elif series == "speaking":
+        def register(key, title, prompts):
+            remember("speaking title", title, key)
+            for turn in prompts:
+                remember("speaking prompt", turn["question"], key)
+
+        for slug, title, prompts in SpeakingLesson.objects.values_list("slug", "title", "prompts"):
+            register(slug, title, prompts)
+        for row in rows:
+            register(row["key"], row["fields"]["title"], row["fields"]["prompts"])
     elif series == "writing":
         for slug, prompt in WritingTask.objects.values_list("slug","prompt"):
             remember("writing prompt",prompt,slug)
@@ -326,7 +336,11 @@ def assignments(path, level):
 
 
 def conversations(level):
-    path = ROOT/"speaking.txt"
+    for path in [ROOT / "speaking.txt", *sorted((ROOT / "speaking").glob(f"{level}-*.txt"))]:
+        yield from conversation_pack(path, level)
+
+
+def conversation_pack(path, level):
     for block in path.read_text(encoding="utf8").strip().split("\n\n"):
         header, focus, practice, samples, *turns = block.splitlines()
         code, slug, position, mode, title = header.split("|")
@@ -448,7 +462,7 @@ def import_rows(series, level, rows, dry=False):
         else:
             validate(row,seen)
     created = 0
-    size = {"words": 50, "course": 10, "reading": 10, "writing": 10, "listening": 10}.get(series, 20)
+    size = {"words": 50, "course": 10, "reading": 10, "writing": 10, "listening": 10, "speaking": 10}.get(series, 20)
     for i in range(0,len(rows),size):
         with transaction.atomic():
             batch = rows[i:i+size]
@@ -482,7 +496,13 @@ def import_rows(series, level, rows, dry=False):
                         or duplicate.exists()):
                         raise ValueError(row["key"])
                     created += new
-                count = model.objects.filter(slug__in=[r["key"] for r in batch]).count()
+                stored = {obj.slug: obj for obj in model.objects.filter(slug__in=[r["key"] for r in batch])}
+                for row in batch:
+                    obj = stored.get(row["key"])
+                    if (not obj or obj.level_id != level
+                            or any(getattr(obj, k) != v for k, v in row["fields"].items())):
+                        raise ValueError(f"Read-back mismatch: {row['key']}")
+                count = len(stored)
             else:
                 created += sum(insert(row) for row in batch)
                 verify_study_sets(batch)

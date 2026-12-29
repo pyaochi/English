@@ -52,7 +52,7 @@ active grammar items, 1,004 distinct stems before editorial cleanup.
 | Reading | 482 | 500 | 0 by count |
 | Listening | 282 | 300 | 0 by count |
 | Writing | 282 | 300 | 0 by count |
-| Speaking | 8 | 26 | Open |
+| Speaking | 282 | 300 | 0 for this release |
 | IELTS reading workshops | 12 | 12 | 0 for this release |
 | Grammar flashcards | 221 | 221 | 0 for this release |
 | Grammar guides with recall cards | 45 upgraded | 45 | 0 |
@@ -131,7 +131,7 @@ and one C1 lesson on relative clauses. Three overlapping drafts were excluded.
   50 each at A1–B2, 40 at C1 and 31 at C2. Total: 18 original tracks plus
   282 workshops, with 1,216 questions. New tracks alternate two synthetic voices.
   Repeated question structures, distractor quality, CEFR fit and pronunciation
-  still need individual editorial review. Continue with speaking and broader QA.
+  still need individual editorial review.
 Baseline resource counts are inventories; legacy items may need editing to
 meet the new criteria. The twelve IELTS reading workshops are separate from
 the general reading total. No additional full mock form has been installed.
@@ -196,6 +196,7 @@ practise one writing skill and are not full IELTS simulations.
 | Writing | 64 | 64 | 44 | 44 | 45 | 39 | 300 |
 | Course | 100 | 100 | 100 | 100 | 100 | 100 | 600 |
 | Listening | 56 | 55 | 54 | 54 | 45 | 36 | 300 |
+| Speaking | 50 | 50 | 50 | 50 | 50 | 50 | 300 |
 
 Original reading, listening and IELTS expansion packs: 36, 42 and 18 questions respectively.
 Each explanation quotes a checked substring of the source. The eleven local
@@ -232,6 +233,23 @@ workshops have 30 questions and the six C1 Academic workshops have 28.
 These are reading practice sets; they do not produce official IELTS results.
 Repeated import verified all 12 without additions. Export: 1,951 activities
 and 13,255 question records before the browser adds its 12 grammar reviews.
+
+## Speaking expansion
+
+The working target for this release was 300 three-turn activities, 50 per
+CEFR level. Starting from 26, added 46 each at A1, A2, C1 and C2 and
+45 each at B1 and B2 in level order. The 30 packs in `learning/content/plus/speaking/`
+contain 60 pronunciation drills and 214 conversations. The original 18
+activities and eight earlier additions remain available under their existing keys.
+
+Total: 71 drills, 229 conversations and 900 prompted turns. Practice includes
+spoken models, written cues and self-review. Models are examples; alternative
+wording is possible in conversations. The browser recorder uses microphone
+permission on demand and keeps audio local to the page. Device voices may
+miss intended stress or intonation. Self-review does not certify pronunciation.
+The import reads back all fields and repeat imports verified 47 expansion
+records per level without additions. The new export contains 2,225 activities
+before the 12 runtime grammar reviews.
 
 ## Reproduction
 

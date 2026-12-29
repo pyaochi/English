@@ -1,0 +1,79 @@
+A2|voice-a2-11|311|talk|Room without a key
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+I left my key in the room.~Use a past verb for the event or a present verb for the fault.|My train ticket is inside.~Explain why the problem matters to you.|Could I have a spare key?~Ask for a specific action with could or can.
+Room without a key — What happened to your hotel key?|I left my key in the room.|Use a past verb for the event or a present verb for the fault.
+Room without a key — Why do you need to get in now?|My train ticket is inside.|Explain why the problem matters to you.
+Room without a key — Ask for another key.|Could I have a spare key?|Ask for a specific action with could or can.
+
+A2|voice-a2-12|312|talk|A torn backpack
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+The strap broke this morning.~Use a past verb for the event or a present verb for the fault.|I can’t carry my books safely.~Explain why the problem matters to you.|Can you fix the strap today?~Ask for a specific action with could or can.
+A torn backpack — What broke on the bag?|The strap broke this morning.|Use a past verb for the event or a present verb for the fault.
+A torn backpack — How does that affect you?|I can’t carry my books safely.|Explain why the problem matters to you.
+A torn backpack — Ask about a repair.|Can you fix the strap today?|Ask for a specific action with could or can.
+
+A2|voice-a2-13|313|talk|The wrong pizza
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+I ordered mushrooms, but this has meat.~Use a past verb for the event or a present verb for the fault.|I don’t eat meat.~Explain why the problem matters to you.|Could you bring me a mushroom pizza instead?~Ask for a specific action with could or can.
+The wrong pizza — Tell the server about the mistake.|I ordered mushrooms, but this has meat.|Use a past verb for the event or a present verb for the fault.
+The wrong pizza — Explain your food choice.|I don’t eat meat.|Explain why the problem matters to you.
+The wrong pizza — Request a replacement.|Could you bring me a mushroom pizza instead?|Ask for a specific action with could or can.
+
+A2|voice-a2-14|314|talk|Missing concert email
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+I bought two tickets last night.~Use a past verb for the event or a present verb for the fault.|I haven’t received the email with the tickets.~Explain why the problem matters to you.|Could you print them for me?~Ask for a specific action with could or can.
+Missing concert email — What did you buy online?|I bought two tickets last night.|Use a past verb for the event or a present verb for the fault.
+Missing concert email — Why can’t you enter the hall?|I haven’t received the email with the tickets.|Explain why the problem matters to you.
+Missing concert email — Ask the box office for help.|Could you print them for me?|Ask for a specific action with could or can.
+
+A2|voice-a2-15|315|talk|Broken washing machine
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+The washing machine won’t start.~Use a past verb for the event or a present verb for the fault.|I need clean clothes for work tomorrow.~Explain why the problem matters to you.|Could someone come this afternoon?~Ask for a specific action with could or can.
+Broken washing machine — Describe the fault to your landlord.|The washing machine won’t start.|Use a past verb for the event or a present verb for the fault.
+Broken washing machine — What do you need to wash?|I need clean clothes for work tomorrow.|Explain why the problem matters to you.
+Broken washing machine — Ask for a visit.|Could someone come this afternoon?|Ask for a specific action with could or can.
+
+A2|voice-a2-16|316|talk|A noisy table
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+A large group is singing beside us.~Use a past verb for the event or a present verb for the fault.|My friend can’t hear me.~Explain why the problem matters to you.|Could we sit somewhere quieter?~Ask for a specific action with could or can.
+A noisy table — What is happening beside your table?|A large group is singing beside us.|Use a past verb for the event or a present verb for the fault.
+A noisy table — Why is it a problem?|My friend can’t hear me.|Explain why the problem matters to you.
+A noisy table — Ask to move.|Could we sit somewhere quieter?|Ask for a specific action with could or can.
+
+A2|voice-a2-17|317|talk|Delayed school bus
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+The school bus didn’t come.~Use a past verb for the event or a present verb for the fault.|I’ll be late for maths.~Explain why the problem matters to you.|Can you tell my teacher, please?~Ask for a specific action with could or can.
+Delayed school bus — What happened at your stop?|The school bus didn’t come.|Use a past verb for the event or a present verb for the fault.
+Delayed school bus — Which class will you miss?|I’ll be late for maths.|Explain why the problem matters to you.
+Delayed school bus — Ask the school office for help.|Can you tell my teacher, please?|Ask for a specific action with could or can.
+
+A2|voice-a2-18|318|talk|An empty printer
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+The printer ran out of paper.~Use a past verb for the event or a present verb for the fault.|I need the last two pages of my project.~Explain why the problem matters to you.|Could you put more paper in the printer?~Ask for a specific action with could or can.
+An empty printer — Tell the librarian what went wrong.|The printer ran out of paper.|Use a past verb for the event or a present verb for the fault.
+An empty printer — What do you still need?|I need the last two pages of my project.|Explain why the problem matters to you.
+An empty printer — Request supplies.|Could you put more paper in the printer?|Ask for a specific action with could or can.
+
+A2|voice-a2-19|319|talk|The bike lock
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+My key doesn’t open the lock.~Use a past verb for the event or a present verb for the fault.|The shop closes in ten minutes.~Explain why the problem matters to you.|Can you bring another key to the bike stand?~Ask for a specific action with could or can.
+The bike lock — Describe the problem with your rented bike.|My key doesn’t open the lock.|Use a past verb for the event or a present verb for the fault.
+The bike lock — Explain why you are worried.|The shop closes in ten minutes.|Explain why the problem matters to you.
+The bike lock — Ask the assistant for help.|Can you bring another key to the bike stand?|Ask for a specific action with could or can.
+
+A2|voice-a2-20|320|talk|One missing glove
+Report a problem at a service desk. Describe what happened, explain its effect and request a solution.
+Act as the customer. Use a calm voice and give one useful detail in each turn. Repeat with a different solution.
+I lost a black glove near the seats.~Use a past verb for the event or a present verb for the fault.|It has my name inside, so it’s easy to check.~Explain why the problem matters to you.|Could you check the lost property box?~Ask for a specific action with could or can.
+One missing glove — Describe what you lost at the ice rink.|I lost a black glove near the seats.|Use a past verb for the event or a present verb for the fault.
+One missing glove — How will staff recognise it?|It has my name inside, so it’s easy to check.|Explain why the problem matters to you.
+One missing glove — Ask for a search.|Could you check the lost property box?|Ask for a specific action with could or can.

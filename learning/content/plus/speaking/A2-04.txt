@@ -1,0 +1,79 @@
+A2|voice-a2-31|331|talk|Two beach hotels
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The Hill Hotel is cheaper than the Beach Hotel.~Name both choices or make the comparison clear.|I’d rather stay at the Beach Hotel.~Use I’d rather with a base verb or prefer with a noun.|We can walk straight to the sea.~Support your choice with a practical detail.
+Two beach hotels — Compare the Hill Hotel and the Beach Hotel.|The Hill Hotel is cheaper than the Beach Hotel.|Name both choices or make the comparison clear.
+Two beach hotels — Where would you stay?|I’d rather stay at the Beach Hotel.|Use I’d rather with a base verb or prefer with a noun.
+Two beach hotels — Why pay more?|We can walk straight to the sea.|Support your choice with a practical detail.
+
+A2|voice-a2-32|332|talk|Lunch in town
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The café is warmer than the food truck’s seating area.~Name both choices or make the comparison clear.|I prefer the café today.~Use I’d rather with a base verb or prefer with a noun.|It’s raining and we can sit inside.~Support your choice with a practical detail.
+Lunch in town — Compare the café and the food truck.|The café is warmer than the food truck’s seating area.|Name both choices or make the comparison clear.
+Lunch in town — Where do you want lunch?|I prefer the café today.|Use I’d rather with a base verb or prefer with a noun.
+Lunch in town — What makes it better today?|It’s raining and we can sit inside.|Support your choice with a practical detail.
+
+A2|voice-a2-33|333|talk|Two ways to travel
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The bus takes longer than the train.~Name both choices or make the comparison clear.|I’d rather take the night bus.~Use I’d rather with a base verb or prefer with a noun.|I can sleep on it and save money on a hotel.~Support your choice with a practical detail.
+Two ways to travel — Compare the night bus with the train.|The bus takes longer than the train.|Name both choices or make the comparison clear.
+Two ways to travel — Which would you take?|I’d rather take the night bus.|Use I’d rather with a base verb or prefer with a noun.
+Two ways to travel — Why take the slower option?|I can sleep on it and save money on a hotel.|Support your choice with a practical detail.
+
+A2|voice-a2-34|334|talk|Choosing a pet
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+A dog needs more space than a fish.~Name both choices or make the comparison clear.|I’d prefer a fish.~Use I’d rather with a base verb or prefer with a noun.|I live in a small flat with no garden.~Support your choice with a practical detail.
+Choosing a pet — Compare a dog with a fish as a pet.|A dog needs more space than a fish.|Name both choices or make the comparison clear.
+Choosing a pet — Which pet would you choose?|I’d prefer a fish.|Use I’d rather with a base verb or prefer with a noun.
+Choosing a pet — Why does it suit your home?|I live in a small flat with no garden.|Support your choice with a practical detail.
+
+A2|voice-a2-35|335|talk|The morning lesson
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The morning class is smaller than the evening one.~Name both choices or make the comparison clear.|I’d rather join the morning group.~Use I’d rather with a base verb or prefer with a noun.|I get more time to speak.~Support your choice with a practical detail.
+The morning lesson — Compare the morning and evening classes.|The morning class is smaller than the evening one.|Name both choices or make the comparison clear.
+The morning lesson — Which one would you join?|I’d rather join the morning group.|Use I’d rather with a base verb or prefer with a noun.
+The morning lesson — How does the smaller group help?|I get more time to speak.|Support your choice with a practical detail.
+
+A2|voice-a2-36|336|talk|Birthday gifts
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The game is more expensive than the book.~Name both choices or make the comparison clear.|I prefer the game for Kim.~Use I’d rather with a base verb or prefer with a noun.|She likes playing with her brothers.~Support your choice with a practical detail.
+Birthday gifts — Compare a book and a game for Kim.|The game is more expensive than the book.|Name both choices or make the comparison clear.
+Birthday gifts — Which present do you prefer?|I prefer the game for Kim.|Use I’d rather with a base verb or prefer with a noun.
+Birthday gifts — Why would Kim enjoy it?|She likes playing with her brothers.|Support your choice with a practical detail.
+
+A2|voice-a2-37|337|talk|Two parks for running
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The riverside park is quieter than the town park.~Name both choices or make the comparison clear.|I’d rather run in the town park.~Use I’d rather with a base verb or prefer with a noun.|It has lights in the evening.~Support your choice with a practical detail.
+Two parks for running — Compare the riverside park with the town park.|The riverside park is quieter than the town park.|Name both choices or make the comparison clear.
+Two parks for running — Where would you run?|I’d rather run in the town park.|Use I’d rather with a base verb or prefer with a noun.
+Two parks for running — What matters more than quiet?|It has lights in the evening.|Support your choice with a practical detail.
+
+A2|voice-a2-38|338|talk|Which bag for a trip
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The backpack is lighter than the suitcase.~Name both choices or make the comparison clear.|I’d rather take the backpack.~Use I’d rather with a base verb or prefer with a noun.|I need both hands for my bike.~Support your choice with a practical detail.
+Which bag for a trip — Compare the backpack with the suitcase.|The backpack is lighter than the suitcase.|Name both choices or make the comparison clear.
+Which bag for a trip — Which would you pack?|I’d rather take the backpack.|Use I’d rather with a base verb or prefer with a noun.
+Which bag for a trip — How will that help you travel?|I need both hands for my bike.|Support your choice with a practical detail.
+
+A2|voice-a2-39|339|talk|Music for dinner
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The first song is faster than the second.~Name both choices or make the comparison clear.|I prefer the slower song.~Use I’d rather with a base verb or prefer with a noun.|People can talk while they eat.~Support your choice with a practical detail.
+Music for dinner — Compare the two songs.|The first song is faster than the second.|Name both choices or make the comparison clear.
+Music for dinner — Which would you play?|I prefer the slower song.|Use I’d rather with a base verb or prefer with a noun.
+Music for dinner — Why is that good for dinner?|People can talk while they eat.|Support your choice with a practical detail.
+
+A2|voice-a2-40|340|talk|The weekend job
+Compare two choices, state a preference and give a reason.
+Imagine you and a friend must choose together. Use than for the comparison. After your answer, ask your friend for a different view.
+The shop pays more than the farm.~Name both choices or make the comparison clear.|I’d rather work on the farm.~Use I’d rather with a base verb or prefer with a noun.|I enjoy working outdoors with animals.~Support your choice with a practical detail.
+The weekend job — Compare the shop job with the farm job.|The shop pays more than the farm.|Name both choices or make the comparison clear.
+The weekend job — Which job would you take?|I’d rather work on the farm.|Use I’d rather with a base verb or prefer with a noun.
+The weekend job — What makes the farm special?|I enjoy working outdoors with animals.|Support your choice with a practical detail.

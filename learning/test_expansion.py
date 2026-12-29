@@ -116,9 +116,16 @@ class ExpansionTests(TestCase):
             page = self.client.post(url, {"action":"review","body":task.sample},follow=True)
             self.assertEqual(set(page.context["report"]["areas"]),set(AREAS))
             self.assertEqual(page.context["report"]["changes"],[])
+        prompts = set()
+        for level in LEVELS:
+            self.assertEqual(SpeakingLesson.objects.filter(level_id=level).count(), 50)
         for lesson in SpeakingLesson.objects.filter(slug__startswith="plus-"):
+            self.assertEqual(len(lesson.prompts), 3)
+            self.assertGreaterEqual(len(lesson.examples), 3)
             url = f"/speaking/{lesson.slug}/"
             for i, prompt in enumerate(lesson.prompts):
+                self.assertNotIn(prompt["question"], prompts)
+                prompts.add(prompt["question"])
                 response = self.client.post(url, {"turn":i, "text":prompt["model"], "mode":"local"}, follow=True)
                 url = response.redirect_chain[-1][0]
             self.assertContains(response,"Session complete")

@@ -1,0 +1,79 @@
+A1|voice-a1-11|211|talk|Bread for breakfast
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+A loaf of bread, please.~Use please or a friendly opening.|I’d like the brown one.~Stress the detail that changes the order.|How much is the loaf?~Pause after the question so the other person can answer.
+Bread for breakfast — Ask for bread.|A loaf of bread, please.|Use please or a friendly opening.
+Bread for breakfast — Choose brown bread.|I’d like the brown one.|Stress the detail that changes the order.
+Bread for breakfast — Ask the price.|How much is the loaf?|Pause after the question so the other person can answer.
+
+A1|voice-a1-12|212|talk|Two tickets to York
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+Can I have tickets to York, please?~Use please or a friendly opening.|There are two of us.~Stress the detail that changes the order.|Is it platform four?~Pause after the question so the other person can answer.
+Two tickets to York — Ask for tickets to York.|Can I have tickets to York, please?|Use please or a friendly opening.
+Two tickets to York — Say how many people are travelling.|There are two of us.|Stress the detail that changes the order.
+Two tickets to York — Check the platform.|Is it platform four?|Pause after the question so the other person can answer.
+
+A1|voice-a1-13|213|talk|The green scarf
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+Can I see that scarf, please?~Use please or a friendly opening.|The green one, not the grey one.~Stress the detail that changes the order.|Can I try it on?~Pause after the question so the other person can answer.
+The green scarf — Ask to see a scarf.|Can I see that scarf, please?|Use please or a friendly opening.
+The green scarf — Choose green instead of grey.|The green one, not the grey one.|Stress the detail that changes the order.
+The green scarf — Ask to try it on.|Can I try it on?|Pause after the question so the other person can answer.
+
+A1|voice-a1-14|214|talk|Juice at the pool
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+An apple juice, please.~Use please or a friendly opening.|No ice for me, thanks.~Stress the detail that changes the order.|Can I pay by card here?~Pause after the question so the other person can answer.
+Juice at the pool — Order a drink.|An apple juice, please.|Use please or a friendly opening.
+Juice at the pool — Say you want no ice.|No ice for me, thanks.|Stress the detail that changes the order.
+Juice at the pool — Ask if you can pay by card.|Can I pay by card here?|Pause after the question so the other person can answer.
+
+A1|voice-a1-15|215|talk|Stamps for a letter
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+I’d like some stamps, please.~Use please or a friendly opening.|It’s for a letter to Spain.~Stress the detail that changes the order.|Do I need two stamps?~Pause after the question so the other person can answer.
+Stamps for a letter — Ask for stamps.|I’d like some stamps, please.|Use please or a friendly opening.
+Stamps for a letter — Say where your letter is going.|It’s for a letter to Spain.|Stress the detail that changes the order.
+Stamps for a letter — Check how many you need.|Do I need two stamps?|Pause after the question so the other person can answer.
+
+A1|voice-a1-16|216|talk|At the flower shop
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+Could I have some flowers, please?~Use please or a friendly opening.|Six yellow roses, please.~Stress the detail that changes the order.|Can you wrap them in paper?~Pause after the question so the other person can answer.
+At the flower shop — Ask for flowers.|Could I have some flowers, please?|Use please or a friendly opening.
+At the flower shop — Choose a number and a colour.|Six yellow roses, please.|Stress the detail that changes the order.
+At the flower shop — Ask for paper around them.|Can you wrap them in paper?|Pause after the question so the other person can answer.
+
+A1|voice-a1-17|217|talk|New school shoes
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+Excuse me, do you have school shoes?~Use please or a friendly opening.|I take a size five.~Stress the detail that changes the order.|Do you have them in black?~Pause after the question so the other person can answer.
+New school shoes — Ask for help finding shoes.|Excuse me, do you have school shoes?|Use please or a friendly opening.
+New school shoes — Give your size.|I take a size five.|Stress the detail that changes the order.
+New school shoes — Check for another colour.|Do you have them in black?|Pause after the question so the other person can answer.
+
+A1|voice-a1-18|218|talk|Water at the cinema
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+One bottle of water, please.~Use please or a friendly opening.|Just a small one, thanks.~Stress the detail that changes the order.|Is the water cold?~Pause after the question so the other person can answer.
+Water at the cinema — Ask for water.|One bottle of water, please.|Use please or a friendly opening.
+Water at the cinema — Choose the small bottle.|Just a small one, thanks.|Stress the detail that changes the order.
+Water at the cinema — Ask if it is cold.|Is the water cold?|Pause after the question so the other person can answer.
+
+A1|voice-a1-19|219|talk|Lunch to go
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+A cheese sandwich, please.~Use please or a friendly opening.|I’d like it without tomato.~Stress the detail that changes the order.|Is my sandwich in this bag?~Pause after the question so the other person can answer.
+Lunch to go — Order a sandwich.|A cheese sandwich, please.|Use please or a friendly opening.
+Lunch to go — Ask for no tomato.|I’d like it without tomato.|Stress the detail that changes the order.
+Lunch to go — Check the bag.|Is my sandwich in this bag?|Pause after the question so the other person can answer.
+
+A1|voice-a1-20|220|talk|Renting skates
+Ask for something politely, give one detail and check the order.
+Play the customer. Listen to the sample lines, cover them and answer the three cues. Repeat with a different quantity or colour.
+Can I rent some skates, please?~Use please or a friendly opening.|For one hour, please.~Stress the detail that changes the order.|Do I bring them back here?~Pause after the question so the other person can answer.
+Renting skates — Ask to rent skates.|Can I rent some skates, please?|Use please or a friendly opening.
+Renting skates — Say how long you need them.|For one hour, please.|Stress the detail that changes the order.
+Renting skates — Ask where to return them.|Do I bring them back here?|Pause after the question so the other person can answer.

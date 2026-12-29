@@ -15,7 +15,7 @@
   <article class="panel voice-box">
     <h2>Technique</h2><p>{{ lesson.focus }}</p>
     <p>{{ lesson.practice }}</p>
-    <h3>Listen &amp; practise</h3>
+    {% if not lesson.repeat %}<details><summary>Listen to sample replies</summary>{% else %}<h3>Listen &amp; practise</h3>{% endif %}
     <div class="voice-samples {% if lesson.slug == 'alphabet' %}letters-grid{% endif %}">
       {% for phrase, hint in lesson.examples %}
         <button type="button" data-say="{{ phrase }}" {% if lesson.slug == 'alphabet' %}data-letter{% endif %}>
@@ -24,6 +24,7 @@
       {% endfor %}
     </div>
     <small>Voice availability and accent depend on your device. IPA examples follow common British pronunciations.</small>
+    {% if not lesson.repeat %}</details>{% endif %}
     {% if previous %}
       <details><summary>Recent sessions</summary>
         {% for s in previous %}<a class="session-link" href="{% url 'speaking-session' lesson.slug s.token %}">{{ s.turns|length }}/{{ total }} · {{ s.turns.0.text|truncatechars:45 }} →</a>{% endfor %}

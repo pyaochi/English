@@ -1,0 +1,79 @@
+B1|voice-b1-11|411|talk|Lost on a night walk
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+We were following a path along the river.~Set the scene with an action already in progress.|We reached a fork and couldn’t see the signs.~Signal the interruption with when or a short pause.|We used a torch to read the map and got back safely.~Link your response to the problem and give the outcome.
+Lost on a night walk — What were you doing when it got dark?|We were following a path along the river.|Set the scene with an action already in progress.
+Lost on a night walk — Why did you stop walking?|We reached a fork and couldn’t see the signs.|Signal the interruption with when or a short pause.
+Lost on a night walk — How did you find your way?|We used a torch to read the map and got back safely.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-12|412|talk|The missing costume
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was helping the children get ready for the play.~Set the scene with an action already in progress.|Her crown was missing five minutes before the show.~Signal the interruption with when or a short pause.|We made a paper crown, so she was ready in time.~Link your response to the problem and give the outcome.
+The missing costume — What was happening backstage?|I was helping the children get ready for the play.|Set the scene with an action already in progress.
+The missing costume — What did the lead actor discover?|Her crown was missing five minutes before the show.|Signal the interruption with when or a short pause.
+The missing costume — How did the performance go ahead?|We made a paper crown, so she was ready in time.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-13|413|talk|My first cooking class
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was making soup with a partner.~Set the scene with an action already in progress.|I put sugar in the pot instead of salt.~Signal the interruption with when or a short pause.|She gave us more vegetables and we started again.~Link your response to the problem and give the outcome.
+My first cooking class — What were you preparing?|I was making soup with a partner.|Set the scene with an action already in progress.
+My first cooking class — Why did your partner suddenly laugh?|I put sugar in the pot instead of salt.|Signal the interruption with when or a short pause.
+My first cooking class — What did the teacher suggest?|She gave us more vegetables and we started again.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-14|414|talk|The concert power cut
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+Our band was playing the last song outside.~Set the scene with an action already in progress.|The speakers went silent and the lights went out.~Signal the interruption with when or a short pause.|We sang without microphones and everyone joined in.~Link your response to the problem and give the outcome.
+The concert power cut — Where were you when the lights failed?|Our band was playing the last song outside.|Set the scene with an action already in progress.
+The concert power cut — What stopped working?|The speakers went silent and the lights went out.|Signal the interruption with when or a short pause.
+The concert power cut — How did the crowd react to your solution?|We sang without microphones and everyone joined in.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-15|415|talk|An unusual delivery
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was waiting for a box of books.~Set the scene with an action already in progress.|A driver handed me a box full of footballs.~Signal the interruption with when or a short pause.|I checked the address and the driver exchanged the boxes.~Link your response to the problem and give the outcome.
+An unusual delivery — What were you expecting that morning?|I was waiting for a box of books.|Set the scene with an action already in progress.
+An unusual delivery — What arrived instead?|A driver handed me a box full of footballs.|Signal the interruption with when or a short pause.
+An unusual delivery — How did you put things right?|I checked the address and the driver exchanged the boxes.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-16|416|talk|The bicycle chain
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was warming up on the track.~Set the scene with an action already in progress.|The chain came off as I turned a corner.~Signal the interruption with when or a short pause.|A mechanic fixed it quickly, so I started with everyone else.~Link your response to the problem and give the outcome.
+The bicycle chain — What were you doing before the race?|I was warming up on the track.|Set the scene with an action already in progress.
+The bicycle chain — What went wrong with your bike?|The chain came off as I turned a corner.|Signal the interruption with when or a short pause.
+The bicycle chain — Did you reach the start in time?|A mechanic fixed it quickly, so I started with everyone else.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-17|417|talk|Wind at the campsite
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+We were putting up our tent beside the water.~Set the scene with an action already in progress.|A strong wind blew it into the lake.~Signal the interruption with when or a short pause.|We borrowed a spare tent and slept behind a wall.~Link your response to the problem and give the outcome.
+Wind at the campsite — What were you doing near the lake?|We were putting up our tent beside the water.|Set the scene with an action already in progress.
+Wind at the campsite — What happened to the tent?|A strong wind blew it into the lake.|Signal the interruption with when or a short pause.
+Wind at the campsite — Where did you sleep that night?|We borrowed a spare tent and slept behind a wall.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-18|418|talk|The wrong wedding
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was looking for my cousin’s wedding party.~Set the scene with an action already in progress.|A stranger asked me how I knew the bride, and I didn’t recognise her name.~Signal the interruption with when or a short pause.|I asked at reception and found my family upstairs.~Link your response to the problem and give the outcome.
+The wrong wedding — What were you looking for at the hotel?|I was looking for my cousin’s wedding party.|Set the scene with an action already in progress.
+The wrong wedding — How did you realise your mistake?|A stranger asked me how I knew the bride, and I didn’t recognise her name.|Signal the interruption with when or a short pause.
+The wrong wedding — How did you reach the right celebration?|I asked at reception and found my family upstairs.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-19|419|talk|The flooded bookshop
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was arranging new books near the entrance.~Set the scene with an action already in progress.|Water started coming in from a broken pipe outside.~Signal the interruption with when or a short pause.|We moved the boxes upstairs and saved every book.~Link your response to the problem and give the outcome.
+The flooded bookshop — What were you doing before opening time?|I was arranging new books near the entrance.|Set the scene with an action already in progress.
+The flooded bookshop — What did you notice under the door?|Water started coming in from a broken pipe outside.|Signal the interruption with when or a short pause.
+The flooded bookshop — How did you protect the stock?|We moved the boxes upstairs and saved every book.|Link your response to the problem and give the outcome.
+
+B1|voice-b1-20|420|talk|An accidental audition
+Tell a story about a difficulty and its solution. Use past continuous for the background and simple past for the change.
+Answer a curious friend. Then give a thirty-second account without reading. Include a detail that explains your final decision.
+I was waiting for my sister to finish an audition.~Set the scene with an action already in progress.|My sister had put me on the list as a surprise.~Signal the interruption with when or a short pause.|I knew a short poem, so I performed it and got a small part.~Link your response to the problem and give the outcome.
+An accidental audition — Why were you at the theatre?|I was waiting for my sister to finish an audition.|Set the scene with an action already in progress.
+An accidental audition — Why did someone call your name?|My sister had put me on the list as a surprise.|Signal the interruption with when or a short pause.
+An accidental audition — What did you decide to do?|I knew a short poem, so I performed it and got a small part.|Link your response to the problem and give the outcome.

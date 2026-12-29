@@ -1,0 +1,79 @@
+A1|voice-a1-31|231|talk|My little rabbit
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+Her name is Dot.~Name the subject clearly.|She’s white with black ears.~Use is or are before a description.|She eats grass.~Check the verb ending when you talk about one person or animal.
+My little rabbit — What is your rabbit called?|Her name is Dot.|Name the subject clearly.
+My little rabbit — What colour is she?|She’s white with black ears.|Use is or are before a description.
+My little rabbit — What does she eat?|She eats grass.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-32|232|talk|Our bus driver
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+Mr Cole drives our bus.~Name the subject clearly.|He’s very friendly.~Use is or are before a description.|He says hello to everyone.~Check the verb ending when you talk about one person or animal.
+Our bus driver — Who drives your school bus?|Mr Cole drives our bus.|Name the subject clearly.
+Our bus driver — What is he like?|He’s very friendly.|Use is or are before a description.
+Our bus driver — What does he do each morning?|He says hello to everyone.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-33|233|talk|Two football friends
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+These are Leo and Finn.~Name the subject clearly.|They’re in blue shirts.~Use is or are before a description.|They play on Sundays.~Check the verb ending when you talk about one person or animal.
+Two football friends — Who is in the team photo?|These are Leo and Finn.|Name the subject clearly.
+Two football friends — What are they wearing?|They’re in blue shirts.|Use is or are before a description.
+Two football friends — When do they play?|They play on Sundays.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-34|234|talk|My favourite toy
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+It’s my toy bear.~Name the subject clearly.|It’s very small.~Use is or are before a description.|It goes to school in my bag.~Check the verb ending when you talk about one person or animal.
+My favourite toy — What is on your bed?|It’s my toy bear.|Name the subject clearly.
+My favourite toy — How big is it?|It’s very small.|Use is or are before a description.
+My favourite toy — Where does it go with you?|It goes to school in my bag.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-35|235|talk|The family cook
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+My grandad cooks for us.~Name the subject clearly.|It’s small and warm.~Use is or are before a description.|He makes fish soup.~Check the verb ending when you talk about one person or animal.
+The family cook — Who cooks at home?|My grandad cooks for us.|Name the subject clearly.
+The family cook — What is his kitchen like?|It’s small and warm.|Use is or are before a description.
+The family cook — What does he make on Fridays?|He makes fish soup.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-36|236|talk|People at the piano
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+My sisters are there.~Name the subject clearly.|They’re very funny.~Use is or are before a description.|They sing old songs.~Check the verb ending when you talk about one person or animal.
+People at the piano — Who is beside the piano?|My sisters are there.|Name the subject clearly.
+People at the piano — What are they like together?|They’re very funny.|Use is or are before a description.
+People at the piano — What do they sing?|They sing old songs.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-37|237|talk|The class plant
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+We have a tomato plant.~Name the subject clearly.|It’s tall now.~Use is or are before a description.|Our teacher waters it.~Check the verb ending when you talk about one person or animal.
+The class plant — What do you grow in class?|We have a tomato plant.|Name the subject clearly.
+The class plant — How tall is it?|It’s tall now.|Use is or are before a description.
+The class plant — Who gives it water?|Our teacher waters it.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-38|238|talk|My neighbour’s horse
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+His name is Star.~Name the subject clearly.|He’s brown with a white nose.~Use is or are before a description.|He sleeps in a stable.~Check the verb ending when you talk about one person or animal.
+My neighbour’s horse — What is the horse called?|His name is Star.|Name the subject clearly.
+My neighbour’s horse — What does he look like?|He’s brown with a white nose.|Use is or are before a description.
+My neighbour’s horse — Where does he sleep?|He sleeps in a stable.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-39|239|talk|The new baby
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+She’s my cousin May.~Name the subject clearly.|She’s six months old.~Use is or are before a description.|She likes music.~Check the verb ending when you talk about one person or animal.
+The new baby — Who is the baby?|She’s my cousin May.|Name the subject clearly.
+The new baby — How old is she?|She’s six months old.|Use is or are before a description.
+The new baby — What does she like?|She likes music.|Check the verb ending when you talk about one person or animal.
+
+A1|voice-a1-40|240|talk|The orange bicycle
+Talk about a familiar person, animal or thing. Use a name, a description and a simple action.
+Answer as if you are showing a photo. Then put the three answers together and replace one detail with your own idea.
+It’s my brother’s bike.~Name the subject clearly.|The seat is black.~Use is or are before a description.|He rides it after school.~Check the verb ending when you talk about one person or animal.
+The orange bicycle — Whose bike is in the photo?|It’s my brother’s bike.|Name the subject clearly.
+The orange bicycle — What colour is the seat?|The seat is black.|Use is or are before a description.
+The orange bicycle — When does your brother ride it?|He rides it after school.|Check the verb ending when you talk about one person or animal.

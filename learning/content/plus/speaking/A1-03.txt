@@ -1,0 +1,79 @@
+A1|voice-a1-21|221|talk|The school office
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start at the main gate.~Name the place before giving directions.|Go straight across the yard.~Make the movement word clear.|It has a blue door.~End with something the visitor can see.
+The school office — Where do I start at school?|Start at the main gate.|Name the place before giving directions.
+The school office — Which way do I go?|Go straight across the yard.|Make the movement word clear.
+The school office — How do I know the office?|It has a blue door.|End with something the visitor can see.
+
+A1|voice-a1-22|222|talk|The park fountain
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Stand by the park map.~Name the place before giving directions.|Take the path on your left.~Make the movement word clear.|It’s next to a big tree.~End with something the visitor can see.
+The park fountain — Where should I stand first?|Stand by the park map.|Name the place before giving directions.
+The park fountain — How do I reach the fountain?|Take the path on your left.|Make the movement word clear.
+The park fountain — What is beside the fountain?|It’s next to a big tree.|End with something the visitor can see.
+
+A1|voice-a1-23|223|talk|The hotel lift
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start at the front desk.~Name the place before giving directions.|Turn right at the stairs.~Make the movement word clear.|There’s a red sofa beside it.~End with something the visitor can see.
+The hotel lift — Where do I begin in the hotel?|Start at the front desk.|Name the place before giving directions.
+The hotel lift — Where should I turn?|Turn right at the stairs.|Make the movement word clear.
+The hotel lift — What is near the lift?|There’s a red sofa beside it.|End with something the visitor can see.
+
+A1|voice-a1-24|224|talk|The quiet reading room
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start at the book desk.~Name the place before giving directions.|Go up to the first floor.~Make the movement word clear.|Look for the green sign.~End with something the visitor can see.
+The quiet reading room — Where do I start in the library?|Start at the book desk.|Name the place before giving directions.
+The quiet reading room — Which floor do I need?|Go up to the first floor.|Make the movement word clear.
+The quiet reading room — How can I find the right room?|Look for the green sign.|End with something the visitor can see.
+
+A1|voice-a1-25|225|talk|The bus to town
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+You’re outside the station.~Name the place before giving directions.|Cross the road at the lights.~Make the movement word clear.|The bank is behind it.~End with something the visitor can see.
+The bus to town — Where am I now?|You’re outside the station.|Name the place before giving directions.
+The bus to town — How do I get to the stop?|Cross the road at the lights.|Make the movement word clear.
+The bus to town — What is behind the stop?|The bank is behind it.|End with something the visitor can see.
+
+A1|voice-a1-26|226|talk|The sports lockers
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Meet me at the pool entrance.~Name the place before giving directions.|Walk past the showers.~Make the movement word clear.|They’re bright orange.~End with something the visitor can see.
+The sports lockers — Where do we meet before swimming?|Meet me at the pool entrance.|Name the place before giving directions.
+The sports lockers — How do we get to the lockers?|Walk past the showers.|Make the movement word clear.
+The sports lockers — What colour are the lockers?|They’re bright orange.|End with something the visitor can see.
+
+A1|voice-a1-27|227|talk|Finding a tent
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start by the little shop.~Name the place before giving directions.|Walk towards the lake.~Make the movement word clear.|It’s the one with a flag.~End with something the visitor can see.
+Finding a tent — Where should I start at the campsite?|Start by the little shop.|Name the place before giving directions.
+Finding a tent — Which way is your tent?|Walk towards the lake.|Make the movement word clear.
+Finding a tent — How will I know your tent?|It’s the one with a flag.|End with something the visitor can see.
+
+A1|voice-a1-28|228|talk|The museum garden
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start in the large hall.~Name the place before giving directions.|Go through the glass doors.~Make the movement word clear.|There’s a stone lion in the middle.~End with something the visitor can see.
+The museum garden — Where do I start inside the museum?|Start in the large hall.|Name the place before giving directions.
+The museum garden — How do I get outside?|Go through the glass doors.|Make the movement word clear.
+The museum garden — What will I see in the garden?|There’s a stone lion in the middle.|End with something the visitor can see.
+
+A1|voice-a1-29|229|talk|At the train station
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Start at the ticket machines.~Name the place before giving directions.|Go over the bridge.~Make the movement word clear.|There’s a clock above the seats.~End with something the visitor can see.
+At the train station — Where is the start of the route?|Start at the ticket machines.|Name the place before giving directions.
+At the train station — How do I reach platform two?|Go over the bridge.|Make the movement word clear.
+At the train station — What is on the platform?|There’s a clock above the seats.|End with something the visitor can see.
+
+A1|voice-a1-30|230|talk|The bakery stall
+Help a visitor find a place. Give a starting point, a movement and a landmark.
+Imagine a visitor beside you. Point as you speak. Then give all three directions without stopping.
+Use the gate near the church.~Name the place before giving directions.|Turn left after the fruit stall.~Make the movement word clear.|There’s a yellow umbrella.~End with something the visitor can see.
+The bakery stall — Where do I enter the market?|Use the gate near the church.|Name the place before giving directions.
+The bakery stall — Which way to the bakery?|Turn left after the fruit stall.|Make the movement word clear.
+The bakery stall — What can I see above the bread?|There’s a yellow umbrella.|End with something the visitor can see.

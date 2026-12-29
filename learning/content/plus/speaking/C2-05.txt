@@ -1,0 +1,47 @@
+C2|voice-c2-41|741|talk|An inconclusive test
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+The observations are compatible with both mechanisms, and the study lacks the precision needed to discriminate between them.~Use the technical distinction accurately and name its scope.|Your results fit either explanation. We need a more precise test to tell them apart.~Replace the jargon with a concrete consequence for the listener.|The findings leave both theories possible without establishing either one.~Reject the overstatement explicitly and retain the defensible part.
+An inconclusive test — Explain to a researcher why an inconclusive result leaves two accounts open.|The observations are compatible with both mechanisms, and the study lacks the precision needed to discriminate between them.|Use the technical distinction accurately and name its scope.
+An inconclusive test — Explain that to a participant.|Your results fit either explanation. We need a more precise test to tell them apart.|Replace the jargon with a concrete consequence for the listener.
+An inconclusive test — Correct “Researchers prove both theories true”.|The findings leave both theories possible without establishing either one.|Reject the overstatement explicitly and retain the defensible part.
+
+C2|voice-c2-42|742|talk|The revised inflation rate
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+The price index is still increasing, although its annual rate of change has moderated.~Use the technical distinction accurately and name its scope.|Your shopping basket may still cost more than last year. The increase is smaller than it was before.~Replace the jargon with a concrete consequence for the listener.|Prices on average are rising more slowly, and individual items may follow different patterns.~Reject the overstatement explicitly and retain the defensible part.
+The revised inflation rate — Tell an economist what a fall in positive inflation means.|The price index is still increasing, although its annual rate of change has moderated.|Use the technical distinction accurately and name its scope.
+The revised inflation rate — Explain the effect to a shopper.|Your shopping basket may still cost more than last year. The increase is smaller than it was before.|Replace the jargon with a concrete consequence for the listener.
+The revised inflation rate — Correct “Prices are falling everywhere”.|Prices on average are rising more slowly, and individual items may follow different patterns.|Reject the overstatement explicitly and retain the defensible part.
+
+C2|voice-c2-43|743|talk|The confidence interval
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+The estimate is imprecise, and the interval includes effects of materially different magnitudes under the model assumptions.~Use the technical distinction accurately and name its scope.|The survey gives us a rough idea, but the true improvement could be much smaller or much larger than the headline number.~Replace the jargon with a concrete consequence for the listener.|The survey estimates a benefit with substantial uncertainty about its size.~Reject the overstatement explicitly and retain the defensible part.
+The confidence interval — Explain a wide interval to a statistical colleague.|The estimate is imprecise, and the interval includes effects of materially different magnitudes under the model assumptions.|Use the technical distinction accurately and name its scope.
+The confidence interval — Explain the uncertainty to a local organiser.|The survey gives us a rough idea, but the true improvement could be much smaller or much larger than the headline number.|Replace the jargon with a concrete consequence for the listener.
+The confidence interval — Correct “Survey pins down exact benefit”.|The survey estimates a benefit with substantial uncertainty about its size.|Reject the overstatement explicitly and retain the defensible part.
+
+C2|voice-c2-44|744|talk|The provisional injunction
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+The interim order preserves the existing position pending a determination on the merits.~Use the technical distinction accurately and name its scope.|For now the landlord must leave things as they are. The court still has to decide the underlying dispute.~Replace the jargon with a concrete consequence for the listener.|The tenants have temporary protection while the court considers the case.~Reject the overstatement explicitly and retain the defensible part.
+The provisional injunction — Explain a temporary court order to a legal colleague.|The interim order preserves the existing position pending a determination on the merits.|Use the technical distinction accurately and name its scope.
+The provisional injunction — Explain the order to a tenant.|For now the landlord must leave things as they are. The court still has to decide the underlying dispute.|Replace the jargon with a concrete consequence for the listener.
+The provisional injunction — Correct “Tenants win final judgement”.|The tenants have temporary protection while the court considers the case.|Reject the overstatement explicitly and retain the defensible part.
+
+C2|voice-c2-45|745|talk|The digitised archive
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+Image capture is complete, but handwritten annotations remain outside the searchable transcription layer.~Use the technical distinction accurately and name its scope.|You can see every page online, but a search for a name may miss notes written in the margins.~Replace the jargon with a concrete consequence for the listener.|Every page is available as an image, but some handwriting still requires visual inspection.~Reject the overstatement explicitly and retain the defensible part.
+The digitised archive — Explain a gap in search coverage to an archivist.|Image capture is complete, but handwritten annotations remain outside the searchable transcription layer.|Use the technical distinction accurately and name its scope.
+The digitised archive — Explain that to a family historian.|You can see every page online, but a search for a name may miss notes written in the margins.|Replace the jargon with a concrete consequence for the listener.
+The digitised archive — Correct “Every word now searchable”.|Every page is available as an image, but some handwriting still requires visual inspection.|Reject the overstatement explicitly and retain the defensible part.
+
+C2|voice-c2-46|746|talk|The energy rating
+Reformulate specialist language for contrasting audiences without changing the strength of the claim.
+Speak first to a colleague, then to an affected member of the public. Finally correct a misleading headline in a single sentence. Preserve the same facts across all three registers.
+The rating assumes standard occupancy and heating schedules, so observed consumption may depart substantially from the estimate.~Use the technical distinction accurately and name its scope.|The rating compares homes under similar conditions. Your bill will depend on how you heat the rooms and what you pay for energy.~Replace the jargon with a concrete consequence for the listener.|The rating supports a comparison between homes without guaranteeing what any household will spend.~Reject the overstatement explicitly and retain the defensible part.
+The energy rating — Explain a modelled consumption estimate to an engineer.|The rating assumes standard occupancy and heating schedules, so observed consumption may depart substantially from the estimate.|Use the technical distinction accurately and name its scope.
+The energy rating — Explain it to a prospective tenant.|The rating compares homes under similar conditions. Your bill will depend on how you heat the rooms and what you pay for energy.|Replace the jargon with a concrete consequence for the listener.
+The energy rating — Correct “Rating guarantees a low bill”.|The rating supports a comparison between homes without guaranteeing what any household will spend.|Reject the overstatement explicitly and retain the defensible part.

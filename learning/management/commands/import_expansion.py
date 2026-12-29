@@ -3,7 +3,7 @@ from learning.expansion import LEVELS, load
 
 
 class Command(BaseCommand):
-    help = "Import curriculum packs (50 for vocabulary, 20 for speaking, 10 for study sets and writing)"
+    help = "Import curriculum packs (50 for vocabulary, 10 for speaking, study sets and writing)"
     series = ("course","guides","grammar","words","reading","writing","listening","speaking","ielts")
 
     def add_arguments(self, parser):

@@ -1,0 +1,79 @@
+C1|voice-c1-11|611|talk|The archive pencil rule
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+A stray ink mark can permanently obscure a handwritten correction. Pencils reduce that risk.~Connect the requirement to a concrete public benefit.|The restriction concerns ink near documents. A keyboard at an accessible desk is an alternative.~State the boundary of the rule and identify any exception.|Ask the reading room supervisor for an access review before your next visit.~Give the listener an actionable review route without guaranteeing the outcome.
+The archive pencil rule — Why insist on pencils in the manuscript room?|A stray ink mark can permanently obscure a handwritten correction. Pencils reduce that risk.|Connect the requirement to a concrete public benefit.
+The archive pencil rule — What if a reader cannot grip a pencil?|The restriction concerns ink near documents. A keyboard at an accessible desk is an alternative.|State the boundary of the rule and identify any exception.
+The archive pencil rule — Who can review an unsuitable arrangement?|Ask the reading room supervisor for an access review before your next visit.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-12|612|talk|Priority boarding on the ferry
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+A quieter deck gives passengers with limited mobility room to board safely before the main queue moves.~Connect the requirement to a concrete public benefit.|No. Eligibility depends on needing more time, and some conditions are invisible.~State the boundary of the rule and identify any exception.|Speak privately to the duty officer, who can reassess the boarding arrangements before departure.~Give the listener an actionable review route without guaranteeing the outcome.
+Priority boarding on the ferry — Why give some passengers extra boarding time?|A quieter deck gives passengers with limited mobility room to board safely before the main queue moves.|Connect the requirement to a concrete public benefit.
+Priority boarding on the ferry — Does every passenger need a visible mobility aid?|No. Eligibility depends on needing more time, and some conditions are invisible.|State the boundary of the rule and identify any exception.
+Priority boarding on the ferry — What if a request is refused?|Speak privately to the duty officer, who can reassess the boarding arrangements before departure.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-13|613|talk|The silent examination floor
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+Sound travels through the ventilation ducts, so even conversations outside the examination room can distract candidates.~Connect the requirement to a concrete public benefit.|Emergency instructions take precedence. Everyone should follow the evacuation procedure immediately.~State the boundary of the rule and identify any exception.|Send the exams office a floor plan showing the area you need to use and request a review.~Give the listener an actionable review route without guaranteeing the outcome.
+The silent examination floor — Why keep an entire floor quiet during exams?|Sound travels through the ventilation ducts, so even conversations outside the examination room can distract candidates.|Connect the requirement to a concrete public benefit.
+The silent examination floor — What happens if an alarm sounds?|Emergency instructions take precedence. Everyone should follow the evacuation procedure immediately.|State the boundary of the rule and identify any exception.
+The silent examination floor — Where can staff question the boundary?|Send the exams office a floor plan showing the area you need to use and request a review.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-14|614|talk|Community grant receipts
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+A consistent record lets residents see how public funds were spent without relying on memory.~Connect the requirement to a concrete public benefit.|A signed statement from the vendor can document the amount and purpose if a standard receipt is unavailable.~State the boundary of the rule and identify any exception.|Submit the statement and the rejection reference to the finance panel for reconsideration.~Give the listener an actionable review route without guaranteeing the outcome.
+Community grant receipts — Why require receipts for small grants?|A consistent record lets residents see how public funds were spent without relying on memory.|Connect the requirement to a concrete public benefit.
+Community grant receipts — What about purchases at a market with no till?|A signed statement from the vendor can document the amount and purpose if a standard receipt is unavailable.|State the boundary of the rule and identify any exception.
+Community grant receipts — How can an applicant challenge a rejected expense?|Submit the statement and the rejection reference to the finance panel for reconsideration.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-15|615|talk|Festival water stations
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+Broken glass is difficult to spot on grass, especially once crowds gather after dark.~Connect the requirement to a concrete public benefit.|The risk comes from breakage, so even sealed bottles must stay outside. Refillable plastic bottles are welcome.~State the boundary of the rule and identify any exception.|The access team can consider individual requirements at the entrance before you join the main queue.~Give the listener an actionable review route without guaranteeing the outcome.
+Festival water stations — Why restrict glass bottles at the festival?|Broken glass is difficult to spot on grass, especially once crowds gather after dark.|Connect the requirement to a concrete public benefit.
+Festival water stations — Are sealed glass bottles exempt?|The risk comes from breakage, so even sealed bottles must stay outside. Refillable plastic bottles are welcome.|State the boundary of the rule and identify any exception.
+Festival water stations — What if a visitor needs a particular container?|The access team can consider individual requirements at the entrance before you join the main queue.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-16|616|talk|The wildlife path closure
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+The closure protects ground-nesting birds. Walkers can disturb a nest without ever seeing it.~Connect the requirement to a concrete public benefit.|Residents retain access along the marked lane, but that exemption does not extend to the beach path.~State the boundary of the rule and identify any exception.|The ranger can review a proposed alternative against the latest nesting survey.~Give the listener an actionable review route without guaranteeing the outcome.
+The wildlife path closure — Why close a path that looks perfectly safe?|The closure protects ground-nesting birds. Walkers can disturb a nest without ever seeing it.|Connect the requirement to a concrete public benefit.
+The wildlife path closure — May residents cross to reach their homes?|Residents retain access along the marked lane, but that exemption does not extend to the beach path.|State the boundary of the rule and identify any exception.
+The wildlife path closure — Who can reconsider the route?|The ranger can review a proposed alternative against the latest nesting survey.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-17|617|talk|Restricted rehearsal footage
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+Several performers have agreed to take part only on condition that identifiable footage stays private.~Connect the requirement to a concrete public benefit.|A solo recording is possible in the designated room if no other performer appears or can be heard.~State the boundary of the rule and identify any exception.|Contact the production coordinator with a proposed recording time and the names of those involved.~Give the listener an actionable review route without guaranteeing the outcome.
+Restricted rehearsal footage — Why can’t parents film the full rehearsal?|Several performers have agreed to take part only on condition that identifiable footage stays private.|Connect the requirement to a concrete public benefit.
+Restricted rehearsal footage — Can I film my own child alone?|A solo recording is possible in the designated room if no other performer appears or can be heard.|State the boundary of the rule and identify any exception.
+Restricted rehearsal footage — How can families request another arrangement?|Contact the production coordinator with a proposed recording time and the names of those involved.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-18|618|talk|The equipment waiting list
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+A single group could otherwise take the entire stock before smaller projects had a chance to begin.~Connect the requirement to a concrete public benefit.|A second camera may be released on the day if every confirmed booking has been met.~State the boundary of the rule and identify any exception.|Send your booking timestamp to the equipment desk so staff can check the sequence.~Give the listener an actionable review route without guaranteeing the outcome.
+The equipment waiting list — Why limit each applicant to one borrowed camera?|A single group could otherwise take the entire stock before smaller projects had a chance to begin.|Connect the requirement to a concrete public benefit.
+The equipment waiting list — What if two cameras are essential for one interview?|A second camera may be released on the day if every confirmed booking has been met.|State the boundary of the rule and identify any exception.
+The equipment waiting list — Where can I challenge my position on the list?|Send your booking timestamp to the equipment desk so staff can check the sequence.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-19|619|talk|Night access to the workshop
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+With the building largely empty, a second person can raise the alarm if someone is injured.~Connect the requirement to a concrete public benefit.|It applies to operating machinery. Collecting personal belongings from the entrance area is permitted alone.~State the boundary of the rule and identify any exception.|Ask the safety coordinator to review the rota and identify another supervised session.~Give the listener an actionable review route without guaranteeing the outcome.
+Night access to the workshop — Why require two people to be present after hours?|With the building largely empty, a second person can raise the alarm if someone is injured.|Connect the requirement to a concrete public benefit.
+Night access to the workshop — Does the rule cover collecting a coat?|It applies to operating machinery. Collecting personal belongings from the entrance area is permitted alone.|State the boundary of the rule and identify any exception.
+Night access to the workshop — How can a researcher raise a scheduling conflict?|Ask the safety coordinator to review the rota and identify another supervised session.|Give the listener an actionable review route without guaranteeing the outcome.
+
+C1|voice-c1-20|620|talk|Translated notices at reception
+Explain a policy to a sceptical audience. Justify its purpose, handle an edge case and set out an appeal route.
+Speak as the person implementing the rule. Aim for a concise answer a member of the public could repeat accurately. Then restate the decision in everyday language.
+Visitors need to understand evacuation instructions immediately, before anyone has time to interpret them.~Connect the requirement to a concrete public benefit.|The illustrated route remains available, and reception can arrange an interpreter for the full briefing.~State the boundary of the rule and identify any exception.|Give the access officer examples of unmet demand for consideration at the next language review.~Give the listener an actionable review route without guaranteeing the outcome.
+Translated notices at reception — Why publish the safety notice in several languages?|Visitors need to understand evacuation instructions immediately, before anyone has time to interpret them.|Connect the requirement to a concrete public benefit.
+Translated notices at reception — What if a language is missing?|The illustrated route remains available, and reception can arrange an interpreter for the full briefing.|State the boundary of the rule and identify any exception.
+Translated notices at reception — How can a community request a permanent translation?|Give the access officer examples of unmet demand for consideration at the next language review.|Give the listener an actionable review route without guaranteeing the outcome.

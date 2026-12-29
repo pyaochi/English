@@ -64,6 +64,14 @@ class Command(BaseCommand):
                                 or len(samples)!=frames*stream.getnchannels()*2 or not any(samples)):
                             raise CommandError(f"Check audio: {audio}")
             self.stdout.write(f"{series}: {len(packs)} sets, {sum(len(r['questions']) for r in packs)} questions")
+        speaking = [row for level in LEVELS for row in records("speaking", level)]
+        check_distinct("speaking", speaking)
+        lessons = SpeakingLesson.objects.in_bulk(field_name="slug")
+        for row in speaking:
+            lesson = lessons.get(row["key"])
+            if (not lesson or lesson.level_id != row["level"]
+                    or any(getattr(lesson, k) != v for k, v in row["fields"].items())):
+                raise CommandError(f"Check speaking activity: {row['key']}")
         terms = list(VocabularyEntry.objects.values_list("term",flat=True))
         if len(set(map(normal,terms)))!=len(terms):
             raise CommandError("Repeated vocabulary term")

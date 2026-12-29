@@ -1,0 +1,79 @@
+B1|voice-b1-21|421|talk|Joining a running club
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+It’s hard to join when you don’t know the group’s speed.~Reflect the particular worry before giving advice.|You could try the beginners’ session on Sunday.~Use could, might or why don’t you to leave room for choice.|If you tell the leader, they can plan a short walking stop.~Explain the benefit using if or a clear cause and result.
+Joining a running club — I’m afraid I’ll be the slowest runner. Respond.|It’s hard to join when you don’t know the group’s speed.|Reflect the particular worry before giving advice.
+Joining a running club — Where could I start?|You could try the beginners’ session on Sunday.|Use could, might or why don’t you to leave room for choice.
+Joining a running club — What if I need a break?|If you tell the leader, they can plan a short walking stop.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-22|422|talk|Studying on a crowded bus
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+There’s hardly any space when everyone is standing.~Reflect the particular worry before giving advice.|Why don’t you listen to short lessons with headphones?~Use could, might or why don’t you to leave room for choice.|If you repeat them after the journey, you’ll hear which ones you’ve forgotten.~Explain the benefit using if or a clear cause and result.
+Studying on a crowded bus — I can’t open a textbook on my journey. Show you understand.|There’s hardly any space when everyone is standing.|Reflect the particular worry before giving advice.
+Studying on a crowded bus — Suggest another way to study.|Why don’t you listen to short lessons with headphones?|Use could, might or why don’t you to leave room for choice.
+Studying on a crowded bus — How could I remember the new words?|If you repeat them after the journey, you’ll hear which ones you’ve forgotten.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-23|423|talk|A noisy flatmate
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+It’s difficult to concentrate when the music is loud.~Reflect the particular worry before giving advice.|You could ask for quiet hours before your exams.~Use could, might or why don’t you to leave room for choice.|If you agree on a timetable, you can both use the room.~Explain the benefit using if or a clear cause and result.
+A noisy flatmate — My flatmate plays music when I study. Acknowledge the problem.|It’s difficult to concentrate when the music is loud.|Reflect the particular worry before giving advice.
+A noisy flatmate — What should I say to my flatmate?|You could ask for quiet hours before your exams.|Use could, might or why don’t you to leave room for choice.
+A noisy flatmate — What if they also need to practise?|If you agree on a timetable, you can both use the room.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-24|424|talk|The cost of lunches
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+Buying lunch every day can get expensive.~Reflect the particular worry before giving advice.|You could bring leftovers twice a week.~Use could, might or why don’t you to leave room for choice.|It’s easier to keep a small habit, and you’ll still save money.~Explain the benefit using if or a clear cause and result.
+The cost of lunches — I spend too much at the office café. Respond kindly.|Buying lunch every day can get expensive.|Reflect the particular worry before giving advice.
+The cost of lunches — Suggest one small change.|You could bring leftovers twice a week.|Use could, might or why don’t you to leave room for choice.
+The cost of lunches — Why start with two days?|It’s easier to keep a small habit, and you’ll still save money.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-25|425|talk|Making local friends
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+Starting again in a new town can feel lonely.~Reflect the particular worry before giving advice.|You might join a weekly activity you already enjoy.~Use could, might or why don’t you to leave room for choice.|If you see the same people regularly, conversations become easier.~Explain the benefit using if or a clear cause and result.
+Making local friends — I’ve moved here and don’t know anyone. Respond.|Starting again in a new town can feel lonely.|Reflect the particular worry before giving advice.
+Making local friends — Where could I meet people?|You might join a weekly activity you already enjoy.|Use could, might or why don’t you to leave room for choice.
+Making local friends — Why go every week?|If you see the same people regularly, conversations become easier.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-26|426|talk|Too many passwords to remember
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+It’s frustrating to get locked out when you’re busy.~Reflect the particular worry before giving advice.|You could use a trusted password manager.~Use could, might or why don’t you to leave room for choice.|If one account has a problem, the others have different keys.~Explain the benefit using if or a clear cause and result.
+Too many passwords to remember — I keep forgetting my account details. Show sympathy.|It’s frustrating to get locked out when you’re busy.|Reflect the particular worry before giving advice.
+Too many passwords to remember — Suggest a safe way to organise them.|You could use a trusted password manager.|Use could, might or why don’t you to leave room for choice.
+Too many passwords to remember — Why use different passwords?|If one account has a problem, the others have different keys.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-27|427|talk|Growing herbs indoors
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+Space is a real problem in a small flat.~Reflect the particular worry before giving advice.|You could try a pot of basil on the sunny windowsill.~Use could, might or why don’t you to leave room for choice.|You can pick a few leaves whenever you make pasta.~Explain the benefit using if or a clear cause and result.
+Growing herbs indoors — My kitchen is too small for a garden. Respond.|Space is a real problem in a small flat.|Reflect the particular worry before giving advice.
+Growing herbs indoors — Suggest a plant for the window.|You could try a pot of basil on the sunny windowsill.|Use could, might or why don’t you to leave room for choice.
+Growing herbs indoors — How would I use it?|You can pick a few leaves whenever you make pasta.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-28|428|talk|The first long talk
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+Ten minutes can feel very long in front of a class.~Reflect the particular worry before giving advice.|Why don’t you divide your talk into three short parts?~Use could, might or why don’t you to leave room for choice.|If you write one heading for each part, you can find your next point quickly.~Explain the benefit using if or a clear cause and result.
+The first long talk — I’m nervous about speaking for ten minutes. Acknowledge that.|Ten minutes can feel very long in front of a class.|Reflect the particular worry before giving advice.
+The first long talk — How should I prepare?|Why don’t you divide your talk into three short parts?|Use could, might or why don’t you to leave room for choice.
+The first long talk — What if I lose my place?|If you write one heading for each part, you can find your next point quickly.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-29|429|talk|An expensive hobby
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+It’s a big purchase before you know whether you’ll enjoy it.~Reflect the particular worry before giving advice.|You could borrow a camera from the college club.~Use could, might or why don’t you to leave room for choice.|Try several kinds of pictures so you know which features you actually use.~Explain the benefit using if or a clear cause and result.
+An expensive hobby — I’d like to try photography but cameras cost a lot. Respond.|It’s a big purchase before you know whether you’ll enjoy it.|Reflect the particular worry before giving advice.
+An expensive hobby — How could I try it cheaply?|You could borrow a camera from the college club.|Use could, might or why don’t you to leave room for choice.
+An expensive hobby — What should I do before buying one?|Try several kinds of pictures so you know which features you actually use.|Explain the benefit using if or a clear cause and result.
+
+B1|voice-b1-30|430|talk|Falling behind on reading
+Give advice without taking control. Recognise the other person’s difficulty, suggest an action and explain a likely benefit.
+Imagine a friend has asked for help. Listen to the situation, offer advice, then respond to a doubt. Repeat with a softer suggestion.
+That sounds like a lot to finish in a few evenings.~Reflect the particular worry before giving advice.|You could read two chapters each night for three nights.~Use could, might or why don’t you to leave room for choice.|If you explain each chapter aloud, you’ll notice gaps in your understanding.~Explain the benefit using if or a clear cause and result.
+Falling behind on reading — I have six chapters left before Friday. Acknowledge the pressure.|That sounds like a lot to finish in a few evenings.|Reflect the particular worry before giving advice.
+Falling behind on reading — Help me make a plan.|You could read two chapters each night for three nights.|Use could, might or why don’t you to leave room for choice.
+Falling behind on reading — How will I know what I remember?|If you explain each chapter aloud, you’ll notice gaps in your understanding.|Explain the benefit using if or a clear cause and result.

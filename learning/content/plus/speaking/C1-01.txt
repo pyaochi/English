@@ -1,0 +1,79 @@
+C1|voice-c1-01|601|repeat|Concession before criticism
+Keep your pitch level or slightly rising on the concession, then fall on the main judgement.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+Although the principle is sound~Choose one prominent word in the opening group.|the timing is unfortunate~Start the next group with a fresh pitch movement.|Although the principle is sound, the timing is unfortunate.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Concession before criticism — Repeat the first example: Although the principle is sound|Although the principle is sound|Keep your pitch level or slightly rising on the concession, then fall on the main judgement.
+Concession before criticism — Now say the contrasting example: the timing is unfortunate|the timing is unfortunate|Let sound signal unfinished business. Put more weight on unfortunate.
+Concession before criticism — Say the full line naturally: Although the principle is sound, the timing is unfortunate.|Although the principle is sound, the timing is unfortunate.|Let sound signal unfinished business. Put more weight on unfortunate. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-02|602|repeat|An aside in a briefing
+Set the inserted information slightly lower and return to the original pitch range for the main verb.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+The board approved the plan.~Choose one prominent word in the opening group.|as several of you predicted~Start the next group with a fresh pitch movement.|The board, as several of you predicted, approved the plan.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+An aside in a briefing — Repeat the first example: The board approved the plan.|The board approved the plan.|Set the inserted information slightly lower and return to the original pitch range for the main verb.
+An aside in a briefing — Now say the contrasting example: as several of you predicted|as several of you predicted|Keep board and approved audible across the quieter aside.
+An aside in a briefing — Say the full line naturally: The board, as several of you predicted, approved the plan.|The board, as several of you predicted, approved the plan.|Keep board and approved audible across the quieter aside. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-03|603|repeat|An exception at the end
+Make the exception a distinct speech group so listeners can revise the general rule.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+All delegates may vote.~Choose one prominent word in the opening group.|except observers~Start the next group with a fresh pitch movement.|All delegates may vote, except observers.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+An exception at the end — Repeat the first example: All delegates may vote.|All delegates may vote.|Make the exception a distinct speech group so listeners can revise the general rule.
+An exception at the end — Now say the contrasting example: except observers|except observers|Pause briefly after vote and give observers a full stressed vowel.
+An exception at the end — Say the full line naturally: All delegates may vote, except observers.|All delegates may vote, except observers.|Pause briefly after vote and give observers a full stressed vowel. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-04|604|repeat|Contrasting two measurements
+Balance parallel phrases with different stresses to prevent the two quantities merging.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+Orders increased.~Choose one prominent word in the opening group.|Revenue declined.~Start the next group with a fresh pitch movement.|Orders increased, whereas revenue declined.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Contrasting two measurements — Repeat the first example: Orders increased.|Orders increased.|Balance parallel phrases with different stresses to prevent the two quantities merging.
+Contrasting two measurements — Now say the contrasting example: Revenue declined.|Revenue declined.|Stress orders and revenue, then mark the opposite directions on the two verbs.
+Contrasting two measurements — Say the full line naturally: Orders increased, whereas revenue declined.|Orders increased, whereas revenue declined.|Stress orders and revenue, then mark the opposite directions on the two verbs. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-05|605|repeat|Introducing a direct quotation
+Shift pitch after the reporting clause so the audience can hear where the quotation begins.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+The witness put it simply.~Choose one prominent word in the opening group.|I heard the bell twice.~Start the next group with a fresh pitch movement.|The witness put it simply: I heard the bell twice.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Introducing a direct quotation — Repeat the first example: The witness put it simply.|The witness put it simply.|Shift pitch after the reporting clause so the audience can hear where the quotation begins.
+Introducing a direct quotation — Now say the contrasting example: I heard the bell twice.|I heard the bell twice.|End the introduction lightly and give twice the strongest beat in the quoted words.
+Introducing a direct quotation — Say the full line naturally: The witness put it simply: I heard the bell twice.|The witness put it simply: I heard the bell twice.|End the introduction lightly and give twice the strongest beat in the quoted words. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-06|606|repeat|Listing three priorities
+Use continuation intonation for the first two priorities and a final fall for the third.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+First, secure the site.~Choose one prominent word in the opening group.|Next, assess the damage.~Start the next group with a fresh pitch movement.|First, secure the site. Next, assess the damage. Finally, contact the owners.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Listing three priorities — Repeat the first example: First, secure the site.|First, secure the site.|Use continuation intonation for the first two priorities and a final fall for the third.
+Listing three priorities — Now say the contrasting example: Next, assess the damage.|Next, assess the damage.|Let the falling pitch on owners tell the listener the list is complete.
+Listing three priorities — Say the full line naturally: First, secure the site. Next, assess the damage. Finally, contact the owners.|First, secure the site. Next, assess the damage. Finally, contact the owners.|Let the falling pitch on owners tell the listener the list is complete. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-07|607|repeat|Correcting a denominator
+Keep repeated words light and contrast the two units of comparison.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+per household~Choose one prominent word in the opening group.|per resident~Start the next group with a fresh pitch movement.|The figure is per household, not per resident.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Correcting a denominator — Repeat the first example: per household|per household|Keep repeated words light and contrast the two units of comparison.
+Correcting a denominator — Now say the contrasting example: per resident|per resident|Put the main stresses on household and resident. Avoid equal stress on every word.
+Correcting a denominator — Say the full line naturally: The figure is per household, not per resident.|The figure is per household, not per resident.|Put the main stresses on household and resident. Avoid equal stress on every word. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-08|608|repeat|Holding the floor politely
+Sustain the pitch at the end of the introductory request to signal that a point follows.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+If I could just finish~Choose one prominent word in the opening group.|there’s one further risk~Start the next group with a fresh pitch movement.|If I could just finish, there’s one further risk.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Holding the floor politely — Repeat the first example: If I could just finish|If I could just finish|Sustain the pitch at the end of the introductory request to signal that a point follows.
+Holding the floor politely — Now say the contrasting example: there’s one further risk|there’s one further risk|Keep just light. Let risk carry the final emphasis without raising your volume.
+Holding the floor politely — Say the full line naturally: If I could just finish, there’s one further risk.|If I could just finish, there’s one further risk.|Keep just light. Let risk carry the final emphasis without raising your volume. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-09|609|repeat|Attributing a prediction
+Give the source its own speech group before the forecast so listeners can distinguish attribution from endorsement.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+According to the operator~Choose one prominent word in the opening group.|demand will recover by June~Start the next group with a fresh pitch movement.|According to the operator, demand will recover by June.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Attributing a prediction — Repeat the first example: According to the operator|According to the operator|Give the source its own speech group before the forecast so listeners can distinguish attribution from endorsement.
+Attributing a prediction — Now say the contrasting example: demand will recover by June|demand will recover by June|Make operator clear, then reset your pitch for the prediction.
+Attributing a prediction — Say the full line naturally: According to the operator, demand will recover by June.|According to the operator, demand will recover by June.|Make operator clear, then reset your pitch for the prediction. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+
+C1|voice-c1-10|610|repeat|Separating cause from sequence
+Emphasise the two connectors that distinguish an observed sequence from a causal claim.
+Practise each chunk separately, then combine them. Mark a short boundary with a pencil where the meaning changes. Record the full line twice and check whether your phrasing clarifies its structure.
+after the merger~Choose one prominent word in the opening group.|because of the merger~Start the next group with a fresh pitch movement.|Sales fell after the merger, though not necessarily because of the merger.~Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
+Separating cause from sequence — Repeat the first example: after the merger|after the merger|Emphasise the two connectors that distinguish an observed sequence from a causal claim.
+Separating cause from sequence — Now say the contrasting example: because of the merger|because of the merger|Contrast after and because. Reduce the second occurrence of merger.
+Separating cause from sequence — Say the full line naturally: Sales fell after the merger, though not necessarily because of the merger.|Sales fell after the merger, though not necessarily because of the merger.|Contrast after and because. Reduce the second occurrence of merger. Use the printed technique to guide your delivery; synthesised speech may realise the boundary differently.
